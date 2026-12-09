@@ -27,3 +27,7 @@ python3 src/figures_phase3.py
 # ---- phase 4: pre-registered event study (notes/phase4_preregistration.md) ----
 python3 src/event_study.py --blind   # permuted-label dry run
 python3 src/event_study.py           # real labels (deterministic: fixed seeds)
+
+# ---- phase 5: pre-registered robustness checks (notes/phase5_preregistration.md) ----
+python3 src/robustness.py --blind    # permuted-label dry run
+python3 src/robustness.py            # real labels (deterministic: fixed seeds)

@@ -12,6 +12,8 @@ players whose coach stayed.
   (selection only; no post-hire outcomes are used)
 * **Phase 4:** pre-registered event study of isolated position-coach and coordinator changes.
   **Result: no detectable effect on any primary metric** (details below)
+* **Phase 5:** pre-registered robustness checks (within-team comparisons, survivor bounds,
+  alternative specifications and metrics). **The phase 4 null holds**
 
 Rebuild everything with `./run_pipeline.sh`. Downloads (~750 MB) are cached in `data/raw/`
 and not committed; the pipeline refetches them.
@@ -382,7 +384,8 @@ position and season.
   seasons.
 * **The dip comes with no extra rebound once prior level is controlled.** The model conditions
   on the t−1 level, which absorbs the ordinary bounce-back from a bad year. A version without
-  that control was not pre-registered and was not run.
+  that control was not pre-registered in phase 4; phase 5 ran it, and there is no rebound
+  either way.
 * R1 is not a primary test, but it would fail the pre-trend rule.
 
 ### Secondary outcomes (exploratory, uncorrected)
@@ -439,6 +442,140 @@ at e = +1:
 * **Average effects only.** A null average can hide a few coaches with large effects. That is
   the question for coach value-added (phase 6).
 
+## Phase 5: robustness (pre-registered)
+
+**Bottom line:** the phase 4 null holds.
+
+* **Within-team comparison:** comparing a position group that got a new coach with the other
+  groups **on the same team in the same season** gives the same answer (+0.03 SD). So does
+  comparing offense with defense when only one coordinator changed (−0.05 SD).
+* **Sensitivity checks:** none of 45 reaches p < 0.05 (about 2 would by chance).
+* **Survivor bounds:** every Lee-bound CI includes zero.
+* **New OC's first season:** the phase 4 hint of a transition cost points the same way
+  (−0.16 SD) but is not significant. It is not confirmed, but not ruled out either.
+* **The one real gap is QB attrition:** it leaves the QB second-season effect essentially
+  unidentified.
+
+![Robustness](figures/p5_robustness.png)
+
+### Process
+
+1. `notes/phase5_preregistration.md` was written **after** the phase 4 null was known. It fixed
+   the analyses and reading rules before any of them was run (commit `3a8b518`, together with
+   the code and a blind dry run on permuted labels).
+2. **One real run:** `results/phase5/estimates.csv` and `lee_bounds.csv`. As a sanity check, the
+   baseline rows reproduce the phase 4 coefficients to machine precision (max difference 1e−16).
+3. **Changes after the run** are presentation only, logged in `notes/phase5_deviations.md`.
+
+Inference is the same as phase 4: randomization-t p-values from 2,000 within-season
+permutations of team-season labels; CIs use the permutation critical value.
+
+### Key tests (Holm across K1–K3)
+
+| Test | Design | Estimand | Effect (SD) [95% CI] | p | Holm p | Pre-trend p (e = −2) | Events |
+|---|---|---|---|---|---|---|---|
+| K1 position coaches, within team | Fixed effects: team × season, plus position × season. Compares a group with a new coach with the same team's other groups | Years 1–2 | +0.03 [−0.06, +0.12] | 0.52 | 1.00 | **0.03** | 229 |
+| K2 coordinators, within team | Offense vs. defense of the same team-season, one coordinator new | Years 1–2 | −0.05 [−0.22, +0.13] | 0.59 | 1.00 | 0.72 | 208 |
+| K3 new OC, first season | As K2, offense side, including seasons with a new head coach | Year 1 | −0.16 [−0.41, +0.10] | 0.23 | 0.68 | 0.68 | 128 |
+
+* **K1 shows the same pre-hire dip as phase 4.** The group whose coach is replaced had slipped
+  relative to its teammates' groups the season before (+0.16 SD at e = −2). The dip is not
+  followed by a rebound. This holds with the prior-level control (K1, R1) and without it (C1:
+  pooled 0.00, pushed +0.02, pulled 0.00).
+* **So, by the pre-registered rule, the pushed changes show no bounce-back to explain away.**
+  Teams appear to replace the coach of a group that is declining, and the decline does not
+  reverse under the new coach.
+* **K3 is close to the phase 4 first-season estimate for OCs** (−0.18 SD) but has much less
+  within-team variation, so its CI spans −0.41 to +0.10.
+
+### Specification checks (years 1–2, SD)
+
+Range of the estimate across the pre-registered checks, including the phase 4 estimate:
+
+| Test | Checks | Range of estimates | Smallest p |
+|---|---|---|---|
+| QB coach | 6 | −0.13 to 0.00 | 0.35 |
+| WR coach | 7 | −0.03 to +0.19 | 0.19 |
+| DL coach | 6 | −0.03 to +0.05 | 0.57 |
+| DB coach | 6 | −0.07 to +0.07 | 0.31 |
+| Pooled position coaches | 8 (+ C5, K1) | 0.00 to +0.08 | 0.10 |
+| Offensive coordinator | 3 | −0.13 to −0.04 | 0.09 |
+| Defensive coordinator | 3 | −0.09 to +0.01 | 0.29 |
+
+The checks were:
+
+* **C1:** no prior-level control
+* **C2:** volume threshold halved or doubled
+* **C3:** same starting QB (for WR and pooled offense)
+* **C4:** seasons 2006+
+* **S3:** following players who change teams
+* **C5:** every position-coach change vs. every retained coach, within side of ball (445
+  events, +0.03 SD, p = 0.46)
+
+### Alternative metrics (years 1–2)
+
+| Metric | Effect (SD) [95% CI] | p | Pre-trend p | Events |
+|---|---|---|---|---|
+| QB dropback success rate | −0.05 [−0.22, +0.12] | 0.57 | 0.56 | 61 |
+| QB INT rate (neg.) | +0.11 [−0.15, +0.36] | 0.40 | 0.81 | 61 |
+| WR yards/target | +0.05 [−0.14, +0.23] | 0.63 | 0.87 | 75 |
+| WR YAC over expected | +0.03 [−0.16, +0.22] | 0.75 | 0.34 | 66 |
+| WR NGS separation (2017+) | −0.18 [−0.42, +0.06] | 0.14 | 0.70 | 39 |
+| TE NGS separation (2017+) | +0.17 [−0.13, +0.46] | 0.26 | 0.30 | 13 |
+| RB rush yds over expected/att (2017+) | +0.08 [−0.48, +0.64] | 0.77 | 0.01 | 10 |
+| DL sacks/100 snaps | −0.01 [−0.19, +0.17] | 0.91 | 0.79 | 43 |
+| LB missed-tackle % (neg., 2019+) | −0.03 [−0.25, +0.19] | 0.79 | 0.83 | 34 |
+| DB missed-tackle % (neg., 2019+) | −0.03 [−0.25, +0.18] | 0.77 | 0.37 | 43 |
+| DB completion % allowed (neg., 2019+) | −0.03 [−0.30, +0.25] | 0.86 | 0.18 | 42 |
+
+* **The tracking metrics have too few events to say much.** TE separation and RB rush yards
+  over expected each rest on 10–13 events, since NGS only starts in 2016. The RB pre-trend
+  "failure" rests on 4 events.
+* **Separation does not improve after a new WR coach.** This metric measures the player's own
+  route-running most directly, and its point estimate is negative.
+
+### Survivorship
+
+![Survivors](figures/p5_survivors.png)
+
+| | Season | Share observed (new coach / kept coach) | Adjusted gap, pp [95% CI] | p | Lee bounds (SD) | Lee 95% CI |
+|---|---|---|---|---|---|---|
+| QB | 1st | 89% / 88% | +1.9 [−8.2, +12.0] | 0.73 | [−0.08, −0.08] | [−0.39, +0.28] |
+| QB | 2nd | 56% / 74% | **−15.0** [−30.4, +0.4] | 0.06 | [−0.25, +0.40] | [−0.62, +0.75] |
+| WR | 1st | 86% / 78% | +5.7 [−0.2, +11.6] | 0.06 | [−0.12, +0.26] | [−0.32, +0.52] |
+| WR | 2nd | 51% / 48% | −0.9 [−10.0, +8.2] | 0.83 | [−0.10, +0.07] | [−0.46, +0.45] |
+| DL | 1st | 85% / 83% | +0.1 [−6.5, +6.7] | 0.99 | [−0.08, 0.00] | [−0.22, +0.16] |
+| DL | 2nd | 52% / 58% | −5.5 [−15.2, +4.2] | 0.28 | [−0.07, +0.19] | [−0.36, +0.58] |
+| DB | 1st | 85% / 84% | +0.9 [−3.6, +5.3] | 0.69 | [0.00, +0.02] | [−0.17, +0.20] |
+| DB | 2nd | 49% / 53% | −3.3 [−12.3, +5.7] | 0.46 | [−0.12, +0.16] | [−0.41, +0.48] |
+| Pooled | 1st | 84% / 81% | +1.4 [−1.6, +4.4] | 0.34 | [−0.04, +0.08] | [−0.13, +0.17] |
+| Pooled | 2nd | 50% / 55% | −3.9 [−8.8, +1.0] | 0.11 | [−0.10, +0.18] | [−0.25, +0.32] |
+
+* **The first season is clean.** Both arms keep about the same share of players, so the Lee
+  bounds are tight around zero.
+* **The second season is not, for QBs.** A QB whose position coach is replaced is about 15
+  points less likely to still be the team's 200-dropback passer (p = 0.06 adjusted). The Lee
+  bounds for the QB second-season effect run from −0.25 to +0.40 SD, with a CI of −0.62 to
+  +0.75.
+* **The pre-registered rule is met.** Every Lee CI includes zero, so the null counts as robust.
+  For QBs in year 2, though, the honest reading is that the data cannot tell. Following QBs to
+  their new teams (S3) gives −0.10 SD, p = 0.44.
+
+### What phases 4–5 establish
+
+* **Position coaches:** there is no detectable average change in the players a new position
+  coach inherits.
+  * It holds for each of the four primary position groups (QB, WR, DL, DB), for seven groups
+    pooled, for eleven alternative metrics, and within the same team-season.
+  * Effects above about ±0.15–0.25 SD of a player's season-level metric are ruled out for QB,
+    WR, DL and DB.
+* **Coordinators:**
+  * A new coordinator (same head coach) does not improve unit efficiency.
+  * The OC point estimates are negative in every specification (−0.04 to −0.16 SD).
+  * A first-season transition cost for OCs is plausible but unproven.
+* **Average only:** a zero average does not mean all coaches are the same. Phase 6 tests whether
+  individual coaches have effects that follow them from team to team.
+
 ## Code
 
 | Script | Does |
@@ -454,18 +591,19 @@ at e = +1:
 | `src/figures_phase3.py` | Phase 3 figures (`figures/`) |
 | `src/event_study.py` | Phase 4 estimation (`--blind` for the permuted-label dry run) |
 | `src/figures_phase4.py` | Phase 4 figures |
+| `src/robustness.py` | Phase 5 robustness checks (`--blind` for the permuted-label dry run) |
+| `src/figures_phase5.py` | Phase 5 figures |
 
-## Next (phase 5: robustness)
+## Next (phase 6: coach value-added)
 
-From the original plan, adjusted for what phase 4 found:
+From the original plan: does *who* the coach is matter, even though a coaching change does not
+matter on average?
 
-* **Triple difference within team:** compare the position group that got a new coach with the
-  team's other position groups that didn't.
-* **Survivor bounds:** Lee bounds for the attrition gap above, especially for QBs. Also an
-  intent-to-treat version keeping every player on the roster at the hire.
-* **Alternative metrics:**
-  * NGS separation and rush yards over expected (2016+)
-  * PFR pass-rush and coverage metrics (2018+)
-  * a run without the prior-level control, to show how much plain mean reversion there is
-* **Year-1 coordinator transition cost:** check the hint above on the larger sample of
-  coordinator changes, including those with a new head coach.
+* **Estimate coach effects** in a teacher value-added style model: player-season outcomes with
+  player effects and coach effects. Effects are identified by players who switch coaches and
+  coaches who switch teams.
+* **Shrink** the coach effects with empirical Bayes.
+* **Test persistence out of sample:** does a coach's estimated effect from earlier stints
+  predict how their players do at the next team?
+* **Measure the spread:** the variance of true coach effects (signal) relative to noise, by
+  position.

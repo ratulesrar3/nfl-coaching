@@ -96,8 +96,12 @@ def make(res, lees, tag=""):
     _panel(axes.flat[5], coord, "Coordinators", "Unit EPA/play (defense: allowed, negated)")
     for ax in axes.flat:
         ax.set_xlabel("Effect, years 1-2 (SD); 95% CI", fontsize=8.5)
+    key = res[res.p_holm.notna()]
+    sens = res[(res.e == "post") & res.analysis.isin(["spec", "survivor", "altmetric"]) & ~res.spec.str.startswith("S1")
+               & ~((res.analysis == "spec") & (res.spec == "baseline"))]
+    held = len(key) and (key.p_holm >= 0.05).all() and (sens.p_ri >= 0.05).all()
     head = ("BLIND DRY RUN - treatment labels permuted; not results" if blind else
-            "Robustness of the phase 4 estimates")
+            "The phase 4 null holds under every robustness check" if held else "Robustness of the phase 4 estimates")
     fig.text(0.02, 0.985, head, fontsize=14, fontweight="bold", va="top")
     fig.text(0.02, 0.962, "Each row re-estimates the years 1-2 effect under one change to the design. Gray: phase 4 "
              "estimate. Blue: specification checks. Orange: pre-registered key tests (Holm-corrected).\n"
@@ -128,6 +132,7 @@ def make(res, lees, tag=""):
                 r = lb.iloc[0]
                 a2.plot([r.ci_lo_sd, r.ci_hi_sd], [y, y], color=col, lw=1.2)
                 a2.plot([r.lower_sd, r.upper_sd], [y, y], color=col, lw=6, solid_capstyle="butt")
+                a2.plot([r.lower_sd, r.upper_sd], [y, y], "|", color=col, ms=14, mew=2)  # visible when bounds coincide
         ylab.append(lab)
     for ax in (a1, a2):
         ax.set_yticks(range(len(names)))
