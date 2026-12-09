@@ -131,10 +131,11 @@ def map_title(title: str, section: str):
     generic = any(r in ("OFF_ASST", "DEF_ASST", "ST_ASST") for r, _ in roles)
     pos_codes = {k for k, (_, fam) in ROLES.items() if fam not in ("HC", "AHC", "OC", "DC", "STC", "PGC", "RGC", "support")}
     if generic:
-        # "Defensive assistant/linebackers": position work is assistant-level, but
-        # marked 'asst_generic' so the panel can promote it when the team lists no
-        # other lead for that group (e.g. 'Senior assistant/quarterbacks').
-        roles = [(r, "asst_generic" if r in pos_codes and lvl == "lead" else
+        # "Defensive assistant/linebackers": position work is assistant-level. A *senior*
+        # generic title ('Senior assistant/quarterbacks') is marked 'asst_generic' so the
+        # panel can promote it when the team lists no other lead for that group.
+        senior = "senior" in title.lower()
+        roles = [(r, "asst_generic" if r in pos_codes and lvl == "lead" and senior else
                   "asst" if r in pos_codes else lvl) for r, lvl in roles]
     # A bare "special teams" component in the special teams section is the coordinator.
     seen, out = set(), []

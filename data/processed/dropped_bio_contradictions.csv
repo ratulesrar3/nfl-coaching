@@ -1,11 +1,15 @@
 team,season,name,wiki_target,section,title,role,level,unit,family,interim,struck,note,source,coach_id,id_source,bio_contradiction
 LV,1999,Dave Adolph,Dave Adolph,defense,Linebackers,LB,lead,defense,LB,False,False,,NFL final staff,Dave Adolph,link,True
 LV,1999,Frank Gansz Jr,,special_teams,Special teams,STC,lead,special_teams,STC,False,False,,NFL final staff,Frank Gansz,name_matched_to_link,True
+NO,2000,Phil Pettey,Phil Pettey,offense,Offensive assistant/quality control,OFF_ASST,asst,offense,support,False,False,,NFL final staff,Phil Pettey,link,True
 DAL,2001,Pete Carmichael Jr,"Pete Carmichael, Jr.",defense,Secondary,DB,lead,defense,DB,False,False,,staff table,Pete Carmichael Jr.,link,True
 KC,2001,Frank Gansz Jr,Frank Gansz Jr,special_teams,Special teams,STC,lead,special_teams,STC,False,False,,NFL final staff,Frank Gansz,link,True
+NYJ,2001,Phil Pettey,Phil Pettey,offense,Tight ends,TE,lead,offense,TE,False,False,,NFL final staff,Phil Pettey,link,True
 NYJ,2001,Al Roberts,Al Roberts,special_teams,Special teams,STC,lead,special_teams,STC,False,False,,NFL final staff,Al Roberts,link,True
+NYJ,2002,Phil Pettey,Phil Pettey,offense,Tight ends,TE,lead,offense,TE,False,False,,NFL final staff,Phil Pettey,link,True
 NYJ,2002,Al Roberts,Al Roberts,special_teams,Special teams,STC,lead,special_teams,STC,False,False,,NFL final staff,Al Roberts,link,True
 ARI,2003,George Warhop,George Warhop,offense,Offensive line,OL,lead,offense,OL,False,False,,NFL final staff,George Warhop,link,True
+SF,2003,Dick Tomey,Dick Tomey,defense,Defensive assistant,DEF_ASST,asst,defense,support,False,False,,NFL final staff,Dick Tomey,link,True
 LV,2005,Jim Colletto,Jim Colletto,offense,Offensive line,OL,lead,offense,OL,False,False,,staff table,Jim Colletto,link,True
 DET,2006,Tom Rathman,Tom Rathman,offense,Running backs,RB,lead,offense,RB,False,False,,NFL final staff,Tom Rathman,link,True
 DET,2006,Johnny Holland,Johnny Holland,defense,Linebackers,LB,lead,defense,LB,False,False,,NFL final staff,Johnny Holland,link,True

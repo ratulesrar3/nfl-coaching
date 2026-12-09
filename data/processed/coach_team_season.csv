@@ -3,8 +3,8 @@ A. Q. Shipley,TB,2021,A.Q. Shipley,OFF_ASST,,Offensive assistant,False
 Aaron Curry,NYJ,2025,Aaron Curry,LB,LB,Linebackers,False
 Aaron Curry,PIT,2023,Aaron Curry,ILB,ILB,Inside linebackers,False
 Aaron Curry,PIT,2024,Aaron Curry,ILB,ILB,Inside linebackers,False
-Aaron Curry,SEA,2020,Aaron Curry,DEF_ASST;LB,LB,Defensive assistant/linebackers,False
-Aaron Curry,SEA,2021,Aaron Curry,DEF_ASST;LB,LB,Defensive assistant/linebackers,False
+Aaron Curry,SEA,2020,Aaron Curry,DEF_ASST;LB,,Defensive assistant/linebackers,False
+Aaron Curry,SEA,2021,Aaron Curry,DEF_ASST;LB,,Defensive assistant/linebackers,False
 Aaron Curry,SEA,2022,Aaron Curry,DE;DL,DE,Assistant defensive line/defensive ends,False
 Aaron Glenn,CLE,2014,Aaron Glenn,DB,,Assistant defensive backs,False
 Aaron Glenn,CLE,2015,Aaron Glenn,CB;DB,CB,Assistant secondary/cornerbacks,False
@@ -111,7 +111,7 @@ Adam Zimmer,MIN,2018,Adam Zimmer,LB,LB,Linebackers,False
 Adam Zimmer,MIN,2019,Adam Zimmer,LB,LB,Linebackers,False
 Adam Zimmer,MIN,2020,Adam Zimmer,DC;LB,DC;LB,Co-defensive coordinator/linebackers,False
 Adam Zimmer,MIN,2021,Adam Zimmer,DC;LB,DC;LB,Co-defensive coordinator/linebackers,False
-Adam Zimmer,NO,2009,Adam Zimmer,DEF_ASST;LB,LB,Defensive assistant/linebackers,False
+Adam Zimmer,NO,2009,Adam Zimmer,DEF_ASST;LB,,Defensive assistant/linebackers,False
 Aden Durde,ATL,2018,Aden Durde,DEF_ASST,,Defensive quality control,False
 Aden Durde,ATL,2019,Aden Durde,DEF_ASST,,Defensive assistant,False
 Aden Durde,ATL,2020,Aden Durde,OLB,OLB,Outside linebackers,False
@@ -149,7 +149,7 @@ Al Harris,DAL,2021,Al Harris,DB,DB,Defensive backs,False
 Al Harris,DAL,2022,Al Harris,DB,DB,Defensive backs,False
 Al Harris,DAL,2023,Al Harris,DB,DB,Defensive backs,False
 Al Harris,DAL,2024,Al Harris,AHC;DB,AHC;DB,Assistant head coach/defensive backs,False
-Al Harris,KC,2013,Al Harris,DB;DEF_ASST,DB,Defensive assistant/secondary,False
+Al Harris,KC,2013,Al Harris,DB;DEF_ASST,,Defensive assistant/secondary,False
 Al Harris,KC,2014,Al Harris,DB,,Assistant secondary,False
 Al Harris,KC,2015,Al Harris,DB,,Assistant secondary,False
 Al Harris,KC,2016,Al Harris,CB;DB,CB;DB,Secondary/cornerbacks,False
@@ -239,7 +239,7 @@ Albert Lewis,LAC,2005,Albert Lewis,DB,,Assistant secondary,False
 Aldrick Robinson,MIA,2022,Aldrick Robinson,OFF_ASST,,Offensive assistant,False
 Alex Gibbs,ATL,2004,Alex Gibbs,AHC;OL,AHC;OL,Assistant head coach/offensive line,False
 Alex Gibbs,ATL,2005,Alex Gibbs,OFF_ASST,,Consultant,False
-Alex Gibbs,ATL,2006,Alex Gibbs,OFF_ASST;OL,OL,Offensive line/consultant,False
+Alex Gibbs,ATL,2006,Alex Gibbs,OFF_ASST;OL,,Offensive line/consultant,False
 Alex Gibbs,DEN,1999,Alex Gibbs,AHC;OL,AHC;OL,Assistant head coach/offensive line,False
 Alex Gibbs,DEN,2000,Alex Gibbs,AHC;OL,AHC;OL,Assistant head coach/offensive line,False
 Alex Gibbs,DEN,2001,Alex Gibbs,AHC;OL,AHC;OL,Assistant head coach/offensive line,False
@@ -422,7 +422,7 @@ Andrew Weidinger,TB,2018,Andrew Weidinger,OFF_ASST;WR,,Assistant wide receivers/
 Andy Bischoff,BAL,2015,Andy Bischoff,OFF_ASST,,Offensive quality control,False
 Andy Bischoff,BAL,2016,Andy Bischoff,OFF_ASST,,Offensive assistant,False
 Andy Bischoff,BAL,2017,Andy Bischoff,OFF_ASST,,Offensive assistant,False
-Andy Bischoff,BAL,2018,Andy Bischoff,OFF_ASST;TE,TE,Tight ends/offensive assistant,False
+Andy Bischoff,BAL,2018,Andy Bischoff,OFF_ASST;TE,,Tight ends/offensive assistant,False
 Andy Bischoff,BAL,2019,Andy Bischoff,TE,,Assistant tight ends,False
 Andy Bischoff,BAL,2020,Andy Bischoff,TE,,Assistant tight ends,False
 Andy Bischoff,CHI,2013,Andy Bischoff,TE,TE,Tight ends,False
@@ -544,8 +544,8 @@ Anthony Lynn,DEN,2000,Anthony Lynn,ST_ASST,,Special teams assistant,False
 Anthony Lynn,DEN,2001,Anthony Lynn,ST_ASST,,Special teams assistant,False
 Anthony Lynn,DEN,2002,Anthony Lynn,ST_ASST,,Special teams assistant,False
 Anthony Lynn,DET,2021,Anthony Lynn,OC,OC,Offensive coordinator,False
-Anthony Lynn,JAX,2003,Anthony Lynn,RB;ST_ASST,RB,Running backs/assistant special teams,False
-Anthony Lynn,JAX,2004,Anthony Lynn,RB;ST_ASST,RB,Running backs/assistant special teams,False
+Anthony Lynn,JAX,2003,Anthony Lynn,RB;ST_ASST,,Running backs/assistant special teams,False
+Anthony Lynn,JAX,2004,Anthony Lynn,RB;ST_ASST,,Running backs/assistant special teams,False
 Anthony Lynn,LAC,2017,Anthony Lynn,HC,HC,Head coach,False
 Anthony Lynn,LAC,2018,Anthony Lynn,HC,HC,Head coach,False
 Anthony Lynn,LAC,2019,Anthony Lynn,HC,HC,Head coach,False
@@ -633,8 +633,8 @@ Arthur Smith,TEN,2018,Arthur Smith,TE,TE,Tight ends,False
 Arthur Smith,TEN,2019,Arthur Smith,OC,OC,Offensive coordinator,False
 Arthur Smith,TEN,2020,Arthur Smith,OC,OC,Offensive coordinator,False
 Ashton Grant,CLE,2022,Ashton Grant,OFF_ASST,,Offensive quality control,False
-Ashton Grant,CLE,2023,Ashton Grant,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
-Ashton Grant,CLE,2024,Ashton Grant,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
+Ashton Grant,CLE,2023,Ashton Grant,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
+Ashton Grant,CLE,2024,Ashton Grant,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
 Ashton Grant,NE,2025,Ashton Grant,QB,QB,Quarterbacks,False
 Ashton Grant,NE,2026,Ashton Grant,QB,QB,Quarterbacks,False
 Aubrayo Franklin,SF,2015,Aubrayo Franklin,DEF_ASST,,Defensive assistant,False
@@ -684,11 +684,11 @@ Ben Bloom,CLE,2020,Ben Bloom,DEF_ASST,,Senior defensive assistant,False
 Ben Bloom,CLE,2021,Ben Bloom,RGC_D,RGC_D,Defensive run game coordinator,False
 Ben Bloom,CLE,2022,Ben Bloom,RGC_D,RGC_D,Run game coordinator,False
 Ben Bloom,CLE,2023,Ben Bloom,DL,DL,Defensive line,False
-Ben Bloom,DAL,2011,Ben Bloom,DEF_ASST;LB,LB,Defensive quality control/linebackers,False
-Ben Bloom,DAL,2012,Ben Bloom,DEF_ASST;LB,LB,Defensive quality control/linebackers,False
-Ben Bloom,DAL,2013,Ben Bloom,DEF_ASST;LB,LB,Defensive quality control/linebackers,False
-Ben Bloom,DAL,2014,Ben Bloom,DEF_ASST;LB,LB,Defensive quality control/linebackers,False
-Ben Bloom,DAL,2015,Ben Bloom,DEF_ASST;LB,LB,Defensive quality control/linebackers,False
+Ben Bloom,DAL,2011,Ben Bloom,DEF_ASST;LB,,Defensive quality control/linebackers,False
+Ben Bloom,DAL,2012,Ben Bloom,DEF_ASST;LB,,Defensive quality control/linebackers,False
+Ben Bloom,DAL,2013,Ben Bloom,DEF_ASST;LB,,Defensive quality control/linebackers,False
+Ben Bloom,DAL,2014,Ben Bloom,DEF_ASST;LB,,Defensive quality control/linebackers,False
+Ben Bloom,DAL,2015,Ben Bloom,DEF_ASST;LB,,Defensive quality control/linebackers,False
 Ben Bloom,DAL,2016,Ben Bloom,DE,DE,Defensive ends,False
 Ben Bloom,DAL,2018,Ben Bloom,LB,LB,Linebackers,False
 Ben Bloom,DAL,2019,Ben Bloom,LB,LB,Linebackers,False
@@ -837,7 +837,7 @@ Bernie Parmalee,MIA,2004,Bernie Parmalee,TE,TE,Tight ends,False
 Bill Arnsparger,LAC,2002,Bill Arnsparger,AHC,AHC,Associate head coach/defense,False
 Bill Arnsparger,WAS,2001,Bill Arnsparger,DEF_ASST,,Defensive assistant,False
 Bill Bates,DAL,2001,Bill Bates,NICKEL,NICKEL,Defensive nickel,False
-Bill Bates,DAL,2002,Bill Bates,DEF_ASST;NICKEL,NICKEL,Defensive nickel Package/Assistant,False
+Bill Bates,DAL,2002,Bill Bates,DEF_ASST;NICKEL,,Defensive nickel Package/Assistant,False
 Bill Bates,JAX,2003,Bill Bates,STC,STC,Special teams coordinator,False
 Bill Belichick,NE,2000,Bill Belichick,HC,HC,Head coach,False
 Bill Belichick,NE,2001,Bill Belichick,HC,HC,Head coach,False
@@ -1080,7 +1080,7 @@ Bo Hardegree,LV,2023,Bo Hardegree,OC;QB,OC;QB,Interim offensive coordinator/quar
 Bo Hardegree,MIA,2016,Bo Hardegree,QB,QB,Quarterbacks,False
 Bo Hardegree,MIA,2017,Bo Hardegree,QB,QB,Quarterbacks,False
 Bo Hardegree,MIA,2018,Bo Hardegree,QB,QB,Quarterbacks,False
-Bo Hardegree,NE,2021,Bo Hardegree,OFF_ASST;QB,QB,Quality control/quarterbacks,False
+Bo Hardegree,NE,2021,Bo Hardegree,OFF_ASST;QB,,Quality control/quarterbacks,False
 Bo Hardegree,NYJ,2019,Bo Hardegree,OFF_ASST,,Offensive assistant,False
 Bo Hardegree,NYJ,2020,Bo Hardegree,OFF_ASST,,Offensive assistant,False
 Bo Hardegree,TEN,2024,Bo Hardegree,QB,QB,Quarterbacks,False
@@ -1596,9 +1596,9 @@ Brian Billick,BAL,2005,Brian Billick,HC,HC,Head coach,False
 Brian Billick,BAL,2006,Brian Billick,HC,HC,Head coach,False
 Brian Billick,BAL,2007,Brian Billick,HC,HC,Head coach,False
 Brian Bratton,IND,2022,Brian Bratton,OFF_ASST,,Offensive quality control,False
-Brian Bratton,IND,2023,Brian Bratton,OFF_ASST;WR,WR,Offensive quality control/wide receivers,False
-Brian Bratton,IND,2024,Brian Bratton,OFF_ASST;WR,WR,Offensive quality control/wide receivers,False
-Brian Bratton,IND,2025,Brian Bratton,OFF_ASST;WR,WR,Offensive quality control/wide receivers,False
+Brian Bratton,IND,2023,Brian Bratton,OFF_ASST;WR,,Offensive quality control/wide receivers,False
+Brian Bratton,IND,2024,Brian Bratton,OFF_ASST;WR,,Offensive quality control/wide receivers,False
+Brian Bratton,IND,2025,Brian Bratton,OFF_ASST;WR,,Offensive quality control/wide receivers,False
 Brian Callahan,CIN,2019,Brian Callahan,OC,OC,Offensive coordinator,False
 Brian Callahan,CIN,2020,Brian Callahan,OC,OC,Offensive coordinator,False
 Brian Callahan,CIN,2021,Brian Callahan,OC,OC,Offensive coordinator,False
@@ -1609,7 +1609,7 @@ Brian Callahan,DEN,2011,Brian Callahan,OFF_ASST,,Offensive quality control,False
 Brian Callahan,DEN,2012,Brian Callahan,OFF_ASST,,Offensive quality control,False
 Brian Callahan,DEN,2013,Brian Callahan,OFF_ASST,,Offensive assistant,False
 Brian Callahan,DEN,2014,Brian Callahan,OFF_ASST,,Offensive assistant,False
-Brian Callahan,DEN,2015,Brian Callahan,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
+Brian Callahan,DEN,2015,Brian Callahan,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
 Brian Callahan,DET,2016,Brian Callahan,QB,QB,Quarterbacks,False
 Brian Callahan,DET,2017,Brian Callahan,QB,QB,Quarterbacks,False
 Brian Callahan,LV,2018,Brian Callahan,QB,QB,Quarterbacks,False
@@ -1805,7 +1805,7 @@ Brian Xanders,ATL,1999,Brian Xanders,DEF_ASST,,Defensive quality control,False
 Brian Young,NO,2010,Brian Young,DEF_ASST,,Defensive assistant,False
 Brian Young,NO,2011,Brian Young,DEF_ASST,,Defensive assistant,False
 Brian Young,NO,2012,Brian Young,DEF_ASST,,Defensive assistant,False
-Brian Young,NO,2013,Brian Young,DEF_ASST;LB,LB,Defensive assistant/linebackers,False
+Brian Young,NO,2013,Brian Young,DEF_ASST;LB,,Defensive assistant/linebackers,False
 Brian Young,NO,2014,Brian Young,LB,,Assistant linebackers,False
 Brian Young,NO,2015,Brian Young,OLB,OLB,Outside linebackers,False
 Brian Young,NO,2016,Brian Young,PASS_RUSH,,Pass rush specialist,False
@@ -2089,8 +2089,8 @@ Chad O'Shea,NE,2015,Chad O'Shea,WR,WR,Wide receivers,False
 Chad O'Shea,NE,2016,Chad O'Shea,WR,WR,Wide receivers,False
 Chad O'Shea,NE,2017,Chad O'Shea,WR,WR,Wide receivers,False
 Chad O'Shea,NE,2018,Chad O'Shea,WR,WR,Wide receivers,False
-Chad Walker,ATL,2015,Chad Walker,DB;DEF_ASST,DB,Defensive assistant/defensive backs,False
-Chad Walker,ATL,2016,Chad Walker,DB;DEF_ASST,DB,Defensive assistant/defensive backs,False
+Chad Walker,ATL,2015,Chad Walker,DB;DEF_ASST,,Defensive assistant/defensive backs,False
+Chad Walker,ATL,2016,Chad Walker,DB;DEF_ASST,,Defensive assistant/defensive backs,False
 Chad Walker,ATL,2018,Chad Walker,OFF_ASST,,Offensive assistant,False
 Chad Walker,ATL,2019,Chad Walker,DEF_ASST,,Defensive assistant,False
 Chad Walker,ATL,2020,Chad Walker,S,S,Safeties,False
@@ -2533,7 +2533,7 @@ Chuck Bullough,CHI,1999,Chuck Bullough,DEF_ASST,,Defensive quality control,False
 Chuck Bullough,CHI,2000,Chuck Bullough,DEF_ASST,,Defensive quality control,False
 Chuck Bullough,CHI,2001,Chuck Bullough,DEF_ASST,,Defensive quality control,False
 Chuck Bullough,CHI,2002,Chuck Bullough,DEF_ASST,,Defensive quality control,False
-Chuck Bullough,CHI,2003,Chuck Bullough,DB;DEF_ASST;ST_ASST,DB,Assistant defensive backs/secondary/assistant special teams/defensive quality control,False
+Chuck Bullough,CHI,2003,Chuck Bullough,DB;DEF_ASST;ST_ASST,,Assistant defensive backs/secondary/assistant special teams/defensive quality control,False
 Chuck Bullough,CLE,2011,Chuck Bullough,DEF_ASST,,Defensive assistant,False
 Chuck Bullough,CLE,2012,Chuck Bullough,DEF_ASST,,Defensive assistant,False
 Chuck Cecil,LA,2012,Chuck Cecil,DB,DB,Defensive backs,False
@@ -2648,7 +2648,7 @@ Clayton Lopez,LV,2012,Clayton Lopez,DB,DB,Defensive backs,False
 Clayton Lopez,LV,2013,Clayton Lopez,DB,DB,Defensive backs,False
 Clayton Lopez,SEA,1999,Clayton Lopez,DEF_ASST,,Defensive quality control,False
 Clayton Lopez,SEA,2000,Clayton Lopez,DEF_ASST,,Defensive quality control,False
-Clayton Lopez,SEA,2002,Clayton Lopez,DB;DEF_ASST,DB,Quality Control / Assistant Defensive Backs (Secondary) Coach,False
+Clayton Lopez,SEA,2002,Clayton Lopez,DB;DEF_ASST,,Quality Control / Assistant Defensive Backs (Secondary) Coach,False
 Clint Hurtt,CHI,2014,Clint Hurtt,DL,,Assistant defensive line,False
 Clint Hurtt,CHI,2015,Clint Hurtt,OLB,OLB,Outside linebackers,False
 Clint Hurtt,CHI,2016,Clint Hurtt,OLB,OLB,Outside linebackers,False
@@ -2722,7 +2722,7 @@ Connor Embree,KC,2022,Connor Embree,OFF_ASST,,Offensive quality control,False
 Connor Embree,KC,2023,Connor Embree,WR,WR,Wide receivers,False
 Connor Embree,KC,2024,Connor Embree,WR,WR,Wide receivers,False
 Connor Embree,KC,2025,Connor Embree,WR,WR,Wide receivers,False
-Connor Senger,ARI,2022,Connor Senger,OFF_ASST;QB,QB,Bill Bidwill Fellowship/quarterbacks,False
+Connor Senger,ARI,2022,Connor Senger,OFF_ASST;QB,,Bill Bidwill Fellowship/quarterbacks,False
 Connor Senger,ARI,2023,Connor Senger,OFF_ASST,,Offensive quality control,False
 Connor Senger,ARI,2024,Connor Senger,QB,,Assistant quarterbacks,False
 Connor Senger,ARI,2025,Connor Senger,PGC_O,PGC_O,Pass game specialist,False
@@ -2740,7 +2740,7 @@ Cory Harkey,GB,2025,Cory Harkey,ST_ASST,,Special teams quality control,False
 Cory Harkey,GB,2026,Cory Harkey,ST_ASST,,Assistant special teams,False
 Cory Undlin,CLE,2005,Cory Undlin,DEF_ASST,,Defensive quality control,False
 Cory Undlin,CLE,2006,Cory Undlin,DEF_ASST,,Defensive quality control,False
-Cory Undlin,CLE,2007,Cory Undlin,DB;ST_ASST,DB,Assistant special teams/secondary,False
+Cory Undlin,CLE,2007,Cory Undlin,DB;ST_ASST,,Assistant special teams/secondary,False
 Cory Undlin,CLE,2008,Cory Undlin,DB,DB,Defensive backs,False
 Cory Undlin,DEN,2012,Cory Undlin,DEF_ASST,,Defensive quality control,False
 Cory Undlin,DEN,2013,Cory Undlin,DB,DB,Secondary,False
@@ -2801,7 +2801,7 @@ Craig Robertson,BUF,2026,Craig Robertson,DEF_ASST,,Defensive quality control,Fal
 Craig Ver Steeg,BAL,2008,Craig Ver Steeg,OFF_ASST,,Offensive assistant,False
 Craig Ver Steeg,BAL,2009,Craig Ver Steeg,OFF_ASST,,Offensive assistant,False
 Craig Ver Steeg,BAL,2010,Craig Ver Steeg,OFF_ASST,,Offensive assistant,False
-Craig Ver Steeg,BAL,2011,Craig Ver Steeg,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
+Craig Ver Steeg,BAL,2011,Craig Ver Steeg,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
 Craig Ver Steeg,BAL,2012,Craig Ver Steeg,OFF_ASST,,Senior offensive assistant,False
 Craig Ver Steeg,BAL,2013,Craig Ver Steeg,OFF_ASST,,Senior offensive assistant,False
 Craig Ver Steeg,BAL,2014,Craig Ver Steeg,OFF_ASST,,Senior offensive assistant,False
@@ -2818,8 +2818,8 @@ Cris Dishman,LAC,2010,Cris Dishman,DB,,Assistant secondary,False
 Cris Dishman,LAC,2011,Cris Dishman,DB,,Assistant secondary,False
 Cris Dishman,LAC,2012,Cris Dishman,DB,,Assistant secondary,False
 Curtis Fuller,CAR,2013,Curtis Fuller,ST_ASST,,Administrative assistant,False
-Curtis Fuller,CAR,2014,Curtis Fuller,DB;DEF_ASST,DB,Defensive assistant/defensive backs,False
-Curtis Fuller,CAR,2015,Curtis Fuller,NICKEL;ST_ASST,NICKEL,Assistant special teams/nickelbacks,False
+Curtis Fuller,CAR,2014,Curtis Fuller,DB;DEF_ASST,,Defensive assistant/defensive backs,False
+Curtis Fuller,CAR,2015,Curtis Fuller,NICKEL;ST_ASST,,Assistant special teams/nickelbacks,False
 Curtis Fuller,CAR,2016,Curtis Fuller,DB;NICKEL,NICKEL,Assistant defensive backs/nickelbacks,False
 Curtis Fuller,CAR,2017,Curtis Fuller,DB,DB,Secondary,False
 Curtis Fuller,GB,2009,Curtis Fuller,ST_ASST,,Assistant special teams,False
@@ -2890,8 +2890,8 @@ Dale Lindsey,WAS,2004,Dale Lindsey,LB,LB,Linebackers,False
 Dale Lindsey,WAS,2005,Dale Lindsey,LB,LB,Linebackers,False
 Dale Lindsey,WAS,2006,Dale Lindsey,LB,LB,Linebackers,False
 Dameyune Craig,MIA,2005,Dameyune Craig,ST_ASST,,Special teams assistant,False
-Damione Lewis,SEA,2020,Damione Lewis,DEF_ASST;DL,DL,Defensive assistant/defensive line,False
-Damione Lewis,SEA,2021,Damione Lewis,DEF_ASST;DL,DL,Defensive assistant/defensive line,False
+Damione Lewis,SEA,2020,Damione Lewis,DEF_ASST;DL,,Defensive assistant/defensive line,False
+Damione Lewis,SEA,2021,Damione Lewis,DEF_ASST;DL,,Defensive assistant/defensive line,False
 Damione Lewis,SEA,2022,Damione Lewis,DL;DT,DT,Assistant defensive line/defensive tackles,False
 Damione Lewis,SEA,2023,Damione Lewis,DL;DT,DT,Assistant defensive line/defensive tackles,False
 Dan Campbell,DET,2021,Dan Campbell,HC,HC,Head coach,False
@@ -2933,9 +2933,9 @@ Dan Parsons,BAL,2018,Dan Parsons,SUPPORT,,Assistant to the head coach,False
 Dan Parsons,BAL,2019,Dan Parsons,SUPPORT,,Assistant to the head coach,False
 Dan Parsons,BAL,2020,Dan Parsons,SUPPORT,,Assistant to the head coach,False
 Dan Parsons,BAL,2021,Dan Parsons,SUPPORT,,Assistant to the Head Coach,False
-Dan Pitcher,CIN,2016,Dan Pitcher,OFF_ASST;WR,WR,Offensive assistant/wide receivers,False
-Dan Pitcher,CIN,2017,Dan Pitcher,OFF_ASST;WR,WR,Offensive assistant/wide receivers,False
-Dan Pitcher,CIN,2018,Dan Pitcher,OFF_ASST;WR,WR,Offensive assistant/wide receivers,False
+Dan Pitcher,CIN,2016,Dan Pitcher,OFF_ASST;WR,,Offensive assistant/wide receivers,False
+Dan Pitcher,CIN,2017,Dan Pitcher,OFF_ASST;WR,,Offensive assistant/wide receivers,False
+Dan Pitcher,CIN,2018,Dan Pitcher,OFF_ASST;WR,,Offensive assistant/wide receivers,False
 Dan Pitcher,CIN,2019,Dan Pitcher,QB,,Assistant quarterbacks,False
 Dan Pitcher,CIN,2020,Dan Pitcher,QB,QB,Quarterbacks,False
 Dan Pitcher,CIN,2021,Dan Pitcher,QB,QB,Quarterbacks,False
@@ -3364,9 +3364,9 @@ Dave Merritt,KC,2025,Dave Merritt,DB,DB,Defensive backs,False
 Dave Merritt,KC,2026,Dave Merritt,DB,DB,Defensive backs,False
 Dave Merritt,NYG,2016,Dave Merritt,DB;S,DB;S,Secondary/safeties,False
 Dave Merritt,NYG,2017,Dave Merritt,DB;S,DB;S,Secondary/safeties,False
-Dave Merritt,NYJ,2001,Dave Merritt,DEF_ASST;LB,LB,Defensive assistant/linebackers,False
-Dave Merritt,NYJ,2002,Dave Merritt,DEF_ASST;LB,LB,Defensive assistant/linebackers,False
-Dave Merritt,NYJ,2003,Dave Merritt,DEF_ASST;LB,LB,Defensive assistant/linebackers,False
+Dave Merritt,NYJ,2001,Dave Merritt,DEF_ASST;LB,,Defensive assistant/linebackers,False
+Dave Merritt,NYJ,2002,Dave Merritt,DEF_ASST;LB,,Defensive assistant/linebackers,False
+Dave Merritt,NYJ,2003,Dave Merritt,DEF_ASST;LB,,Defensive assistant/linebackers,False
 Dave Ragone,ATL,2021,Dave Ragone,OC,OC,Offensive coordinator,False
 Dave Ragone,ATL,2022,Dave Ragone,OC,OC,Offensive coordinator,False
 Dave Ragone,ATL,2023,Dave Ragone,OC,OC,Offensive coordinator,False
@@ -3377,7 +3377,7 @@ Dave Ragone,CHI,2019,Dave Ragone,QB,QB,Quarterbacks,False
 Dave Ragone,CHI,2020,Dave Ragone,PGC_O,PGC_O,Pass game coordinator,False
 Dave Ragone,LA,2024,Dave Ragone,QB,QB,Quarterbacks,False
 Dave Ragone,LA,2025,Dave Ragone,QB,QB,Quarterbacks,False
-Dave Ragone,LA,2026,Dave Ragone,OFF_ASST;QB,QB,Associate coordinator/quarterbacks,False
+Dave Ragone,LA,2026,Dave Ragone,OFF_ASST;QB,,Associate coordinator/quarterbacks,False
 Dave Ragone,TEN,2011,Dave Ragone,WR,WR,Wide receivers,False
 Dave Ragone,TEN,2012,Dave Ragone,WR,WR,Wide receivers,False
 Dave Ragone,TEN,2013,Dave Ragone,QB,QB,Quarterbacks,False
@@ -3599,7 +3599,7 @@ DeWayne Walker,JAX,2013,DeWayne Walker,DB,DB,Defensive backs,False
 DeWayne Walker,JAX,2014,DeWayne Walker,DB,DB,Defensive backs,False
 DeWayne Walker,JAX,2015,DeWayne Walker,DB,DB,Defensive backs,False
 DeWayne Walker,JAX,2016,DeWayne Walker,DB,DB,Defensive backs,False
-DeWayne Walker,NE,1999,DeWayne Walker,DB;DEF_ASST,DB,Defensive assistant/secondary,False
+DeWayne Walker,NE,1999,DeWayne Walker,DB;DEF_ASST,,Defensive assistant/secondary,False
 DeWayne Walker,NE,2000,DeWayne Walker,DEF_ASST,,Defensive assistant,False
 DeWayne Walker,NYG,2002,DeWayne Walker,DB,DB,Defensive backs,False
 DeWayne Walker,WAS,2004,DeWayne Walker,CB;DB,CB;DB,Secondary/corners,False
@@ -3817,7 +3817,6 @@ Dick LeBeau,TEN,2016,Dick LeBeau,AHC;DC,AHC;DC,Assistant head coach/defensive co
 Dick LeBeau,TEN,2017,Dick LeBeau,AHC;DC,AHC;DC,Assistant head coach/defensive coordinator,False
 Dick Rehbein,NE,2000,Dick Rehbein,QB,QB,Quarterbacks,False
 Dick Rehbein,NE,2001,Dick Rehbein,QB,QB,Quarterbacks,False
-Dick Tomey,SF,2003,Dick Tomey,DEF_ASST,,Defensive assistant,False
 Dick Vermeil,KC,2001,Dick Vermeil,HC,HC,Head coach,False
 Dick Vermeil,KC,2002,Dick Vermeil,HC,HC,Head coach,False
 Dick Vermeil,KC,2003,Dick Vermeil,HC,HC,Head coach,False
@@ -3834,7 +3833,7 @@ Dino Vasso,KC,2013,Dino Vasso,DEF_ASST,,Coaching assistant,False
 Dino Vasso,KC,2014,Dino Vasso,DEF_ASST,,Coaching assistant,False
 Dino Vasso,KC,2015,Dino Vasso,DEF_ASST,,Coaching assistant,False
 Dino Vasso,PHI,2016,Dino Vasso,DB;DEF_ASST,,Defensive quality control/assistant secondary,False
-Dino Vasso,PHI,2017,Dino Vasso,DB;DEF_ASST,DB,Defensive quality control/secondary,False
+Dino Vasso,PHI,2017,Dino Vasso,DB;DEF_ASST,,Defensive quality control/secondary,False
 Dino Vasso,PHI,2018,Dino Vasso,DB;DEF_ASST,,Defensive quality control/assistant secondary,False
 Dino Vasso,PHI,2019,Dino Vasso,DB,,Assistant secondary,False
 Dino Vasso,PHI,2020,Dino Vasso,DEF_ASST,,Assistant coordinator/defense,False
@@ -3883,7 +3882,7 @@ Dom Capers,JAX,2019,Dom Capers,DEF_ASST,,Senior defensive assistant,False
 Dom Capers,MIA,2006,Dom Capers,DC,DC,Defensive coordinator,False
 Dom Capers,MIA,2007,Dom Capers,DC,DC,Defensive coordinator,False
 Dom Capers,MIN,2020,Dom Capers,DEF_ASST,,Senior defensive assistant,False
-Dom Capers,NE,2008,Dom Capers,DB;DEF_ASST,DB,Special assistant/secondary,False
+Dom Capers,NE,2008,Dom Capers,DB;DEF_ASST,,Special assistant/secondary,False
 Domata Peko,PIT,2026,Domata Peko,DL,DL,Defensive line,False
 Don Blackmon,ATL,1999,Don Blackmon,LB,LB,Linebackers,False
 Don Blackmon,ATL,2000,Don Blackmon,LB,LB,Linebackers,False
@@ -3934,7 +3933,7 @@ Don Martindale,LV,2007,Don Martindale,LB,LB,Linebackers,False
 Don Martindale,LV,2008,Don Martindale,LB,LB,Linebackers,False
 Don Martindale,NYG,2022,Don Martindale,DC,DC,Defensive coordinator,False
 Don Martindale,NYG,2023,Don Martindale,DC,DC,Defensive coordinator,False
-Don Shumpert,ARI,2019,Don Shumpert,OFF_ASST;RB,RB,Bill bidwill coaching fellowship/running backs,False
+Don Shumpert,ARI,2019,Don Shumpert,OFF_ASST;RB,,Bill bidwill coaching fellowship/running backs,False
 Don Shumpert,ARI,2020,Don Shumpert,OFF_ASST,,Offensive assistant,False
 Don Shumpert,ARI,2021,Don Shumpert,OFF_ASST,,Offensive assistant,False
 Donald D'Alesio,BAL,2025,Donald D'Alesio,DB,DB,Defensive backs,False
@@ -3970,8 +3969,8 @@ Doug Colman,HOU,2014,Doug Colman,ST_ASST,,Assistant special teams,False
 Doug Colman,HOU,2015,Doug Colman,ST_ASST,,Assistant special teams,False
 Doug Colman,HOU,2016,Doug Colman,ST_ASST,,Assistant special teams,False
 Doug Colman,HOU,2017,Doug Colman,ST_ASST,,Assistant special teams coordinator,False
-Doug Mallory,ATL,2015,Doug Mallory,DEF_ASST;LB,LB,Defensive assistant/linebackers,False
-Doug Mallory,ATL,2016,Doug Mallory,DEF_ASST;LB,LB,Defensive assistant/linebackers,False
+Doug Mallory,ATL,2015,Doug Mallory,DEF_ASST;LB,,Defensive assistant/linebackers,False
+Doug Mallory,ATL,2016,Doug Mallory,DEF_ASST;LB,,Defensive assistant/linebackers,False
 Doug Mallory,ATL,2017,Doug Mallory,DB,DB,Defensive backs,False
 Doug Mallory,ATL,2018,Doug Mallory,DB,DB,Defensive backs,False
 Doug Mallory,ATL,2019,Doug Mallory,DB,DB,Defensive backs,False
@@ -4661,10 +4660,10 @@ Geep Chryst,ARI,2001,Geep Chryst,QB,QB,Quarterbacks,False
 Geep Chryst,ARI,2002,Geep Chryst,QB,QB,Quarterbacks,False
 Geep Chryst,ARI,2003,Geep Chryst,QB,QB,Quarterbacks,False
 Geep Chryst,CAR,2006,Geep Chryst,OFF_ASST,,Offensive quality control,False
-Geep Chryst,CAR,2007,Geep Chryst,OFF_ASST;TE,TE,Offensive quality control/tight ends,False
-Geep Chryst,CAR,2008,Geep Chryst,OFF_ASST;TE,TE,Offensive quality control/tight ends,False
-Geep Chryst,CAR,2009,Geep Chryst,OFF_ASST;TE,TE,Offensive quality control/tight ends,False
-Geep Chryst,CAR,2010,Geep Chryst,OFF_ASST;TE,TE,Offensive quality control/tight ends,False
+Geep Chryst,CAR,2007,Geep Chryst,OFF_ASST;TE,,Offensive quality control/tight ends,False
+Geep Chryst,CAR,2008,Geep Chryst,OFF_ASST;TE,,Offensive quality control/tight ends,False
+Geep Chryst,CAR,2009,Geep Chryst,OFF_ASST;TE,,Offensive quality control/tight ends,False
+Geep Chryst,CAR,2010,Geep Chryst,OFF_ASST;TE,,Offensive quality control/tight ends,False
 Geep Chryst,DEN,2017,Geep Chryst,TE,TE,Tight ends,False
 Geep Chryst,DEN,2018,Geep Chryst,TE,TE,Tight ends,False
 Geep Chryst,LAC,1999,Geep Chryst,OC;QB,OC;QB,Offensive coordinator/quarterbacks,False
@@ -4939,7 +4938,7 @@ Greg Brown,ATL,2001,Greg Brown,DB,DB,Secondary,False
 Greg Brown,NO,2002,Greg Brown,DEF_ASST,,Defensive assistant/quality control,False
 Greg Brown,NO,2003,Greg Brown,CB;DB,CB;DB,Secondary/cornerbacks,False
 Greg Brown,NO,2004,Greg Brown,CB;DB,CB;DB,Secondary/cornerbacks,False
-Greg Brown,NO,2005,Greg Brown,CB;DEF_ASST,CB,Defensive assistant/cornerbacks,False
+Greg Brown,NO,2005,Greg Brown,CB;DEF_ASST,,Defensive assistant/cornerbacks,False
 Greg Brown,SF,1999,Greg Brown,DB,DB,Defensive backs,False
 Greg Burns,TB,2006,Greg Burns,DB,DB,Defensive backs,False
 Greg Ellis,DAL,2024,Greg Ellis,DEF_ASST;DL,,Assistant defensive line/quality control,False
@@ -5577,7 +5576,7 @@ James O'Neil,BUF,2013,Jim O'Neil,LB,LB,Linebackers,False
 James O'Neil,CLE,2014,Jim O'Neil,DC,DC,Defensive coordinator,False
 James O'Neil,CLE,2015,Jim O'Neil,DC,DC,Defensive coordinator,False
 James O'Neil,DET,2024,Jim O'Neil,DEF_ASST,,Defensive assistant,False
-James O'Neil,DET,2025,Jim O'Neil,DEF_ASST;S,S,Defensive assistant/safeties,False
+James O'Neil,DET,2025,Jim O'Neil,DEF_ASST;S,,Defensive assistant/safeties,False
 James O'Neil,DET,2026,Jim O'Neil,AHC;S,AHC;S,Assistant head coach/safeties,False
 James O'Neil,LV,2018,Jim O'Neil,DEF_ASST,,Senior defensive assistant,False
 James O'Neil,LV,2019,Jim O'Neil,DB,DB,Defensive backs,False
@@ -5649,7 +5648,7 @@ James Urban,PHI,2008,James Urban,OFF_ASST,,Offensive quality control,False
 James Urban,PHI,2009,James Urban,QB,QB,Quarterbacks,False
 James Urban,PHI,2010,James Urban,QB,QB,Quarterbacks,False
 James Willis,NO,2015,James Willis,DEF_ASST,,Defensive assistant,False
-James Willis,NO,2016,James Willis,DEF_ASST;LB,LB,Defensive assistant/linebackers,False
+James Willis,NO,2016,James Willis,DEF_ASST;LB,,Defensive assistant/linebackers,False
 Jason Brooks,BAL,2009,Jason Brooks,OFF_ASST,,Assistant to the offense,False
 Jason Brooks,BAL,2010,Jason Brooks,OFF_ASST,,Assistant to the offense,False
 Jason Brooks,BAL,2011,Jason Brooks,OFF_ASST,,Offensive quality control,False
@@ -5695,7 +5694,7 @@ Jason Michael,PHI,2023,Jason Michael,TE,TE,Tight ends,False
 Jason Michael,PHI,2024,Jason Michael,TE,TE,Tight ends,False
 Jason Michael,PHI,2025,Jason Michael,TE,TE,Tight ends,False
 Jason Michael,SF,2009,Jason Michael,OFF_ASST,,Offensive assistant,False
-Jason Michael,SF,2010,Jason Michael,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
+Jason Michael,SF,2010,Jason Michael,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
 Jason Michael,TEN,2014,Jason Michael,OC,OC,Offensive coordinator,False
 Jason Michael,TEN,2015,Jason Michael,OC,OC,Offensive coordinator,False
 Jason Michael,TEN,2016,Jason Michael,QB,QB,Quarterbacks,False
@@ -5739,10 +5738,10 @@ Jason Tarver,LV,2014,Jason Tarver,DC,DC,Defensive coordinator,False
 Jason Tarver,SF,2001,Jason Tarver,OFF_ASST,,Offensive quality control,False
 Jason Tarver,SF,2002,Jason Tarver,OFF_ASST,,Offensive quality control,False
 Jason Tarver,SF,2003,Jason Tarver,OFF_ASST,,Offensive quality control,False
-Jason Tarver,SF,2005,Jason Tarver,DEF_ASST;OLB,OLB,Defensive assistant/outside linebackers,False
-Jason Tarver,SF,2006,Jason Tarver,DEF_ASST;OLB,OLB,Defensive assistant/outside linebackers,False
-Jason Tarver,SF,2007,Jason Tarver,DEF_ASST;OLB,OLB,Defensive assistant/outside linebackers,False
-Jason Tarver,SF,2008,Jason Tarver,DEF_ASST;OLB,OLB,Defensive assistant/outside linebackers,False
+Jason Tarver,SF,2005,Jason Tarver,DEF_ASST;OLB,,Defensive assistant/outside linebackers,False
+Jason Tarver,SF,2006,Jason Tarver,DEF_ASST;OLB,,Defensive assistant/outside linebackers,False
+Jason Tarver,SF,2007,Jason Tarver,DEF_ASST;OLB,,Defensive assistant/outside linebackers,False
+Jason Tarver,SF,2008,Jason Tarver,DEF_ASST;OLB,,Defensive assistant/outside linebackers,False
 Jason Tarver,SF,2009,Jason Tarver,OLB,OLB,Outside linebackers,False
 Jason Tarver,SF,2010,Jason Tarver,OLB,OLB,Outside linebackers,False
 Jason Tarver,SF,2015,Jason Tarver,DEF_ASST;LB,LB,Senior defensive assistant/linebackers,False
@@ -6052,7 +6051,7 @@ Jemal Singleton,PHI,2023,Jemal Singleton,AHC;RB,AHC;RB,Assistant head coach/runn
 Jemal Singleton,PHI,2024,Jemal Singleton,AHC;RB,AHC;RB,Assistant head coach/running backs,False
 Jemal Singleton,PHI,2025,Jemal Singleton,AHC;RB,AHC;RB,Assistant head coach/running backs,False
 Jemal Singleton,PHI,2026,Jemal Singleton,AHC;RB,AHC;RB,Assistant head coach/running backs,False
-Jennifer King,CHI,2024,Jennifer King,OFF_ASST;RB,RB,Offensive assistant (running backs),False
+Jennifer King,CHI,2024,Jennifer King,OFF_ASST;RB,,Offensive assistant (running backs),False
 Jennifer King,WAS,2021,Jennifer King,RB,,Assistant running backs,False
 Jennifer King,WAS,2022,Jennifer King,RB,,Assistant running backs,False
 Jennifer King,WAS,2023,Jennifer King,RB,,Assistant running backs,False
@@ -6614,7 +6613,7 @@ Joe Baker,GB,2005,Joe Baker,DB;S,DB;S,Secondary/safeties,False
 Joe Baker,JAX,1999,Joe Baker,DB,,Assistant defensive backs,False
 Joe Baker,LA,2006,Joe Baker,DEF_ASST,,Defensive quality control,False
 Joe Baker,NO,2000,Joe Baker,DB;ST_ASST,,Secondary assistant | Special teams assistant,False
-Joe Baker,NO,2001,Joe Baker,DB;ST_ASST,DB,Secondary/special teams Assistant,False
+Joe Baker,NO,2001,Joe Baker,DB;ST_ASST,,Secondary/special teams Assistant,False
 Joe Baker,NO,2002,Joe Baker,DB,,Assistant secondary,False
 Joe Baker,NO,2003,Joe Baker,DB,DB,Secondary,False
 Joe Baker,NO,2004,Joe Baker,DB,DB,Secondary,False
@@ -6788,7 +6787,7 @@ Joe Judge,NE,2016,Joe Judge,STC,STC,Special teams,False
 Joe Judge,NE,2017,Joe Judge,STC,STC,Special teams,False
 Joe Judge,NE,2018,Joe Judge,STC,STC,Special teams,False
 Joe Judge,NE,2019,Joe Judge,STC;WR,STC;WR,Special teams coordinator/wide receivers,False
-Joe Judge,NE,2022,Joe Judge,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
+Joe Judge,NE,2022,Joe Judge,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
 Joe Judge,NE,2023,Joe Judge,AHC,AHC,Assistant head coach,False
 Joe Judge,NYG,2020,Joe Judge,HC,HC,Head coach,False
 Joe Judge,NYG,2021,Joe Judge,HC,HC,Head coach,False
@@ -7448,7 +7447,7 @@ Jonathan Gannon,GB,2026,Jonathan Gannon,DC,DC,Defensive coordinator,False
 Jonathan Gannon,IND,2018,Jonathan Gannon,CB,CB,Cornerbacks,False
 Jonathan Gannon,IND,2019,Jonathan Gannon,CB;DB,CB;DB,Defensive backs/cornerbacks,False
 Jonathan Gannon,IND,2020,Jonathan Gannon,CB;DB,CB;DB,Defensive backs/cornerbacks,False
-Jonathan Gannon,MIN,2014,Jonathan Gannon,DB;DEF_ASST,DB,Defensive assistant/defensive backs,False
+Jonathan Gannon,MIN,2014,Jonathan Gannon,DB;DEF_ASST,,Defensive assistant/defensive backs,False
 Jonathan Gannon,MIN,2015,Jonathan Gannon,DB;DEF_ASST,,Assistant defensive backs/defensive quality control,False
 Jonathan Gannon,MIN,2016,Jonathan Gannon,DB;DEF_ASST,,Assistant defensive backs/defensive quality control,False
 Jonathan Gannon,MIN,2017,Jonathan Gannon,DB;DEF_ASST,,Defensive quality control/assistant defensive backs,False
@@ -7456,7 +7455,7 @@ Jonathan Gannon,PHI,2021,Jonathan Gannon,DC,DC,Defensive coordinator,False
 Jonathan Gannon,PHI,2022,Jonathan Gannon,DC,DC,Defensive coordinator,False
 Jonathan Gannon,TEN,2012,Jonathan Gannon,DEF_ASST,,Defensive assistant/quality control,False
 Jonathan Gannon,TEN,2013,Jonathan Gannon,DEF_ASST,,Defensive assistant/quality control,False
-Jonathan Goodwin,LAC,2024,Jonathan Goodwin,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
+Jonathan Goodwin,LAC,2024,Jonathan Goodwin,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
 Jonathan Hayes,CIN,2003,Jonathan Hayes,TE,TE,Tight ends,False
 Jonathan Hayes,CIN,2004,Jonathan Hayes,TE,TE,Tight ends,False
 Jonathan Hayes,CIN,2005,Jonathan Hayes,TE,TE,Tight ends,False
@@ -7522,8 +7521,8 @@ Josh Boyer,NE,2015,Josh Boyer,CB,CB,Cornerbacks,False
 Josh Boyer,NE,2016,Josh Boyer,CB,CB,Cornerbacks,False
 Josh Boyer,NE,2017,Josh Boyer,CB,CB,Cornerbacks,False
 Josh Boyer,NE,2018,Josh Boyer,CB,CB,Cornerbacks,False
-Josh Bynes,SEA,2024,Josh Bynes,DEF_ASST;LB,LB,Defensive assistant/linebackers,False
-Josh Bynes,SEA,2025,Josh Bynes,DEF_ASST;LB,LB,Defensive assistant/linebackers,False
+Josh Bynes,SEA,2024,Josh Bynes,DEF_ASST;LB,,Defensive assistant/linebackers,False
+Josh Bynes,SEA,2025,Josh Bynes,DEF_ASST;LB,,Defensive assistant/linebackers,False
 Josh Bynes,SEA,2026,Josh Bynes,OLB,OLB,Outside linebackers,False
 Josh Grizzard,MIA,2017,Josh Grizzard,OFF_ASST,,Offensive quality control,False
 Josh Grizzard,MIA,2018,Josh Grizzard,OFF_ASST,,Offensive quality control,False
@@ -7594,8 +7593,8 @@ Judd Garrett,LA,2007,Judd Garrett,TE,TE,Tight ends,False
 Judd Garrett,MIA,2000,Judd Garrett,OFF_ASST,,Offensive assistant,False
 Judd Garrett,MIA,2001,Judd Garrett,OFF_ASST,,Offensive quality control,False
 Judd Garrett,MIA,2002,Judd Garrett,OFF_ASST,,Offensive quality control,False
-Judd Garrett,MIA,2003,Judd Garrett,OFF_ASST;QB,QB,Offensive quality control/quarterbacks,False
-Judd Garrett,MIA,2004,Judd Garrett,OFF_ASST;WR,WR,Offensive quality control/receivers,False
+Judd Garrett,MIA,2003,Judd Garrett,OFF_ASST;QB,,Offensive quality control/quarterbacks,False
+Judd Garrett,MIA,2004,Judd Garrett,OFF_ASST;WR,,Offensive quality control/receivers,False
 Judd Garrett,MIA,2005,Judd Garrett,OFF_ASST,,Offensive quality control,False
 Judd Garrett,NO,1999,Judd Garrett,OFF_ASST,,Offensive assistant,False
 Junior Adams,DAL,2025,Junior Adams,WR,WR,Wide receivers,False
@@ -7839,9 +7838,9 @@ Keith Millard,TEN,2012,Keith Millard,DEF_ASST;PASS_RUSH,,Defensive assistant/pas
 Keith Millard,TEN,2013,Keith Millard,DEF_ASST;PASS_RUSH,,Defensive assistant/pass rush specialist,False
 Keith Murphy,LA,2007,Keith Murphy,OFF_ASST,,Offensive quality control,False
 Keith O'Quinn,DAL,2010,Keith O'Quinn,OFF_ASST,,Quality control/offensive assistant,False
-Keith O'Quinn,DAL,2011,Keith O'Quinn,OFF_ASST;WR,WR,Offensive quality control/wide receivers,False
-Keith O'Quinn,DAL,2012,Keith O'Quinn,OFF_ASST;WR,WR,Offensive quality control/wide receivers,False
-Keith O'Quinn,DAL,2013,Keith O'Quinn,OFF_ASST;WR,WR,Offensive quality control/wide receivers,False
+Keith O'Quinn,DAL,2011,Keith O'Quinn,OFF_ASST;WR,,Offensive quality control/wide receivers,False
+Keith O'Quinn,DAL,2012,Keith O'Quinn,OFF_ASST;WR,,Offensive quality control/wide receivers,False
+Keith O'Quinn,DAL,2013,Keith O'Quinn,OFF_ASST;WR,,Offensive quality control/wide receivers,False
 Keith O'Quinn,DAL,2014,Keith O'Quinn,K;ST_ASST,,Assistant special teams/kickers,False
 Keith O'Quinn,DAL,2015,Keith O'Quinn,K;ST_ASST,,Assistant special teams/kickers,False
 Keith O'Quinn,DAL,2016,Keith O'Quinn,ST_ASST,,Assistant special teams,False
@@ -8320,9 +8319,9 @@ Kliff Kingsbury,ARI,2022,Kliff Kingsbury,HC,HC,Head coach,False
 Kliff Kingsbury,LA,2026,Kliff Kingsbury,AHC,AHC,Assistant head coach,False
 Kliff Kingsbury,WAS,2024,Kliff Kingsbury,OC,OC,Offensive coordinator,False
 Kliff Kingsbury,WAS,2025,Kliff Kingsbury,OC,OC,Offensive coordinator,False
-Klint Kubiak,DEN,2016,Klint Kubiak,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
-Klint Kubiak,DEN,2017,Klint Kubiak,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
-Klint Kubiak,DEN,2018,Klint Kubiak,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
+Klint Kubiak,DEN,2016,Klint Kubiak,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
+Klint Kubiak,DEN,2017,Klint Kubiak,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
+Klint Kubiak,DEN,2018,Klint Kubiak,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
 Klint Kubiak,DEN,2022,Klint Kubiak,PGC_O;QB,PGC_O;QB,Passing game coordinator/quarterbacks,False
 Klint Kubiak,LV,2026,Klint Kubiak,HC,HC,Head coach,False
 Klint Kubiak,MIN,2013,Klint Kubiak,OFF_ASST,,Offensive quality control,False
@@ -8569,10 +8568,10 @@ Lemuel Jeanpierre,MIA,2024,Lemuel Jeanpierre,OL,,Assistant offensive line,False
 Lemuel Jeanpierre,MIA,2025,Lemuel Jeanpierre,OL,,Assistant offensive line,False
 Lemuel Jeanpierre,MIA,2026,Lemuel Jeanpierre,TE,,Assistant tight ends,False
 Lemuel Jeanpierre,SEA,2017,Lemuel Jeanpierre,OFF_ASST,,Offensive assistant,False
-Leon Lett,DAL,2012,Leon Lett,DEF_ASST;DL,DL,Defensive assistant/defensive line,False
-Leon Lett,DAL,2013,Leon Lett,DEF_ASST;DL,DL,Defensive assistant/defensive line,False
-Leon Lett,DAL,2014,Leon Lett,DEF_ASST;DL,DL,Defensive assistant/defensive line,False
-Leon Lett,DAL,2015,Leon Lett,DEF_ASST;DL,DL,Defensive assistant/defensive line,False
+Leon Lett,DAL,2012,Leon Lett,DEF_ASST;DL,,Defensive assistant/defensive line,False
+Leon Lett,DAL,2013,Leon Lett,DEF_ASST;DL,,Defensive assistant/defensive line,False
+Leon Lett,DAL,2014,Leon Lett,DEF_ASST;DL,,Defensive assistant/defensive line,False
+Leon Lett,DAL,2015,Leon Lett,DEF_ASST;DL,,Defensive assistant/defensive line,False
 Leon Lett,DAL,2016,Leon Lett,DT,DT,Defensive tackle,False
 Leon Lett,DAL,2017,Leon Lett,DT,DT,Defensive tackle,False
 Leon Lett,DAL,2018,Leon Lett,DT,DT,Defensive tackles,False
@@ -8724,8 +8723,8 @@ Luke Butkus,GB,2026,Luke Butkus,OL,OL,Offensive line,False
 Luke Butkus,JAX,2013,Luke Butkus,OL,,Assistant offensive line,False
 Luke Butkus,JAX,2014,Luke Butkus,OL,,Assistant offensive line,False
 Luke Butkus,JAX,2015,Luke Butkus,OL,,Assistant offensive line,False
-Luke Butkus,SEA,2010,Luke Butkus,OFF_ASST;OL,OL,Quality control/offensive line,False
-Luke Butkus,SEA,2011,Luke Butkus,OFF_ASST;OL,OL,Quality control/offensive line,False
+Luke Butkus,SEA,2010,Luke Butkus,OFF_ASST;OL,,Quality control/offensive line,False
+Luke Butkus,SEA,2011,Luke Butkus,OFF_ASST;OL,,Quality control/offensive line,False
 Luke Del Rio,WAS,2020,Luke Del Rio,OFF_ASST,,Offensive quality control,False
 Luke Del Rio,WAS,2021,Luke Del Rio,OFF_ASST,,Offensive quality control,False
 Luke Del Rio,WAS,2022,Luke Del Rio,OFF_ASST;QB,,Assistant quarterbacks/offensive quality control,False
@@ -8838,9 +8837,9 @@ Marcus Dixon,MIN,2024,Marcus Dixon,DL,DL,Defensive line,False
 Marcus Dixon,MIN,2025,Marcus Dixon,DL,DL,Defensive line,False
 Marcus Lewis,CIN,2014,Marcus Lewis,DEF_ASST,,Defensive assistant/quality control,False
 Marcus Lewis,CIN,2015,Marcus Lewis,DEF_ASST,,Defensive assistant/quality control,False
-Marcus Lewis,CIN,2016,Marcus Lewis,DEF_ASST;DL,DL,Defensive quality control/defensive line,False
-Marcus Lewis,CIN,2017,Marcus Lewis,DEF_ASST;DL,DL,Defensive quality control/defensive line,False
-Marcus Lewis,CIN,2018,Marcus Lewis,DEF_ASST;DL,DL,Defensive quality control/defensive line,False
+Marcus Lewis,CIN,2016,Marcus Lewis,DEF_ASST;DL,,Defensive quality control/defensive line,False
+Marcus Lewis,CIN,2017,Marcus Lewis,DEF_ASST;DL,,Defensive quality control/defensive line,False
+Marcus Lewis,CIN,2018,Marcus Lewis,DEF_ASST;DL,,Defensive quality control/defensive line,False
 Marcus Lewis,LV,2024,Marcus Lewis,LB,,Assistant linebackers,False
 Marcus Robertson,ARI,2019,Marcus Robertson,DB,DB,Defensive backs,False
 Marcus Robertson,ARI,2020,Marcus Robertson,DB,DB,Defensive backs,False
@@ -8848,7 +8847,7 @@ Marcus Robertson,ARI,2021,Marcus Robertson,DB,DB,Defensive backs,False
 Marcus Robertson,ARI,2022,Marcus Robertson,DB,DB,Defensive backs,False
 Marcus Robertson,DEN,2017,Marcus Robertson,DB,DB,Defensive backs,False
 Marcus Robertson,DEN,2018,Marcus Robertson,DB,DB,Defensive backs,False
-Marcus Robertson,DET,2012,Marcus Robertson,DB;DEF_ASST,DB,Defensive assistant/secondary,False
+Marcus Robertson,DET,2012,Marcus Robertson,DB;DEF_ASST,,Defensive assistant/secondary,False
 Marcus Robertson,DET,2013,Marcus Robertson,DB,DB,Secondary,False
 Marcus Robertson,LV,2014,Marcus Robertson,DB,,Assistant defensive backs,False
 Marcus Robertson,LV,2015,Marcus Robertson,DB,DB,Defensive backs,False
@@ -8881,8 +8880,8 @@ Marion Hobby,MIA,2019,Marion Hobby,DL,DL,Defensive line,False
 Marion Hobby,MIA,2020,Marion Hobby,DL,DL,Defensive line,False
 Marion Hobby,NO,2006,Marion Hobby,DL,DL,Defensive line,False
 Marion Hobby,NO,2007,Marion Hobby,DL,DL,Defensive line,False
-Mark Banker,LAC,1999,Mark Banker,DB;DEF_ASST,DB,Defensive assistant/secondary,False
-Mark Banker,LAC,2000,Mark Banker,DB;DEF_ASST,DB,Defensive assistant/secondary,False
+Mark Banker,LAC,1999,Mark Banker,DB;DEF_ASST,,Defensive assistant/secondary,False
+Mark Banker,LAC,2000,Mark Banker,DB;DEF_ASST,,Defensive assistant/secondary,False
 Mark Banker,LAC,2001,Mark Banker,CB,CB,Defensive corners,False
 Mark Brunell,DET,2021,Mark Brunell,QB,QB,Quarterbacks,False
 Mark Brunell,DET,2022,Mark Brunell,QB,QB,Quarterbacks,False
@@ -9226,8 +9225,8 @@ Matt Raich,ARI,2012,Matt Raich,LB,LB,Linebackers,False
 Matt Raich,CIN,2018,Matt Raich,DEF_ASST,,Defensive assistant,False
 Matt Raich,DET,2014,Matt Raich,DEF_ASST,,Defensive quality control,False
 Matt Raich,DET,2015,Matt Raich,DEF_ASST,,Defensive quality control,False
-Matt Raich,DET,2016,Matt Raich,DE;DEF_ASST,DE,Defensive assistant/defensive ends,False
-Matt Raich,DET,2017,Matt Raich,DE;DEF_ASST,DE,Defensive assistant/defensive ends,False
+Matt Raich,DET,2016,Matt Raich,DE;DEF_ASST,,Defensive assistant/defensive ends,False
+Matt Raich,DET,2017,Matt Raich,DE;DEF_ASST,,Defensive assistant/defensive ends,False
 Matt Raich,IND,2020,Matt Raich,DEF_ASST;DL,,Special defensive assistant/asst. defensive line,False
 Matt Raich,IND,2021,Matt Raich,DEF_ASST;DL,,Special defensive assistant/asst. defensive line,False
 Matt Raich,IND,2022,Matt Raich,DEF_ASST;DL,,Special defensive assistant/assistant defensive line,False
@@ -9262,7 +9261,7 @@ Matt Weiss,BAL,2010,Matt Weiss,SUPPORT,,Head coach's assistant,False
 Matt Weiss,BAL,2011,Matt Weiss,SUPPORT,,Head coach's assistant,False
 Matt Weiss,BAL,2012,Matt Weiss,DEF_ASST,,Defensive quality control,False
 Matt Weiss,BAL,2013,Matt Weiss,DEF_ASST,,Defensive quality control,False
-Matt Weiss,BAL,2014,Matt Weiss,DEF_ASST;LB,LB,Defensive quality control/linebackers,False
+Matt Weiss,BAL,2014,Matt Weiss,DEF_ASST;LB,,Defensive quality control/linebackers,False
 Matt Weiss,BAL,2015,Matt Weiss,CB,CB,Cornerbacks,False
 Matt Weiss,BAL,2016,Matt Weiss,OFF_ASST,,Offensive assistant,False
 Matt Weiss,BAL,2017,Matt Weiss,OFF_ASST,,Offensive assistant,False
@@ -9368,7 +9367,7 @@ Michael Clay,SF,2016,Michael Clay,ST_ASST,,Assistant special teams,False
 Michael Clay,SF,2018,Michael Clay,ST_ASST,,Assistant special teams,False
 Michael Clay,SF,2019,Michael Clay,ST_ASST,,Assistant special teams,False
 Michael Clay,SF,2020,Michael Clay,ST_ASST,,Assistant special teams,False
-Michael Cox,LA,2007,Mike Cox,DEF_ASST;DL,DL,Defensive quality control/defensive line,False
+Michael Cox,LA,2007,Mike Cox,DEF_ASST;DL,,Defensive quality control/defensive line,False
 Michael Dawson,NYG,2019,Mike Dawson,OLB,OLB,Outside linebackers,False
 Michael Dawson,PHI,2013,Mike Dawson,DEF_ASST,,Defensive quality control,False
 Michael Dawson,PHI,2014,Mike Dawson,DL,,Assistant defensive line,False
@@ -9404,8 +9403,8 @@ Michael Ghobrial,NYJ,2023,Michael Ghobrial,ST_ASST,,Special teams assistant,Fals
 Michael Hamlin,BUF,2015,Michael Hamlin,ST_ASST,,Special teams quality control,False
 Michael Hodges,CIN,2025,Michael Hodges,LB,LB,Linebackers,False
 Michael Hodges,CIN,2026,Michael Hodges,LB,LB,Linebackers,False
-Michael Hodges,NO,2017,Michael Hodges,DEF_ASST;LB,LB,Defensive assistant/linebackers,False
-Michael Hodges,NO,2018,Michael Hodges,DEF_ASST;LB,LB,Defensive assistant/linebackers,False
+Michael Hodges,NO,2017,Michael Hodges,DEF_ASST;LB,,Defensive assistant/linebackers,False
+Michael Hodges,NO,2018,Michael Hodges,DEF_ASST;LB,,Defensive assistant/linebackers,False
 Michael Hodges,NO,2019,Michael Hodges,DEF_ASST,,Defensive assistant,False
 Michael Hodges,NO,2020,Michael Hodges,LB,LB,Linebackers,False
 Michael Hodges,NO,2021,Michael Hodges,LB,LB,Linebackers,False
@@ -9420,16 +9419,16 @@ Michael Kelly,PHI,2002,Mike Kelly,OFF_ASST,,Offensive quality control,False
 Michael McCarthy,CIN,2025,Michael McCarthy,OL,,Assistant offensive line,False
 Michael McCarthy,CIN,2026,Michael McCarthy,OL,,Assistant offensive line,False
 Michael McCarthy,CLE,2015,Michael McCarthy,OFF_ASST,,Offensive quality control,False
-Michael McCarthy,DET,2016,Michael McCarthy,OFF_ASST;OL,OL,Quality control/offensive line,False
-Michael McCarthy,DET,2017,Michael McCarthy,OFF_ASST;OL,OL,Quality control/offensive line,False
+Michael McCarthy,DET,2016,Michael McCarthy,OFF_ASST;OL,,Quality control/offensive line,False
+Michael McCarthy,DET,2017,Michael McCarthy,OFF_ASST;OL,,Quality control/offensive line,False
 Michael McCarthy,NE,2024,Michael McCarthy,OFF_ASST,,Offensive coaching assistant,False
 Michael McCoy (disambiguation),ARI,2018,Mike McCoy,OC,OC,Offensive coordinator,False
-Michael McCoy (disambiguation),CAR,2000,Mike McCoy,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
+Michael McCoy (disambiguation),CAR,2000,Mike McCoy,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
 Michael McCoy (disambiguation),CAR,2001,Mike McCoy,WR,WR,Wide receivers,False
-Michael McCoy (disambiguation),CAR,2002,Mike McCoy,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
-Michael McCoy (disambiguation),CAR,2003,Mike McCoy,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
-Michael McCoy (disambiguation),CAR,2004,Mike McCoy,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
-Michael McCoy (disambiguation),CAR,2005,Mike McCoy,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
+Michael McCoy (disambiguation),CAR,2002,Mike McCoy,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
+Michael McCoy (disambiguation),CAR,2003,Mike McCoy,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
+Michael McCoy (disambiguation),CAR,2004,Mike McCoy,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
+Michael McCoy (disambiguation),CAR,2005,Mike McCoy,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
 Michael McCoy (disambiguation),CAR,2006,Mike McCoy,QB,QB,Quarterbacks,False
 Michael McCoy (disambiguation),CAR,2007,Mike McCoy,PGC_O;QB,PGC_O;QB,Passing game coordinator/quarterbacks,False
 Michael McCoy (disambiguation),CAR,2008,Mike McCoy,PGC_O;QB,PGC_O;QB,Passing game coordinator/quarterbacks,False
@@ -9489,9 +9488,9 @@ Michael Smith,ATL,2011,Mike Smith,HC,HC,Head coach,False
 Michael Smith,ATL,2012,Mike Smith,HC,HC,Head coach,False
 Michael Smith,ATL,2013,Mike Smith,HC,HC,Head coach,False
 Michael Smith,ATL,2014,Mike Smith,HC,HC,Head coach,False
-Michael Smith,BAL,1999,Mike Smith,DEF_ASST;DL,DL,Defensive assistant/defensive line,False
-Michael Smith,BAL,2000,Mike Smith,DEF_ASST;DL,DL,Defensive assistant/defensive line,False
-Michael Smith,BAL,2001,Mike Smith,DEF_ASST;DL,DL,Defensive assistant/defensive line,False
+Michael Smith,BAL,1999,Mike Smith,DEF_ASST;DL,,Defensive assistant/defensive line,False
+Michael Smith,BAL,2000,Mike Smith,DEF_ASST;DL,,Defensive assistant/defensive line,False
+Michael Smith,BAL,2001,Mike Smith,DEF_ASST;DL,,Defensive assistant/defensive line,False
 Michael Smith,BAL,2002,Mike Smith,LB,LB,Linebackers,False
 Michael Smith,GB,2019,Mike Smith,OLB,OLB,Outside linebackers,False
 Michael Smith,GB,2020,Mike Smith,OLB,OLB,Outside linebackers,False
@@ -9509,7 +9508,7 @@ Michael Smith,MIN,2023,Mike Smith,OLB;PASS_RUSH,OLB,Outside linebackers/pass rus
 Michael Smith,NE,2025,Mike Smith,OLB,OLB,Outside linebackers,False
 Michael Smith,NE,2026,Mike Smith,OLB,OLB,Outside linebackers,False
 Michael Smith,NYJ,2010,Mike Smith,DEF_ASST,,Coaching intern,False
-Michael Smith,NYJ,2011,Mike Smith,DEF_ASST;OLB,OLB,Coaching intern/outside linebackers,False
+Michael Smith,NYJ,2011,Mike Smith,DEF_ASST;OLB,,Coaching intern/outside linebackers,False
 Michael Smith,NYJ,2012,Mike Smith,OLB,OLB,Outside linebackers,False
 Michael Smith,TB,2016,Mike Smith,DC,DC,Defensive coordinator,False
 Michael Smith,TB,2017,Mike Smith,DC,DC,Defensive coordinator,False
@@ -10304,8 +10303,8 @@ Nathaniel Hackett,NYJ,2024,Nathaniel Hackett,OC,OC,Offensive coordinator,False
 Nathaniel Hackett,TB,2006,Nathaniel Hackett,OFF_ASST,,Offensive quality control,False
 Nathaniel Hackett,TB,2007,Nathaniel Hackett,OFF_ASST,,Offensive quality control,False
 Neiko Thorpe,SEA,2023,Neiko Thorpe,DEF_ASST,,Defensive assistant,False
-Neiko Thorpe,SEA,2025,Neiko Thorpe,DB;DEF_ASST,DB,Defensive assistant/defensive backs,False
-Neiko Thorpe,SEA,2026,Neiko Thorpe,DB;DEF_ASST,DB,Defensive assistant/defensive backs,False
+Neiko Thorpe,SEA,2025,Neiko Thorpe,DB;DEF_ASST,,Defensive assistant/defensive backs,False
+Neiko Thorpe,SEA,2026,Neiko Thorpe,DB;DEF_ASST,,Defensive assistant/defensive backs,False
 Nic McKissic-Luke,NYJ,2025,Nic McKissic-Luke,RB,RB,Running backs,False
 Nic McKissic-Luke,NYJ,2026,Nic McKissic-Luke,RB,RB,Running backs,False
 Nicholas Jones,ATL,2024,Nick Jones,OL,,Assistant offensive line,False
@@ -10535,7 +10534,7 @@ Pat Meyer,PIT,2024,Pat Meyer,OL,OL,Offensive line,False
 Pat Meyer,PIT,2025,Pat Meyer,OL,OL,Offensive line,False
 Pat O'Hara,HOU,2015,Pat O'Hara,OFF_ASST,,Offensive assistant,False
 Pat O'Hara,HOU,2016,Pat O'Hara,OFF_ASST,,Offensive assistant,False
-Pat O'Hara,HOU,2017,Pat O'Hara,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
+Pat O'Hara,HOU,2017,Pat O'Hara,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
 Pat O'Hara,TEN,2018,Pat O'Hara,QB,QB,Quarterbacks,False
 Pat O'Hara,TEN,2019,Pat O'Hara,QB,QB,Quarterbacks,False
 Pat O'Hara,TEN,2020,Pat O'Hara,QB,QB,Quarterbacks,False
@@ -10723,9 +10722,9 @@ Pep Hamilton,IND,2013,Pep Hamilton,OC,OC,Offensive coordinator,False
 Pep Hamilton,IND,2014,Pep Hamilton,OC,OC,Offensive coordinator,False
 Pep Hamilton,LAC,2020,Pep Hamilton,QB,QB,Quarterbacks,False
 Pep Hamilton,NYJ,2003,Pep Hamilton,OFF_ASST,,Offensive quality control,False
-Pep Hamilton,NYJ,2004,Pep Hamilton,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
-Pep Hamilton,NYJ,2005,Pep Hamilton,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
-Pep Hamilton,SF,2006,Pep Hamilton,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
+Pep Hamilton,NYJ,2004,Pep Hamilton,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
+Pep Hamilton,NYJ,2005,Pep Hamilton,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
+Pep Hamilton,SF,2006,Pep Hamilton,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
 Pepper Johnson,BUF,2014,Pepper Johnson,DL,DL,Defensive line,False
 Pepper Johnson,NE,2000,Pepper Johnson,LB,,Assistant linebackers,False
 Pepper Johnson,NE,2001,Pepper Johnson,ILB,ILB,Inside linebackers,False
@@ -10777,7 +10776,7 @@ Pete Bercich,MIN,2005,Pete Bercich,LB,LB,Linebackers,False
 Pete Carmichael,CLE,2000,Pete Carmichael,OC,OC,Offensive coordinator,False
 Pete Carmichael,JAX,1999,Pete Carmichael,WR,WR,Wide receivers,False
 Pete Carmichael Jr.,BUF,2026,Pete Carmichael,OC,OC,Offensive coordinator,False
-Pete Carmichael Jr.,CLE,2000,Pete Carmichael Jr.,OFF_ASST;TE,TE,Tight Ends/Offensive Assistant,False
+Pete Carmichael Jr.,CLE,2000,Pete Carmichael Jr.,OFF_ASST;TE,,Tight Ends/Offensive Assistant,False
 Pete Carmichael Jr.,DEN,2024,Pete Carmichael,OFF_ASST,,Senior offensive assistant,False
 Pete Carmichael Jr.,DEN,2025,Pete Carmichael,OFF_ASST,,Senior offensive assistant,False
 Pete Carmichael Jr.,NO,2010,Pete Carmichael Jr.,OC,OC,Offensive coordinator,False
@@ -10910,9 +10909,6 @@ Phil McGeoghan,MIA,2012,Phil McGeoghan,WR,,Assistant wide receivers,False
 Phil McGeoghan,MIA,2013,Phil McGeoghan,WR,,Assistant wide receivers,False
 Phil McGeoghan,MIA,2014,Phil McGeoghan,WR,,Assistant wide receivers,False
 Phil McGeoghan,MIA,2015,Phil McGeoghan,WR,WR,Wide receivers,False
-Phil Pettey,NO,2000,Phil Pettey,OFF_ASST,,Offensive assistant/quality control,False
-Phil Pettey,NYJ,2001,Phil Pettey,TE,TE,Tight ends,False
-Phil Pettey,NYJ,2002,Phil Pettey,TE,TE,Tight ends,False
 Phil Rauscher,DEN,2017,Phil Rauscher,SUPPORT,,Assistant to head coach,False
 Phil Rauscher,JAX,2022,Phil Rauscher,OL,OL,Offensive line,False
 Phil Rauscher,JAX,2023,Phil Rauscher,OL,OL,Offensive line,False
@@ -10929,7 +10925,7 @@ Phil Snow,DET,2006,Phil Snow,DEF_ASST,,Defensive assistant,False
 Phil Snow,DET,2007,Phil Snow,LB,LB,Linebackers,False
 Phil Snow,DET,2008,Phil Snow,LB,LB,Linebackers,False
 Phillip Daniels,PHI,2016,Phillip Daniels,DEF_ASST;DL,,Defensive quality control/assistant defensive line,False
-Phillip Daniels,PHI,2017,Phillip Daniels,DEF_ASST;DL,DL,Defensive quality control/defensive line,False
+Phillip Daniels,PHI,2017,Phillip Daniels,DEF_ASST;DL,,Defensive quality control/defensive line,False
 Phillip Daniels,PHI,2018,Phillip Daniels,DEF_ASST;DL,,Defensive quality control/assistant defensive line,False
 Phillip Daniels,PHI,2019,Phillip Daniels,DL,DL,Defensive line,False
 Press Taylor,CHI,2025,Press Taylor,PGC_O,PGC_O,Pass game coordinator,False
@@ -10942,7 +10938,7 @@ Press Taylor,PHI,2013,Press Taylor,OFF_ASST,,Offensive quality control,False
 Press Taylor,PHI,2014,Press Taylor,OFF_ASST,,Offensive quality control,False
 Press Taylor,PHI,2015,Press Taylor,OFF_ASST,,Offensive quality control,False
 Press Taylor,PHI,2016,Press Taylor,OFF_ASST;QB,,Offensive quality control/assistant quarterbacks,False
-Press Taylor,PHI,2017,Press Taylor,OFF_ASST;QB,QB,Offensive quality control/quarterbacks,False
+Press Taylor,PHI,2017,Press Taylor,OFF_ASST;QB,,Offensive quality control/quarterbacks,False
 Press Taylor,PHI,2018,Press Taylor,QB,QB,Quarterbacks,False
 Press Taylor,PHI,2019,Press Taylor,QB,QB,Quarterbacks,False
 Press Taylor,PHI,2020,Press Taylor,PGC_O;QB,PGC_O;QB,Passing game coordinator/quarterbacks,False
@@ -11006,7 +11002,7 @@ Randy Fichtner,PIT,2017,Randy Fichtner,QB,QB,Quarterbacks,False
 Randy Fichtner,PIT,2018,Randy Fichtner,OC;QB,OC;QB,Offensive coordinator/quarterbacks,False
 Randy Fichtner,PIT,2019,Randy Fichtner,OC;QB,OC;QB,Offensive coordinator/quarterbacks,False
 Randy Fichtner,PIT,2020,Randy Fichtner,OC,OC,Offensive coordinator,False
-Randy Hanson,LA,2006,Randy Hanson,OFF_ASST;RB,RB,Offensive quality control/running backs,False
+Randy Hanson,LA,2006,Randy Hanson,OFF_ASST;RB,,Offensive quality control/running backs,False
 Randy Hanson,LV,2007,Randy Hanson,DB,,Assistant defensive backs,False
 Randy Hanson,LV,2008,Randy Hanson,DB,,Assistant defensive backs,False
 Randy Hanson,LV,2009,Randy Hanson,DEF_ASST,,Defensive assistant,False
@@ -11015,7 +11011,7 @@ Randy Hanson,MIN,2004,Randy Hanson,OFF_ASST,,Offensive quality control,False
 Randy Hanson,MIN,2005,Randy Hanson,OFF_ASST;QB,,Offensive assistant/assistant quarterbacks,False
 Randy Jordan,TEN,2024,Randy Jordan,RB,RB,Running backs,False
 Randy Jordan,TEN,2025,Randy Jordan,RB,RB,Running backs,False
-Randy Jordan,TEN,2026,Randy Jordan,OFF_ASST;RB,RB,Running backs/Bill Walsh diversity coaching fellowship coordinator,False
+Randy Jordan,TEN,2026,Randy Jordan,OFF_ASST;RB,,Running backs/Bill Walsh diversity coaching fellowship coordinator,False
 Randy Jordan,WAS,2014,Randy Jordan,RB,RB,Running backs,False
 Randy Jordan,WAS,2015,Randy Jordan,RB,RB,Running backs,False
 Randy Jordan,WAS,2016,Randy Jordan,RB,RB,Running backs,False
@@ -11732,7 +11728,7 @@ Rod Woodson,LV,2011,Rod Woodson,CB,CB,Cornerbacks,False
 Rod Woodson,LV,2015,Rod Woodson,DB,,Assistant defensive backs,False
 Rod Woodson,LV,2016,Rod Woodson,DB,,Assistant defensive backs,False
 Rod Woodson,LV,2017,Rod Woodson,CB,CB,Cornerbacks,False
-Rodney Holman,NO,1999,Rodney Holman,OFF_ASST;TE,TE,Offensive assistant/tight ends,False
+Rodney Holman,NO,1999,Rodney Holman,OFF_ASST;TE,,Offensive assistant/tight ends,False
 Rodrique Wright,HOU,2023,Rod Wright,DL,,Assistant defensive line,False
 Rodrique Wright,HOU,2024,Rod Wright,DL,DL,Defensive line,False
 Rodrique Wright,HOU,2025,Rod Wright,DL,DL,Defensive line,False
@@ -11786,9 +11782,9 @@ Ron Meeks,IND,2008,Ron Meeks,DC,DC,Defensive coordinator,False
 Ron Meeks,LA,2001,Ron Meeks,DB,DB,Secondary,False
 Ron Meeks,LAC,2012,Ron Meeks,DB,DB,Secondary,False
 Ron Meeks,WAS,2000,Ron Meeks,DB,DB,Defensive backs,False
-Ron Middleton,JAX,2013,Ron Middleton,ST_ASST;TE,TE,Tight ends/assistant special teams,False
-Ron Middleton,JAX,2014,Ron Middleton,ST_ASST;TE,TE,Tight ends/assistant special teams,False
-Ron Middleton,JAX,2015,Ron Middleton,ST_ASST;TE,TE,Tight ends/assistant special teams,False
+Ron Middleton,JAX,2013,Ron Middleton,ST_ASST;TE,,Tight ends/assistant special teams,False
+Ron Middleton,JAX,2014,Ron Middleton,ST_ASST;TE,,Tight ends/assistant special teams,False
+Ron Middleton,JAX,2015,Ron Middleton,ST_ASST;TE,,Tight ends/assistant special teams,False
 Ron Middleton,JAX,2016,Ron Middleton,TE,TE,Tight ends,False
 Ron Middleton,JAX,2017,Ron Middleton,TE,TE,Tight ends,False
 Ron Middleton,JAX,2018,Ron Middleton,TE,TE,Tight ends,False
@@ -11799,9 +11795,9 @@ Ron Middleton,NYJ,2021,Ron Middleton,TE,TE,Tight ends,False
 Ron Middleton,NYJ,2022,Ron Middleton,TE,TE,Tight ends,False
 Ron Middleton,NYJ,2023,Ron Middleton,TE,TE,Tight ends,False
 Ron Middleton,NYJ,2024,Ron Middleton,TE,TE,Tight ends,False
-Ron Middleton,TB,2004,Ron Middleton,ST_ASST;TE,TE,Tight ends/assistant special teams,False
-Ron Middleton,TB,2005,Ron Middleton,ST_ASST;TE,TE,Tight ends/assistant special teams,False
-Ron Middleton,TB,2006,Ron Middleton,ST_ASST;TE,TE,Tight ends/assistant special teams,False
+Ron Middleton,TB,2004,Ron Middleton,ST_ASST;TE,,Tight ends/assistant special teams,False
+Ron Middleton,TB,2005,Ron Middleton,ST_ASST;TE,,Tight ends/assistant special teams,False
+Ron Middleton,TB,2006,Ron Middleton,ST_ASST;TE,,Tight ends/assistant special teams,False
 Ron Milus,ARI,2003,Ron Milus,DB,DB,Defensive backs,False
 Ron Milus,CAR,2009,Ron Milus,DB,DB,Defensive backs,False
 Ron Milus,CAR,2010,Ron Milus,DB,DB,Defensive backs,False
@@ -11904,12 +11900,12 @@ Ronnie Bradford,MIA,2024,Ronnie Bradford,ST_ASST,,Senior special teams assistant
 Ronnie Bradford,MIA,2025,Ronnie Bradford,ST_ASST,,Senior special teams assistant,False
 Roosevelt Williams,NYJ,2025,Roosevelt Williams,DEF_ASST,,Defensive assistant,False
 Ross Douglas,NE,2021,Ross Douglas,DEF_ASST,,NFL coaching fellowship/defense,False
-Ross Douglas,NE,2022,Ross Douglas,OFF_ASST;WR,WR,Wide receivers/NFL coaching fellowship,False
+Ross Douglas,NE,2022,Ross Douglas,OFF_ASST;WR,,Wide receivers/NFL coaching fellowship,False
 Ross Douglas,NE,2023,Ross Douglas,WR,WR,Wide receivers,False
 Roy Anderson,BAL,2008,Roy Anderson,DEF_ASST,,Coaching assistant,False
 Roy Anderson,BAL,2009,Roy Anderson,DEF_ASST,,Defensive assistant,False
-Roy Anderson,BAL,2010,Roy Anderson,DB;DEF_ASST,DB,Defensive assistant/secondary,False
-Roy Anderson,BAL,2011,Roy Anderson,DB;DEF_ASST,DB,Defensive assistant/secondary,False
+Roy Anderson,BAL,2010,Roy Anderson,DB;DEF_ASST,,Defensive assistant/secondary,False
+Roy Anderson,BAL,2011,Roy Anderson,DB;DEF_ASST,,Defensive assistant/secondary,False
 Roy Anderson,CHI,2017,Roy Anderson,DB,,Assistant defensive backs,False
 Roy Anderson,CHI,2018,Roy Anderson,DB,,Assistant defensive backs,False
 Roy Anderson,IND,2012,Roy Anderson,S,S,Safeties,False
@@ -12006,7 +12002,7 @@ Ryan Ficken,MIN,2018,Ryan Ficken,ST_ASST,,Assistant special teams,False
 Ryan Ficken,MIN,2019,Ryan Ficken,ST_ASST,,Assistant special teams,False
 Ryan Ficken,MIN,2020,Ryan Ficken,ST_ASST,,Assistant special teams,False
 Ryan Ficken,MIN,2021,Ryan Ficken,STC,STC,Special teams coordinator,False
-Ryan Griffin,CHI,2024,Ryan Griffin,OFF_ASST;QB;WR,QB;WR,Offensive assistant (quarterbacks/wide receivers),False
+Ryan Griffin,CHI,2024,Ryan Griffin,OFF_ASST;QB;WR,,Offensive assistant (quarterbacks/wide receivers),False
 Ryan Grubb,SEA,2024,Ryan Grubb,OC,OC,Offensive coordinator,False
 Ryan Kerrigan,WAS,2022,Ryan Kerrigan,DL,,Assistant defensive line,False
 Ryan Kerrigan,WAS,2023,Ryan Kerrigan,DL,,Assistant defensive line,False
@@ -12124,7 +12120,7 @@ Sam Mills III,CAR,2015,Sam Mills III,DL,,Assistant defensive line,False
 Sam Mills III,CAR,2016,Sam Mills III,DL,,Assistant defensive line,False
 Sam Mills III,CAR,2017,Sam Mills III,DL,,Assistant defensive line,False
 Sam Mills III,CAR,2018,Sam Mills III,DL,,Assistant defensive line,False
-Sam Mills III,CAR,2019,Sam Mills III,DEF_ASST;DL,DL,Defensive line/game management,False
+Sam Mills III,CAR,2019,Sam Mills III,DEF_ASST;DL,,Defensive line/game management,False
 Sam Mills III,WAS,2020,Sam Mills III,DL,DL,Defensive line,False
 Sam Mills III,WAS,2021,Sam Mills III,DL,DL,Defensive line,False
 Sam Shade,CLE,2018,Sam Shade,ST_ASST,,Assistant special teams,False
@@ -12198,7 +12194,7 @@ Scott McCurley,GB,2014,Scott McCurley,LB,,Assistant linebackers,False
 Scott McCurley,GB,2015,Scott McCurley,LB,,Assistant linebackers,False
 Scott McCurley,GB,2016,Scott McCurley,LB,,Assistant linebackers,False
 Scott McCurley,GB,2017,Scott McCurley,LB,,Assistant linebackers,False
-Scott McCurley,GB,2018,Scott McCurley,DEF_ASST;OLB,OLB,Defensive assistant/outside linebackers,False
+Scott McCurley,GB,2018,Scott McCurley,DEF_ASST;OLB,,Defensive assistant/outside linebackers,False
 Scott McCurley,PIT,2025,Scott McCurley,ILB,ILB,Inside linebackers,False
 Scott McCurley,PIT,2026,Scott McCurley,ILB,ILB,Inside linebackers,False
 Scott Milanovich,IND,2021,Scott Milanovich,QB,QB,Quarterbacks,False
@@ -12929,7 +12925,7 @@ T. C. McCartney,SF,2017,T. C. McCartney,OFF_ASST,,Offensive assistant,False
 T. C. McCartney,SF,2018,T.C. McCartney,OFF_ASST,,Offensive assistant,False
 T. J. Paganetti,NO,2025,T.J. Paganetti,RGC_O,RGC_O,Run game coordinator,False
 T. J. Paganetti,NO,2026,T.J. Paganetti,RGC_O,RGC_O,Run game coordinator,False
-T. J. Paganetti,PHI,2017,T. J. Paganetti,OFF_ASST;OL,OL,Offensive quality control/offensive line,False
+T. J. Paganetti,PHI,2017,T. J. Paganetti,OFF_ASST;OL,,Offensive quality control/offensive line,False
 T. J. Paganetti,PHI,2018,T. J. Paganetti,OFF_ASST;OL,,Offensive quality control/assistant offensive line,False
 T. J. Paganetti,PHI,2019,T. J. Paganetti,RB,,Assistant running backs,False
 T. J. Paganetti,PHI,2020,T. J. Paganetti,RB;RGC_O,,Assistant run game coordinator/assistant running backs,False
@@ -13018,7 +13014,7 @@ Ted Tollner,SF,2002,Ted Tollner,QB,QB,Quarterbacks,False
 Ted Tollner,SF,2003,Ted Tollner,QB,QB,Quarterbacks,False
 Ted Tollner,SF,2007,Ted Tollner,OFF_ASST,,Offensive assistant,False
 Ted Tollner,SF,2008,Ted Tollner,QB;SUPPORT,QB,Assistant to the head coach/quarterbacks,False
-Ted White,HOU,2022,Ted White,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
+Ted White,HOU,2022,Ted White,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
 Ted Williams,PHI,1999,Ted Williams,RB,RB,Running backs,False
 Ted Williams,PHI,2000,Ted Williams,RB,RB,Running backs,False
 Ted Williams,PHI,2001,Ted Williams,RB,RB,Running backs,False
@@ -13269,7 +13265,7 @@ Tim Berbenich,LV,2021,Tim Berbenich,RB,RB,Running backs,False
 Tim Berbenich,NYJ,2003,Tim Berbenich,OFF_ASST,,Offensive assistant,False
 Tim Berbenich,NYJ,2004,Tim Berbenich,OFF_ASST,,Offensive assistant,False
 Tim Berbenich,NYJ,2005,Tim Berbenich,OFF_ASST,,Offensive assistant/quality control,False
-Tim Berbenich,PIT,2026,Tim Berbenich,OFF_ASST;QB,QB,Game management/quarterbacks,False
+Tim Berbenich,PIT,2026,Tim Berbenich,OFF_ASST;QB,,Game management/quarterbacks,False
 Tim Berbenich,TB,2006,Tim Berbenich,OFF_ASST,,Offensive quality control,False
 Tim Berbenich,TB,2007,Tim Berbenich,OFF_ASST,,Offensive quality control,False
 Tim Berbenich,TB,2008,Tim Berbenich,RB,,Assistant running backs,False
@@ -13726,8 +13722,8 @@ Tony Oden,HOU,2005,Tony Oden,DB,,Assistant defensive backs,False
 Tony Oden,JAX,2012,Tony Oden,DB,DB,Secondary,False
 Tony Oden,MIA,2018,Tony Oden,DB,DB,Defensive backs,False
 Tony Oden,MIA,2019,Tony Oden,S,S,Safeties,False
-Tony Oden,NO,2006,Tony Oden,DB;DEF_ASST,DB,Defensive assistant/secondary,False
-Tony Oden,NO,2007,Tony Oden,DB;DEF_ASST,DB,Defensive assistant/secondary,False
+Tony Oden,NO,2006,Tony Oden,DB;DEF_ASST,,Defensive assistant/secondary,False
+Tony Oden,NO,2007,Tony Oden,DB;DEF_ASST,,Defensive assistant/secondary,False
 Tony Oden,NO,2008,Tony Oden,DB,,Assistant secondary,False
 Tony Oden,NO,2009,Tony Oden,DB,,Assistant secondary,False
 Tony Oden,NO,2010,Tony Oden,DB,,Assistant secondary,False
@@ -13946,7 +13942,7 @@ Tyler Tettleton,JAX,2025,Tyler Tettleton,WR,,Assistant wide receivers,False
 Tyler Tettleton,JAX,2026,Tyler Tettleton,WR,,Assistant wide receivers,False
 Tyrone McKenzie,DET,2020,Tyrone McKenzie,LB,LB,Linebackers,False
 Tyrone McKenzie,LA,2017,Tyrone McKenzie,ST_ASST,,Assistant special teams,False
-Tyrone McKenzie,LV,2025,Tyrone McKenzie,DEF_ASST;LB,LB,Defensive assistant/linebackers,False
+Tyrone McKenzie,LV,2025,Tyrone McKenzie,DEF_ASST;LB,,Defensive assistant/linebackers,False
 Tyrone McKenzie,MIA,2022,Tyrone McKenzie,OLB,OLB,Outside linebackers,False
 Tyrone McKenzie,TEN,2018,Tyrone McKenzie,ILB,ILB,Inside linebackers,False
 Tyrone McKenzie,TEN,2019,Tyrone McKenzie,ILB,ILB,Inside linebackers,False
@@ -14155,7 +14151,7 @@ Will Lawing,NE,2023,Will Lawing,TE,TE,Tight ends,False
 Will Muschamp,MIA,2005,Will Muschamp,AHC,AHC,Assistant head coach/defense,False
 Will Tukuafu,LAC,2024,Will Tukuafu,DL,,Assistant defensive line,False
 Will Tukuafu,SEA,2022,Will Tukuafu,DEF_ASST,,Defensive quality control,False
-Will Tukuafu,SEA,2023,Will Tukuafu,DEF_ASST;DL,DL,Defensive assistant/defensive line,False
+Will Tukuafu,SEA,2023,Will Tukuafu,DEF_ASST;DL,,Defensive assistant/defensive line,False
 William Callahan,ATL,2026,Bill Callahan,OL;RGC_O,OL;RGC_O,Offensive line/run game coordinator,False
 William Callahan,CLE,2020,Bill Callahan,OL,OL,Offensive line,False
 William Callahan,CLE,2021,Bill Callahan,OL,OL,Offensive line,False
@@ -14209,8 +14205,8 @@ Willie Brown,LV,2002,Willie Brown,DEF_ASST,,Squad development,False
 Willie Brown,LV,2003,Willie Brown,DEF_ASST,,Squad development,False
 Willie Brown,LV,2004,Willie Brown,DEF_ASST,,Squad development,False
 Willie Brown,LV,2005,Willie Brown,DEF_ASST,,Squad development,False
-Willie Brown,LV,2007,Willie Brown,DB;DEF_ASST,DB,Defensive backs/squad development,False
-Willie Brown,LV,2008,Willie Brown,DB;DEF_ASST,DB,Defensive backs/squad development,False
+Willie Brown,LV,2007,Willie Brown,DB;DEF_ASST,,Defensive backs/squad development,False
+Willie Brown,LV,2008,Willie Brown,DB;DEF_ASST,,Defensive backs/squad development,False
 Willie Brown,LV,2009,Willie Brown,DB;DEF_ASST,,Defensive backs assistant/Squad development,False
 Willie Shaw,KC,2000,Willie Shaw,AHC;DB,AHC;DB,Assistant head coach/defensive backs,False
 Willie Shaw,LV,1999,Willie Shaw,DC,DC,Defensive coordinator,False
@@ -14303,7 +14299,7 @@ Zak Kuhr,TEN,2022,Zak Kuhr,ILB,,Assistant inside linebackers,False
 Zak Kuhr,TEN,2023,Zak Kuhr,ILB,,Inside linebackers assistant,False
 Zaven Yaralian,DEN,2001,Zaven Yaralian,SUPPORT,,Head coach's assistant,False
 Zaven Yaralian,NO,1999,Zaven Yaralian,DC,DC,Defensive coordinator,False
-Zerick Rollins,SEA,2005,Zerick Rollins,DEF_ASST;DL,DL,Assistant Quality Control / Defensive Line,False
+Zerick Rollins,SEA,2005,Zerick Rollins,DEF_ASST;DL,,Assistant Quality Control / Defensive Line,False
 Zerick Rollins,SEA,2006,Zerick Rollins,LB,LB,Linebackers,False
 Zerick Rollins,SEA,2007,Zerick Rollins,LB,LB,Linebackers,False
 Zerick Rollins,SEA,2009,Zerick Rollins,LB,LB,Linebackers,False
@@ -14349,8 +14345,8 @@ name:August Mangin,SF,2022,August Mangin,K;ST_ASST,,Special teams quality contro
 name:August Mangin,SF,2023,August Mangin,K;ST_ASST,,Special teams quality control/game management specialist,False
 name:August Mangin,SF,2024,August Mangin,K;ST_ASST,,Special teams quality control/game management specialist,False
 name:Austin Gund,BUF,2022,Austin Gund,OFF_ASST,,Offensive quality control,False
-name:Austin Gund,BUF,2023,Austin Gund,OFF_ASST;OL,OL,Offensive assistant/offensive line,False
-name:Austin Gund,BUF,2024,Austin Gund,OFF_ASST;OL,OL,Offensive assistant/offensive line,False
+name:Austin Gund,BUF,2023,Austin Gund,OFF_ASST;OL,,Offensive assistant/offensive line,False
+name:Austin Gund,BUF,2024,Austin Gund,OFF_ASST;OL,,Offensive assistant/offensive line,False
 name:Austin Gund,BUF,2025,Austin Gund,OL,,Assistant offensive line,False
 name:Austin Gund,BUF,2026,Austin Gund,OL,,Assistant offensive line,False
 name:B.J. Edmonds,NE,2026,B.J. Edmonds,DEF_ASST,,Defensive assistant,False
@@ -14658,7 +14654,7 @@ name:Jack Bicknell,NYG,2011,Jack Bicknell,OL,,Assistant offensive line,False
 name:Jacob Webster,SF,2023,Jacob Webster,DEF_ASST,,Defensive quality control,False
 name:Jacob Webster,SF,2024,Jacob Webster,DEF_ASST,,Defensive quality control,False
 name:Jacob Webster,SF,2025,Jacob Webster,OFF_ASST,,Offensive quality control,False
-name:Jacob Webster,SF,2026,Jacob Webster,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
+name:Jacob Webster,SF,2026,Jacob Webster,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
 name:Jacqueline Roberts,ATL,2026,Jacqueline Roberts,ST_ASST,,Manager of coaching operations,False
 name:Jake Lynch,SF,2025,Jake Lynch,DEF_ASST,,Defensive quality control,False
 name:Jake Lynch,SF,2026,Jake Lynch,DEF_ASST,,Defensive quality control,False
@@ -14689,9 +14685,9 @@ name:Jeff Anderson,CLE,2022,Jeff Anderson,DEF_ASST,,Defensive quality control,Fa
 name:Jeff Anderson,CLE,2023,Jeff Anderson,DEF_ASST,,Defensive quality control,False
 name:Jeff Anderson,CLE,2024,Jeff Anderson,DEF_ASST,,Defensive quality control,False
 name:Jeff Anderson,CLE,2025,Jeff Anderson,DEF_ASST,,Defensive quality control,False
-name:Jeff Anderson,CLE,2026,Jeff Anderson,DEF_ASST;NICKEL,NICKEL,Defensive assistant/nickelbacks,False
-name:Jeff Carpenter,LAC,2024,Jeff Carpenter,OFF_ASST;WR,WR,Offensive quality control/wide receivers,False
-name:Jeff Carpenter,LAC,2025,Jeff Carpenter,OFF_ASST;TE,TE,Offensive quality control/tight ends,False
+name:Jeff Anderson,CLE,2026,Jeff Anderson,DEF_ASST;NICKEL,,Defensive assistant/nickelbacks,False
+name:Jeff Carpenter,LAC,2024,Jeff Carpenter,OFF_ASST;WR,,Offensive quality control/wide receivers,False
+name:Jeff Carpenter,LAC,2025,Jeff Carpenter,OFF_ASST;TE,,Offensive quality control/tight ends,False
 name:Jeff Kastl,TB,2022,Jeff Kastl,OFF_ASST,,Offensive quality control,False
 name:Jeff Kastl,TB,2023,Jeff Kastl,OFF_ASST,,Offensive quality control,False
 name:Jeff Kastl,TB,2024,Jeff Kastl,OFF_ASST,,Offensive quality control,False
@@ -14726,7 +14722,7 @@ name:Joe Giacobbe,NYJ,2020,Joe Giacobbe,ST_ASST,,Assistant strength and conditio
 name:Joe Graves,SF,2022,Joe Graves,OL,,Assistant offensive line,False
 name:Joe Graves,SF,2023,Joe Graves,OL,,Assistant offensive line,False
 name:Joe Graves,SF,2024,Joe Graves,OL,,Assistant offensive line,False
-name:Joe Graves,SF,2025,Joe Graves,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
+name:Joe Graves,SF,2025,Joe Graves,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
 name:Joe Graves,SF,2026,Joe Graves,RGC_O,RGC_O,Run game coordinator,False
 name:Joey Fitzgerald,TB,2022,Joey Fitzgerald,DEF_ASST,,Defensive quality control,False
 name:Joey Fitzgerald,TB,2023,Joey Fitzgerald,DEF_ASST,,Defensive quality control,False
@@ -15000,7 +14996,7 @@ name:Montgomery VanGorder,PHI,2026,Montgomery VanGorder,OFF_ASST;QB,,Offensive a
 name:Nate Pagan,KC,2026,Nate Pagan,OFF_ASST,,Offensive quality control,False
 name:Ned Burke,NE,2000,Ned Burke,OFF_ASST,,Coaching assistant,False
 name:Ned Burke,NE,2001,Ned Burke,OFF_ASST,,Coaching assistant,False
-name:Ned James,NO,1999,Ned James,DEF_ASST;LB,LB,Defensive assistant/linebackers,False
+name:Ned James,NO,1999,Ned James,DEF_ASST;LB,,Defensive assistant/linebackers,False
 name:Ned James,TEN,2002,Ned James,OFF_ASST,,Offensive assistant/quality control,False
 name:Ned James,TEN,2003,Ned James,OFF_ASST,,Offensive assistant/quality control,False
 name:Ned James,TEN,2004,Ned James,OFF_ASST,,Offensive assistant/quality control,False
@@ -15104,8 +15100,8 @@ name:Rob Dvoracek,CAR,2022,Rob Dvoracek,DEF_ASST,,Defensive assistant,False
 name:Rob Everett,LAC,2026,Rob Everett,OFF_ASST,,Offensive assistant,False
 name:Rob Everett,MIA,2024,Rob Everett,OFF_ASST,,Offensive assistant,False
 name:Rob Everett,MIA,2025,Rob Everett,OFF_ASST,,Offensive assistant,False
-name:Robbie Picazo,CHI,2024,Robbie Picazo,OFF_ASST;QB;WR,QB;WR,Offensive assistant (quarterbacks/wide receivers),False
-name:Robbie Picazo,CHI,2025,Robbie Picazo,OFF_ASST;QB;WR,QB;WR,Offensive assistant (quarterbacks/receivers),False
+name:Robbie Picazo,CHI,2024,Robbie Picazo,OFF_ASST;QB;WR,,Offensive assistant (quarterbacks/wide receivers),False
+name:Robbie Picazo,CHI,2025,Robbie Picazo,OFF_ASST;QB;WR,,Offensive assistant (quarterbacks/receivers),False
 name:Robbie Picazo,HOU,2022,Robbie Picazo,OFF_ASST,,Offensive assistant,False
 name:Robbie Picazo,SEA,2023,Robbie Picazo,OFF_ASST,,Offensive assistant,False
 name:Robert Muschamp,DAL,2026,Robert Muschamp,DB,,Assistant secondary,False
@@ -15132,7 +15128,7 @@ name:Ryan Cordell,MIN,2022,Ryan Cordell,OFF_ASST;PGC_O,PGC_O,Pass game specialis
 name:Ryan Cordell,MIN,2023,Ryan Cordell,OFF_ASST;PGC_O,PGC_O,Pass game specialist/game management coordinator,False
 name:Ryan Cordell,MIN,2024,Ryan Cordell,OFF_ASST;PGC_O,PGC_O,Pass game specialist/game management coordinator,False
 name:Ryan Cordell,MIN,2025,Ryan Cordell,OFF_ASST;PGC_O,PGC_O,Game management coordinator/passing game specialist,False
-name:Ryan Cordell,MIN,2026,Ryan Cordell,OFF_ASST;TE,TE,Tight ends/game management coordinator,False
+name:Ryan Cordell,MIN,2026,Ryan Cordell,OFF_ASST;TE,,Tight ends/game management coordinator,False
 name:Ryan Feder,DAL,2020,Ryan Feder,DEF_ASST,,Quality control/analytics,False
 name:Ryan Feder,DAL,2021,Ryan Feder,DEF_ASST,,Quality control/analytics,False
 name:Ryan Feder,DAL,2022,Ryan Feder,DEF_ASST,,Quality control/analytics,False
@@ -15156,7 +15152,7 @@ name:Sam Sewell,ARI,2024,Sam Sewell,ST_ASST,,Assistant special teams,False
 name:Sam Sewell,ARI,2025,Sam Sewell,ST_ASST,,Assistant special teams,False
 name:Sam Sewell,ARI,2026,Sam Sewell,ST_ASST,,Assistant special teams,False
 name:Sanders Davis,CLE,2025,Sanders Davis,OL,,Assistant offensive line,False
-name:Sanders Davis,CLE,2026,Sanders Davis,OFF_ASST;OL,OL,Offensive assistant/offensive line,False
+name:Sanders Davis,CLE,2026,Sanders Davis,OFF_ASST;OL,,Offensive assistant/offensive line,False
 name:Sarah Evans,TB,2025,Sarah Evans,ST_ASST,,Senior manager of coaching operations,False
 name:Sarah Evans,TB,2026,Sarah Evans,ST_ASST,,Senior manager of coaching operations,False
 name:Sarah Hogan,WAS,2026,Sarah Hogan,ST_ASST,,Coaching chief of staff,False
@@ -15280,7 +15276,7 @@ name:Tyrae Reid Jr.,WAS,2022,Tyrae Reid Jr.,OFF_ASST,,Offensive assistant,False
 name:Tyrae Reid Jr.,WAS,2023,Tyrae Reid Jr.,OFF_ASST,,Offensive assistant,False
 name:Tyrone Pettaway,TB,2011,Tyrone Pettaway,DEF_ASST,,Defensive quality control,False
 name:Tyson Prince,SEA,2024,Tyson Prince,WR,,Assistant wide receivers,False
-name:Tyson Prince,SEA,2025,Tyson Prince,OFF_ASST;QB,QB,Offensive assistant/quarterbacks,False
+name:Tyson Prince,SEA,2025,Tyson Prince,OFF_ASST;QB,,Offensive assistant/quarterbacks,False
 name:Tyson Prince,SEA,2026,Tyson Prince,QB,QB,Quarterbacks,False
 name:V'Angelo Bentley,NE,2022,V'Angelo Bentley,DEF_ASST,,NFL coaching fellowship/defense,False
 name:V'Angelo Bentley,NE,2023,V'Angelo Bentley,DEF_ASST,,NFL coaching fellowship/defense,False
@@ -15411,7 +15407,7 @@ redlink:Alex Whittingham,KC,2024,Alex Whittingham,DEF_ASST,,Defensive quality co
 redlink:Alex Whittingham,KC,2025,Alex Whittingham,DL,,Assistant defensive line,False
 redlink:Alonso Escalante,ARI,2018,Alonso Escalante,DEF_ASST,,Defensive quality control,False
 redlink:Alonso Escalante,CLE,2019,Alonso Escalante,DEF_ASST,,Defensive quality control,False
-redlink:Alonso Escalante,NYJ,2025,Alonso Escalante,DEF_ASST;NICKEL,NICKEL,Defensive assistant/nickel,False
+redlink:Alonso Escalante,NYJ,2025,Alonso Escalante,DEF_ASST;NICKEL,,Defensive assistant/nickel,False
 redlink:Andrew Dees,BUF,2012,Andrew Dees,OL,,Assistant offensive line,False
 redlink:Andrew Dees,BUF,2017,Andrew Dees,OL,,Assistant offensive line,False
 redlink:Andrew Dees,BUF,2018,Andrew Dees,OL,,Assistant offensive line,False
@@ -15423,13 +15419,13 @@ redlink:Andrew Hayes-Stoker,CHI,2007,Andrew Hayes-Stoker,SUPPORT,,Football opera
 redlink:Andrew Hayes-Stoker,CHI,2008,Andrew Hayes-Stoker,SUPPORT,,Football operations assistant,False
 redlink:Andrew Hayes-Stoker,CHI,2010,Andrew Hayes-Stoker,OFF_ASST,,Offensive quality control,False
 redlink:Andrew Hayes-Stoker,CHI,2011,Andrew Hayes-Stoker,OFF_ASST,,Offensive quality control,False
-redlink:Andrew Hayes-Stoker,CHI,2012,Andrew Hayes-Stoker,OFF_ASST;WR,WR,Offensive assistant/wide receivers,False
+redlink:Andrew Hayes-Stoker,CHI,2012,Andrew Hayes-Stoker,OFF_ASST;WR,,Offensive assistant/wide receivers,False
 redlink:Andrew Hayes-Stoker,SF,2021,Andrew Hayes-Stoker,DEF_ASST,,Defensive quality control,False
 redlink:Andrew Hayes-Stoker,SF,2022,Andrew Hayes-Stoker,DEF_ASST,,Defensive quality control,False
 redlink:Andrew Hayes-Stoker,SF,2023,Andrew Hayes-Stoker,DB,,Assistant defensive backs,False
 redlink:Andrew Hayes-Stoker,SF,2024,Andrew Hayes-Stoker,DB,,Assistant defensive backs,False
-redlink:Andrew Hayes-Stoker,SF,2025,Andrew Hayes-Stoker,OFF_ASST;WR,WR,Offensive assistant/wide receivers,False
-redlink:Andrew Hayes-Stoker,SF,2026,Andrew Hayes-Stoker,OFF_ASST;WR,WR,Offensive assistant/wide receivers,False
+redlink:Andrew Hayes-Stoker,SF,2025,Andrew Hayes-Stoker,OFF_ASST;WR,,Offensive assistant/wide receivers,False
+redlink:Andrew Hayes-Stoker,SF,2026,Andrew Hayes-Stoker,OFF_ASST;WR,,Offensive assistant/wide receivers,False
 redlink:Andrew Hayes-Stoker,TB,2014,Andrew Hayes-Stoker,WR,WR,Wide receivers,False
 redlink:Andrew Hayes-Stoker,TB,2015,Andrew Hayes-Stoker,WR,WR,Wide receivers,False
 redlink:Andy Sugarman,ATL,2007,Andy Sugarman,OFF_ASST,,Offensive assistant,False
@@ -15601,8 +15597,8 @@ redlink:Chris Beake,CLE,2012,Chris Beake,OFF_ASST,,Offensive assistant,False
 redlink:Chris Beake,DEN,2013,Chris Beake,DEF_ASST,,Defensive quality control,False
 redlink:Chris Beake,DEN,2014,Chris Beake,DEF_ASST,,Defensive assistant,False
 redlink:Chris Beake,DEN,2015,Chris Beake,DEF_ASST,,Defensive assistant,False
-redlink:Chris Beake,DEN,2016,Chris Beake,DEF_ASST;DL,DL,Defensive assistant/defensive line,False
-redlink:Chris Beake,DEN,2017,Chris Beake,DEF_ASST;DL,DL,Defensive assistant/defensive line,False
+redlink:Chris Beake,DEN,2016,Chris Beake,DEF_ASST;DL,,Defensive assistant/defensive line,False
+redlink:Chris Beake,DEN,2017,Chris Beake,DEF_ASST;DL,,Defensive assistant/defensive line,False
 redlink:Chris Beake,DEN,2018,Chris Beake,DL,,Assistant defensive line,False
 redlink:Chris Beake,DEN,2019,Chris Beake,DEF_ASST,,Defensive assistant,False
 redlink:Chris Beake,DEN,2020,Chris Beake,DEF_ASST,,Defensive assistant,False
@@ -15665,7 +15661,7 @@ redlink:Corey Matthaei,PHI,2010,Corey Matthaei,SUPPORT,,Assistant to the head co
 redlink:Corey Matthaei,PHI,2011,Corey Matthaei,SUPPORT,,Assistant to the head coach,False
 redlink:Corey Matthaei,PHI,2012,Corey Matthaei,SUPPORT,,Assistant to the head coach,False
 redlink:Correy Matthaei,KC,2014,Correy Matthaei,OFF_ASST,,Quality control,False
-redlink:Cory Robinson,JAX,2024,Cory Robinson,CB;DEF_ASST,CB,Defensive assistant/cornerbacks,False
+redlink:Cory Robinson,JAX,2024,Cory Robinson,CB;DEF_ASST,,Defensive assistant/cornerbacks,False
 redlink:Cory Robinson,NO,2020,Cory Robinson,DEF_ASST,,Defensive assistant,False
 redlink:Cory Robinson,NO,2021,Cory Robinson,DB,,Assistant secondary,False
 redlink:Cory Robinson,NO,2022,Cory Robinson,DB,,Assistant secondary,False
@@ -15690,9 +15686,9 @@ redlink:Dan Shamash,NYJ,2011,Dan Shamash,OFF_ASST,,Consultant,False
 redlink:Dan Shamash,NYJ,2024,Dan Shamash,ST_ASST,,Special teams assistant/game management coordinator,False
 redlink:Dan Shamash,TB,2013,Dan Shamash,SUPPORT,,Quality control to the head coach,False
 redlink:Darrell Wyatt,MIN,2006,Darrell Wyatt,WR,WR,Wide receivers,False
-redlink:David Corrao,DET,2022,David Corrao,DEF_ASST;OLB,OLB,Defensive assistant/outside linebackers,False
-redlink:David Corrao,DET,2023,David Corrao,DEF_ASST;OLB,OLB,Defensive assistant/outside linebackers,False
-redlink:David Corrao,DET,2024,David Corrao,DEF_ASST;OLB,OLB,Defensive assistant/outside linebackers,False
+redlink:David Corrao,DET,2022,David Corrao,DEF_ASST;OLB,,Defensive assistant/outside linebackers,False
+redlink:David Corrao,DET,2023,David Corrao,DEF_ASST;OLB,,Defensive assistant/outside linebackers,False
+redlink:David Corrao,DET,2024,David Corrao,DEF_ASST;OLB,,Defensive assistant/outside linebackers,False
 redlink:David Corrao,DET,2025,David Corrao,DEF_ASST;OLB,OLB,Senior defensive assistant/outside linebackers,False
 redlink:David Corrao,DET,2026,David Corrao,DEF_ASST;OLB,OLB,Senior defensive assistant/outside linebackers,False
 redlink:David Corrao,MIA,2008,David Corrao,DEF_ASST,,Defensive quality control,False
@@ -15727,7 +15723,7 @@ redlink:Deuce Schwartz,SF,2022,Deuce Schwartz,OFF_ASST,,Offensive quality contro
 redlink:Deuce Schwartz,SF,2023,Deuce Schwartz,OFF_ASST,,Offensive quality control,False
 redlink:Deuce Schwartz,SF,2024,Deuce Schwartz,OFF_ASST,,Offensive quality control,False
 redlink:Deuce Schwartz,SF,2025,Deuce Schwartz,OFF_ASST,,Offensive quality control,False
-redlink:Deuce Schwartz,SF,2026,Deuce Schwartz,OFF_ASST;TE,TE,Offensive assistant/tight ends,False
+redlink:Deuce Schwartz,SF,2026,Deuce Schwartz,OFF_ASST;TE,,Offensive assistant/tight ends,False
 redlink:Devin Bonik,ATL,2012,Devin Bonik,SUPPORT,,Assistant to the head coach/offense,False
 redlink:Devin Fitzsimmons,ARI,2021,Devin Fitzsimmons,ST_ASST,,Assistant special teams,False
 redlink:Devin Fitzsimmons,ARI,2022,Devin Fitzsimmons,ST_ASST,,Assistant special teams,False
@@ -15946,7 +15942,7 @@ redlink:Mark Michaels,CLE,2000,Mark Michaels,STC,STC,Special teams,False
 redlink:Mark Michaels,JAX,2005,Mark Michaels,ST_ASST,,Assistant special teams,False
 redlink:Mark Michaels,JAX,2006,Mark Michaels,ST_ASST,,Assistant special teams,False
 redlink:Mark Michaels,SEA,2002,Mark Michaels,ST_ASST,,Assistant Special Teams,False
-redlink:Mark Nori,SF,2007,Mark Nori,OFF_ASST;OL,OL,Offensive assistant/offensive line,False
+redlink:Mark Nori,SF,2007,Mark Nori,OFF_ASST;OL,,Offensive assistant/offensive line,False
 redlink:Mark Ridgley,LAC,2016,Mark Ridgley,SUPPORT,,Special assistant to the head coach/offense,False
 redlink:Mark Ridgley,LAC,2017,Mark Ridgley,OFF_ASST,,Offensive assistant,False
 redlink:Mark Ridgley,LAC,2018,Mark Ridgley,OL,,Assistant offensive line,False
@@ -15982,13 +15978,13 @@ redlink:Matt Worswick,BUF,2019,Matt Worswick,SUPPORT,,Assistant to the head coac
 redlink:Michael Ketchum,KC,2008,Michael Ketchum,DEF_ASST;LB,,Defensive assistant/assistant linebackers,False
 redlink:Mikal Smith,CHI,2010,Mikal Smith,DEF_ASST,,Defensive quality control,False
 redlink:Mikal Smith,CHI,2011,Mikal Smith,DEF_ASST,,Defensive quality control,False
-redlink:Mikal Smith,CHI,2012,Mikal Smith,DEF_ASST;NICKEL,NICKEL,Defensive assistant/nickelbacks,False
+redlink:Mikal Smith,CHI,2012,Mikal Smith,DEF_ASST;NICKEL,,Defensive assistant/nickelbacks,False
 redlink:Mikal Smith,TB,2014,Mikal Smith,S,S,Safeties,False
 redlink:Mikal Smith,TB,2015,Mikal Smith,S,S,Safeties,False
 redlink:Mike Borich,CHI,1999,Mike Borich,WR,WR,Wide receivers,False
 redlink:Mike Borich,CHI,2000,Mike Borich,WR,WR,Wide receivers,False
-redlink:Mike Chiurco,ARI,2016,Mike Chiurco,DB;DEF_ASST,DB,Defensive assistant/defensive backs,False
-redlink:Mike Chiurco,ARI,2017,Mike Chiurco,DB;DEF_ASST,DB,Defensive assistant/defensive backs,False
+redlink:Mike Chiurco,ARI,2016,Mike Chiurco,DB;DEF_ASST,,Defensive assistant/defensive backs,False
+redlink:Mike Chiurco,ARI,2017,Mike Chiurco,DB;DEF_ASST,,Defensive assistant/defensive backs,False
 redlink:Mike Chiurco,TB,2019,Mike Chiurco,SUPPORT,,Assistant to the head coach,False
 redlink:Mike Chiurco,TB,2020,Mike Chiurco,SUPPORT,,Assistant to the head coach,False
 redlink:Mike Chiurco,TB,2021,Mike Chiurco,SUPPORT,,Assistant to the head coach,False
@@ -16010,8 +16006,8 @@ redlink:Mike Frazier,PHI,2009,Mike Frazier,OFF_ASST,,Statistical analysis coordi
 redlink:Mike Frazier,PHI,2010,Mike Frazier,OFF_ASST,,Statistical analysis coordinator,False
 redlink:Mike Frazier,PHI,2011,Mike Frazier,OFF_ASST,,Statistical analysis coordinator,False
 redlink:Mike Frazier,PHI,2012,Mike Frazier,OFF_ASST,,Statistical analysis coordinator,False
-redlink:Mike Gillhamer,CAR,2004,Mike Gillhamer,DEF_ASST;S,S,Defensive assistant/safeties,False
-redlink:Mike Gillhamer,CAR,2005,Mike Gillhamer,DEF_ASST;S,S,Defensive assistant/safeties,False
+redlink:Mike Gillhamer,CAR,2004,Mike Gillhamer,DEF_ASST;S,,Defensive assistant/safeties,False
+redlink:Mike Gillhamer,CAR,2005,Mike Gillhamer,DEF_ASST;S,,Defensive assistant/safeties,False
 redlink:Mike Gillhamer,CAR,2006,Mike Gillhamer,S,S,Safeties,False
 redlink:Mike Gillhamer,CAR,2007,Mike Gillhamer,S,S,Safeties,False
 redlink:Mike Gillhamer,CAR,2008,Mike Gillhamer,S,S,Safeties,False
@@ -16129,9 +16125,9 @@ redlink:Rob Grosso,GB,2023,Rob Grosso,OFF_ASST,,Offensive quality control,False
 redlink:Rob Grosso,GB,2024,Rob Grosso,OFF_ASST,,Offensive quality control,False
 redlink:Rob Grosso,GB,2025,Rob Grosso,OFF_ASST,,Offensive quality control,False
 redlink:Rob Grosso,GB,2026,Rob Grosso,WR,,Assistant wide receivers,False
-redlink:Robert Couch,CIN,2016,Robert Couch,OFF_ASST;OL,OL,Offensive quality control/offensive line,False
-redlink:Robert Couch,CIN,2017,Robert Couch,OFF_ASST;OL,OL,Offensive quality control/offensive line,False
-redlink:Robert Couch,CIN,2018,Robert Couch,OFF_ASST;OL,OL,Offensive quality control/offensive line,False
+redlink:Robert Couch,CIN,2016,Robert Couch,OFF_ASST;OL,,Offensive quality control/offensive line,False
+redlink:Robert Couch,CIN,2017,Robert Couch,OFF_ASST;OL,,Offensive quality control/offensive line,False
+redlink:Robert Couch,CIN,2018,Robert Couch,OFF_ASST;OL,,Offensive quality control/offensive line,False
 redlink:Robert Nickens,NYG,2008,Robert Nickens,OL,,Assistant offensive line,False
 redlink:Ronell Williams,CHI,2019,Ronell Williams,DEF_ASST,,Defensive quality control,False
 redlink:Ronell Williams,CHI,2020,Ronell Williams,DEF_ASST,,Defensive quality control,False
@@ -16194,7 +16190,7 @@ redlink:Spencer Phillips,PHI,2018,Spencer Phillips,OFF_ASST;QB,,Offensive qualit
 redlink:Spencer Phillips,PHI,2019,Spencer Phillips,QB,,Assistant quarterbacks,False
 redlink:Sterling Lucas,BAL,2018,Sterling Lucas,DEF_ASST,,Defensive quality control,False
 redlink:Sterling Lucas,BAL,2019,Sterling Lucas,DEF_ASST,,Defensive quality control,False
-redlink:Sterling Lucas,BAL,2020,Sterling Lucas,DEF_ASST;DL,DL,Defensive assistant/defensive line,False
+redlink:Sterling Lucas,BAL,2020,Sterling Lucas,DEF_ASST;DL,,Defensive assistant/defensive line,False
 redlink:Sterling Lucas,JAX,2021,Sterling Lucas,DL,,Assistant defensive line,False
 redlink:Steve Watterson,TEN,2005,Steve Watterson,AHC,AHC,Assistant head coach,False
 redlink:Steve Watterson,TEN,2009,Steve Watterson,AHC,AHC,Assistant head coach/strength and conditioning,False

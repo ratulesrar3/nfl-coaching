@@ -538,7 +538,7 @@ ATL,2015,TE,Wade Harman,Wade Harman,1,TE,False,False
 ATL,2015,OL,Chris Morgan,Chris Morgan,1,OL,False,False
 ATL,2015,DL,Bryan Cox,Bryan Cox,1,DL,False,False
 ATL,2015,LB,Jeff Ulbrich,Jeff Ulbrich,1,LB,False,False
-ATL,2015,DB,Chad Walker|Marquand Manuel,Chad Walker|Marquand Manuel,2,DB,True,False
+ATL,2015,DB,Marquand Manuel,Marquand Manuel,1,DB,True,False
 ATL,2016,HC,Daniel Quinn (disambiguation),Dan Quinn,1,HC,False,False
 ATL,2016,OC,Kyle Shanahan,Kyle Shanahan,1,OC,False,False
 ATL,2016,DC,Richard Smith,Richard Smith,1,DC,False,False
@@ -550,7 +550,7 @@ ATL,2016,TE,Wade Harman,Wade Harman,1,TE,False,False
 ATL,2016,OL,Chris Morgan,Chris Morgan,1,OL,False,False
 ATL,2016,DL,Bryan Cox,Bryan Cox,1,DL,False,False
 ATL,2016,LB,Jeff Ulbrich,Jeff Ulbrich,1,LB,False,False
-ATL,2016,DB,Chad Walker|Marquand Manuel,Chad Walker|Marquand Manuel,2,DB,True,False
+ATL,2016,DB,Marquand Manuel,Marquand Manuel,1,DB,True,False
 ATL,2017,HC,Daniel Quinn (disambiguation),Dan Quinn,1,HC,False,False
 ATL,2017,OC,Steve Sarkisian,Steve Sarkisian,1,OC,False,False
 ATL,2017,DC,Marquand Manuel,Marquand Manuel,1,DC,False,False
@@ -819,7 +819,7 @@ BAL,2011,HC,John Harbaugh,John Harbaugh,1,HC,False,False
 BAL,2011,OC,Cam Cameron,Cam Cameron,1,OC,False,False
 BAL,2011,DC,Chuck Pagano,Chuck Pagano,1,DC,False,False
 BAL,2011,STC,Jerry Rosburg,Jerry Rosburg,1,STC,False,False
-BAL,2011,QB,Craig Ver Steeg,Craig Ver Steeg,1,QB,True,False
+BAL,2011,QB,,,0,,False,False
 BAL,2011,RB,Wilbert Montgomery,Wilbert Montgomery,1,RB,False,False
 BAL,2011,WR,Jim Hostler,Jim Hostler,1,WR,False,False
 BAL,2011,TE,Wade Harman,Wade Harman,1,TE,False,False
@@ -906,7 +906,7 @@ BAL,2018,STC,Jerry Rosburg,Jerry Rosburg,1,STC,False,False
 BAL,2018,QB,James Urban,James Urban,1,QB,False,False
 BAL,2018,RB,Thomas Hammock,Thomas Hammock,1,RB,False,False
 BAL,2018,WR,Bobby Engram|Matt Weiss,Bobby Engram|Matt Weiss,2,WR,False,False
-BAL,2018,TE,Andy Bischoff,Andy Bischoff,1,TE,True,False
+BAL,2018,TE,,,0,,False,False
 BAL,2018,OL,Joe D'Alessandris,Joe D'Alessandris,1,OL,False,False
 BAL,2018,DL,Joe Cullen,Joe Cullen,1,DL,False,False
 BAL,2018,LB,Mike Macdonald,Mike MacDonald,1,LB,False,False
@@ -1335,7 +1335,7 @@ CAR,2000,HC,George Seifert,George Seifert,1,HC,False,False
 CAR,2000,OC,Bill Musgrave,Bill Musgrave,1,OC,False,False
 CAR,2000,DC,John Marshall,John Marshall,1,DC,False,False
 CAR,2000,STC,Scott O'Brien,Scott O'Brien,1,STC,False,False
-CAR,2000,QB,Michael McCoy (disambiguation),Mike McCoy,1,QB,True,False
+CAR,2000,QB,,,0,,False,False
 CAR,2000,RB,Chick Harris,Chick Harris,1,RB,False,False
 CAR,2000,WR,,,0,,False,False
 CAR,2000,TE,Don Breaux,Don Breaux,1,TE,False,False
@@ -1359,7 +1359,7 @@ CAR,2002,HC,John Fox,John Fox,1,HC,False,False
 CAR,2002,OC,Dan Henning,Dan Henning,1,OC,False,False
 CAR,2002,DC,Jack Del Rio,Jack Del Rio,1,DC,False,False
 CAR,2002,STC,Scott O'Brien,Scott O'Brien,1,STC,False,False
-CAR,2002,QB,Michael McCoy (disambiguation),Mike McCoy,1,QB,True,False
+CAR,2002,QB,,,0,,False,False
 CAR,2002,RB,Jim Skipper,Jim Skipper,1,RB,False,False
 CAR,2002,WR,Richard Williamson,Richard Williamson,1,WR,False,False
 CAR,2002,TE,Don Breaux,Don Breaux,1,TE,False,False
@@ -1371,7 +1371,7 @@ CAR,2003,HC,John Fox,John Fox,1,HC,False,False
 CAR,2003,OC,Dan Henning,Dan Henning,1,OC,False,False
 CAR,2003,DC,Mike Trgovac,Mike Trgovac,1,DC,False,False
 CAR,2003,STC,Scott O'Brien,Scott O'Brien,1,STC,False,False
-CAR,2003,QB,Michael McCoy (disambiguation),Mike McCoy,1,QB,True,False
+CAR,2003,QB,,,0,,False,False
 CAR,2003,RB,Jim Skipper,Jim Skipper,1,RB,False,False
 CAR,2003,WR,Richard Williamson,Richard Williamson,1,WR,False,False
 CAR,2003,TE,Dave Magazu,Dave Magazu,1,TE,False,False
@@ -1383,7 +1383,7 @@ CAR,2004,HC,John Fox,John Fox,1,HC,False,False
 CAR,2004,OC,Dan Henning,Dan Henning,1,OC,False,False
 CAR,2004,DC,Mike Trgovac,Mike Trgovac,1,DC,False,False
 CAR,2004,STC,Scott O'Brien,Scott O'Brien,1,STC,False,False
-CAR,2004,QB,Michael McCoy (disambiguation),Mike McCoy,1,QB,True,False
+CAR,2004,QB,,,0,,False,False
 CAR,2004,RB,Jim Skipper,Jim Skipper,1,RB,False,False
 CAR,2004,WR,Richard Williamson,Richard Williamson,1,WR,False,False
 CAR,2004,TE,Dave Magazu,Dave Magazu,1,TE,False,False
@@ -1395,7 +1395,7 @@ CAR,2005,HC,John Fox,John Fox,1,HC,False,False
 CAR,2005,OC,Dan Henning,Dan Henning,1,OC,False,False
 CAR,2005,DC,Mike Trgovac,Mike Trgovac,1,DC,False,False
 CAR,2005,STC,Danny Crossman,Danny Crossman,1,STC,False,False
-CAR,2005,QB,Michael McCoy (disambiguation),Mike McCoy,1,QB,True,False
+CAR,2005,QB,,,0,,False,False
 CAR,2005,RB,Jim Skipper,Jim Skipper,1,RB,False,False
 CAR,2005,WR,Richard Williamson,Richard Williamson,1,WR,False,False
 CAR,2005,TE,Dave Magazu,Dave Magazu,1,TE,False,False
@@ -1422,7 +1422,7 @@ CAR,2007,STC,Danny Crossman,Danny Crossman,1,STC,False,False
 CAR,2007,QB,Michael McCoy (disambiguation),Mike McCoy,1,QB,False,False
 CAR,2007,RB,Jim Skipper,Jim Skipper,1,RB,False,False
 CAR,2007,WR,Richard Williamson,Richard Williamson,1,WR,False,False
-CAR,2007,TE,Geep Chryst,Geep Chryst,1,TE,True,False
+CAR,2007,TE,,,0,,False,False
 CAR,2007,OL,Dave Magazu,Dave Magazu,1,OL,False,False
 CAR,2007,DL,Sal Sunseri,Sal Sunseri,1,DL,False,False
 CAR,2007,LB,Ken Flajole,Ken Flajole,1,LB,False,False
@@ -1434,7 +1434,7 @@ CAR,2008,STC,Danny Crossman,Danny Crossman,1,STC,False,False
 CAR,2008,QB,Michael McCoy (disambiguation),Mike McCoy,1,QB,False,False
 CAR,2008,RB,Jim Skipper,Jim Skipper,1,RB,False,False
 CAR,2008,WR,Richard Williamson,Richard Williamson,1,WR,False,False
-CAR,2008,TE,Geep Chryst,Geep Chryst,1,TE,True,False
+CAR,2008,TE,,,0,,False,False
 CAR,2008,OL,Dave Magazu,Dave Magazu,1,OL,False,False
 CAR,2008,DL,Sal Sunseri,Sal Sunseri,1,DL,False,False
 CAR,2008,LB,Ken Flajole,Ken Flajole,1,LB,False,False
@@ -1446,7 +1446,7 @@ CAR,2009,STC,Danny Crossman,Danny Crossman,1,STC,False,False
 CAR,2009,QB,Rip Scherer,Rip Scherer,1,QB,False,False
 CAR,2009,RB,Jim Skipper,Jim Skipper,1,RB,False,False
 CAR,2009,WR,Richard Williamson,Richard Williamson,1,WR,False,False
-CAR,2009,TE,Geep Chryst,Geep Chryst,1,TE,True,False
+CAR,2009,TE,,,0,,False,False
 CAR,2009,OL,Dave Magazu,Dave Magazu,1,OL,False,False
 CAR,2009,DL,Brian Baker,Brian Baker,1,DL,False,False
 CAR,2009,LB,Richard Smith,Richard Smith,1,LB,False,False
@@ -1458,7 +1458,7 @@ CAR,2010,STC,Jeff Rodgers,Jeff Rodgers,1,STC,False,False
 CAR,2010,QB,Rip Scherer,Rip Scherer,1,QB,False,False
 CAR,2010,RB,Jim Skipper,Jim Skipper,1,RB,False,False
 CAR,2010,WR,Tyke Tolbert,Tyke Tolbert,1,WR,False,False
-CAR,2010,TE,Geep Chryst,Geep Chryst,1,TE,True,False
+CAR,2010,TE,,,0,,False,False
 CAR,2010,OL,Dave Magazu,Dave Magazu,1,OL,False,False
 CAR,2010,DL,Brian Baker,Brian Baker,1,DL,False,False
 CAR,2010,LB,Richard Smith,Richard Smith,1,LB,False,False
@@ -1568,7 +1568,7 @@ CAR,2019,RB,Jake Peetz,Jake Peetz,1,RB,False,False
 CAR,2019,WR,Jim Hostler,Jim Hostler,1,WR,False,False
 CAR,2019,TE,Pete Hoener,Pete Hoener,1,TE,False,False
 CAR,2019,OL,,,0,,False,False
-CAR,2019,DL,Sam Mills III,Sam Mills III,1,DL,True,False
+CAR,2019,DL,,,0,,False,False
 CAR,2019,LB,Steve Russ,Steve Russ,1,LB,False,False
 CAR,2019,DB,Perry Fewell,Perry Fewell,1,DB,False,False
 CAR,2020,HC,Matt Rhule,Matt Rhule,1,HC,False,False
@@ -1961,7 +1961,7 @@ CHI,2024,DC,Eric Washington,Eric Washington,1,DC,False,False
 CHI,2024,STC,Richard Hightower,Richard Hightower,1,STC,False,False
 CHI,2024,QB,Kerry Joseph,Kerry Joseph,1,QB,False,False
 CHI,2024,RB,Chad Morton,Chad Morton,1,RB,False,False
-CHI,2024,WR,Ryan Griffin|name:Robbie Picazo,Robbie Picazo|Ryan Griffin,2,WR,True,False
+CHI,2024,WR,,,0,,False,False
 CHI,2024,TE,Jim Dray,Jim Dray,1,TE,False,False
 CHI,2024,OL,Chris Morgan,Chris Morgan,1,OL,False,False
 CHI,2024,DL,Travis Smith,Travis Smith,1,DL,False,False
@@ -2346,7 +2346,7 @@ CLE,2000,STC,redlink:Jon Fabris|redlink:Mark Michaels,Jon Fabris|Mark Michaels,2
 CLE,2000,QB,John Hufnagel,John Hufnagel,1,QB,False,False
 CLE,2000,RB,Ray Perkins,Ray Perkins,1,RB,False,False
 CLE,2000,WR,Jerry Butler,Jerry Butler,1,WR,False,False
-CLE,2000,TE,Pete Carmichael Jr.,Pete Carmichael Jr.,1,TE,True,False
+CLE,2000,TE,,,0,,False,False
 CLE,2000,OL,Tony Sparano,Tony Sparano,1,OL,False,False
 CLE,2000,DL,Romeo Crennel,Romeo Crennel,1,DL,False,False
 CLE,2000,LB,Keith Butler,Keith Butler,1,LB,False,False
@@ -2619,7 +2619,7 @@ CLE,2023,HC,Kevin Stefanski,Kevin Stefanski,1,HC,False,False
 CLE,2023,OC,Alex Van Pelt,Alex Van Pelt,1,OC,False,False
 CLE,2023,DC,Jim Schwartz,Jim Schwartz,1,DC,False,False
 CLE,2023,STC,Ray Ventrone,Raymond Ventrone,1,STC,False,False
-CLE,2023,QB,Ashton Grant,Ashton Grant,1,QB,True,False
+CLE,2023,QB,,,0,,False,False
 CLE,2023,RB,Stump Mitchell,Stump Mitchell,1,RB,False,False
 CLE,2023,WR,Chad O'Shea,Chad O'Shea,1,WR,False,False
 CLE,2023,TE,T. C. McCartney,T. C. McCartney,1,TE,False,False
@@ -2631,7 +2631,7 @@ CLE,2024,HC,Kevin Stefanski,Kevin Stefanski,1,HC,False,False
 CLE,2024,OC,Ken Dorsey,Ken Dorsey,1,OC,False,False
 CLE,2024,DC,Jim Schwartz,Jim Schwartz,1,DC,False,False
 CLE,2024,STC,Ray Ventrone,Ray Ventrone,1,STC,False,False
-CLE,2024,QB,Ashton Grant,Ashton Grant,1,QB,True,False
+CLE,2024,QB,,,0,,False,False
 CLE,2024,RB,Duce Staley,Duce Staley,1,RB,False,False
 CLE,2024,WR,Chad O'Shea,Chad O'Shea,1,WR,False,False
 CLE,2024,TE,Thomas Rees,Tommy Rees,1,TE,False,False
@@ -4167,7 +4167,7 @@ HOU,2022,HC,Lovie Smith,Lovie Smith,1,HC,False,False
 HOU,2022,OC,Pep Hamilton,Pep Hamilton,1,OC,False,False
 HOU,2022,DC,,,0,,False,False
 HOU,2022,STC,Frank Ross,Frank Ross,1,STC,False,False
-HOU,2022,QB,Ted White,Ted White,1,QB,True,False
+HOU,2022,QB,,,0,,False,False
 HOU,2022,RB,Danny Barrett,Danny Barrett,1,RB,False,False
 HOU,2022,WR,Ben McDaniels,Ben McDaniels,1,WR,False,False
 HOU,2022,TE,Tim Berbenich,Tim Berbenich,1,TE,False,False
@@ -4576,7 +4576,7 @@ JAX,2003,OC,Bill Musgrave,Bill Musgrave,1,OC,False,False
 JAX,2003,DC,Michael Smith,Mike Smith,1,DC,False,False
 JAX,2003,STC,Bill Bates,Bill Bates,1,STC,False,False
 JAX,2003,QB,Kenneth Anderson,Ken Anderson,1,QB,False,False
-JAX,2003,RB,Anthony Lynn,Anthony Lynn,1,RB,True,False
+JAX,2003,RB,,,0,,False,False
 JAX,2003,WR,Larry Kirksey,Larry Kirksey,1,WR,False,False
 JAX,2003,TE,Alfredo Roberts,Alfredo Roberts,1,TE,False,False
 JAX,2003,OL,Paul Boudreau,Paul Boudreau,1,OL,False,False
@@ -4588,7 +4588,7 @@ JAX,2004,OC,Bill Musgrave,Bill Musgrave,1,OC,False,False
 JAX,2004,DC,Michael Smith,Mike Smith,1,DC,False,False
 JAX,2004,STC,Charles Banks|Peter Rodríguez,Charles Banks|Pete Rodriguez,2,STC,False,False
 JAX,2004,QB,Kenneth Anderson,Ken Anderson,1,QB,False,False
-JAX,2004,RB,Anthony Lynn,Anthony Lynn,1,RB,True,False
+JAX,2004,RB,,,0,,False,False
 JAX,2004,WR,Kenneth Anderson,Ken Anderson,1,WR,False,False
 JAX,2004,TE,Alfredo Roberts,Alfredo Roberts,1,TE,False,False
 JAX,2004,OL,Paul Boudreau,Paul Boudreau,1,OL,False,False
@@ -4686,7 +4686,7 @@ JAX,2013,STC,Mike Mallory,Mike Mallory,1,STC,False,False
 JAX,2013,QB,Frank Scelfo,Frank Scelfo,1,QB,False,False
 JAX,2013,RB,Terry Richardson,Terry Richardson,1,RB,False,False
 JAX,2013,WR,Jerry Sullivan,Jerry Sullivan,1,WR,False,False
-JAX,2013,TE,Ron Middleton,Ron Middleton,1,TE,True,False
+JAX,2013,TE,,,0,,False,False
 JAX,2013,OL,George Yarno,George Yarno,1,OL,False,False
 JAX,2013,DL,Todd Wash,Todd Wash,1,DL,False,False
 JAX,2013,LB,Mark Duffner,Mark Duffner,1,LB,False,False
@@ -4698,7 +4698,7 @@ JAX,2014,STC,Mike Mallory,Mike Mallory,1,STC,False,False
 JAX,2014,QB,Frank Scelfo,Frank Scelfo,1,QB,False,False
 JAX,2014,RB,Terry Richardson,Terry Richardson,1,RB,False,False
 JAX,2014,WR,Jerry Sullivan,Jerry Sullivan,1,WR,False,False
-JAX,2014,TE,Ron Middleton,Ron Middleton,1,TE,True,False
+JAX,2014,TE,,,0,,False,False
 JAX,2014,OL,George Yarno,George Yarno,1,OL,False,False
 JAX,2014,DL,Todd Wash,Todd Wash,1,DL,False,False
 JAX,2014,LB,Robert Saleh,Robert Saleh,1,LB,False,False
@@ -4710,7 +4710,7 @@ JAX,2015,STC,Mike Mallory,Mike Mallory,1,STC,False,False
 JAX,2015,QB,Nathaniel Hackett,Nathaniel Hackett,1,QB,False,False
 JAX,2015,RB,Kelly Skipper,Kelly Skipper,1,RB,False,False
 JAX,2015,WR,Jerry Sullivan,Jerry Sullivan,1,WR,False,False
-JAX,2015,TE,Ron Middleton,Ron Middleton,1,TE,True,False
+JAX,2015,TE,,,0,,False,False
 JAX,2015,OL,Doug Marrone,Doug Marrone,1,OL,False,False
 JAX,2015,DL,Todd Wash,Todd Wash,1,DL,False,False
 JAX,2015,LB,Robert Saleh,Robert Saleh,1,LB,False,False
@@ -5439,7 +5439,7 @@ LA,2026,HC,Sean McVay,Sean McVay,1,HC,False,False
 LA,2026,OC,Nathan Scheelhaase,Nathan Scheelhaase,1,OC,False,False
 LA,2026,DC,Chris Shula,Chris Shula,1,DC,False,False
 LA,2026,STC,Ray Ventrone,Ray Ventrone,1,STC,False,False
-LA,2026,QB,Dave Ragone,Dave Ragone,1,QB,True,False
+LA,2026,QB,,,0,,False,False
 LA,2026,RB,Ronald Gould,Ron Gould,1,RB,False,False
 LA,2026,WR,Rob Calabrese,Rob Calabrese,1,WR,False,False
 LA,2026,TE,redlink:Scott Huff,Scott Huff,1,TE,False,False
@@ -6147,7 +6147,7 @@ MIA,2003,HC,Dave Wannstedt,Dave Wannstedt,1,HC,False,False
 MIA,2003,OC,Norv Turner,Norv Turner,1,OC,False,False
 MIA,2003,DC,James Bates,Jim Bates,1,DC,False,False
 MIA,2003,STC,Keith Armstrong,Keith Armstrong,1,STC,False,False
-MIA,2003,QB,Judd Garrett,Judd Garrett,1,QB,True,False
+MIA,2003,QB,,,0,,False,False
 MIA,2003,RB,Joel Collier,Joel Collier,1,RB,False,False
 MIA,2003,WR,Robert Ford,Robert Ford,1,WR,False,False
 MIA,2003,TE,Pat Jones,Pat Jones,1,TE,False,False
@@ -6762,7 +6762,7 @@ MIN,2026,STC,Matt Daniels,Matt Daniels,1,STC,False,False
 MIN,2026,QB,Josh McCown,Josh McCown,1,QB,False,False
 MIN,2026,RB,Curtis Modkins,Curtis Modkins,1,RB,False,False
 MIN,2026,WR,Keenan McCardell,Keenan McCardell,1,WR,False,False
-MIN,2026,TE,name:Ryan Cordell,Ryan Cordell,1,TE,True,False
+MIN,2026,TE,,,0,,False,False
 MIN,2026,OL,Keith Carter,Keith Carter,1,OL,False,False
 MIN,2026,DL,,,0,,False,False
 MIN,2026,LB,Thad Bogardus,Thad Bogardus,1,OLB,False,False
@@ -6886,7 +6886,7 @@ NE,2008,TE,Pete Mangurian,Pete Mangurian,1,TE,False,False
 NE,2008,OL,Dante Scarnecchia,Dante Scarnecchia,1,OL,False,False
 NE,2008,DL,Pepper Johnson,Pepper Johnson,1,DL,False,False
 NE,2008,LB,Matt Patricia,Matt Patricia,1,LB,False,False
-NE,2008,DB,Dom Capers,Dom Capers,1,DB,True,False
+NE,2008,DB,,,0,,False,False
 NE,2009,HC,Bill Belichick,Bill Belichick,1,HC,False,False
 NE,2009,OC,,,0,,False,False
 NE,2009,DC,Dean Pees,Dean Pees,1,DC,False,False
@@ -7047,7 +7047,7 @@ NE,2022,HC,Bill Belichick,Bill Belichick,1,HC,False,False
 NE,2022,OC,,,0,,False,False
 NE,2022,DC,,,0,,False,False
 NE,2022,STC,Cameron Achord,Cam Achord,1,STC,False,False
-NE,2022,QB,Joe Judge,Joe Judge,1,QB,True,False
+NE,2022,QB,,,0,,False,False
 NE,2022,RB,Vinnie Sunseri,Vinnie Sunseri,1,RB,False,False
 NE,2022,WR,Troy Brown,Troy Brown,1,WR,False,False
 NE,2022,TE,Nick Caley,Nick Caley,1,TE,False,False
@@ -7746,7 +7746,7 @@ NYJ,2001,STC,Mike Westhoff,Mike Westhoff,1,STC,False,False
 NYJ,2001,QB,,,0,,False,False
 NYJ,2001,RB,Bishop Harris,Bishop Harris,1,RB,False,False
 NYJ,2001,WR,Mose Rison,Mose Rison,1,WR,False,False
-NYJ,2001,TE,Phil Pettey,Phil Pettey,1,TE,False,False
+NYJ,2001,TE,,,0,,False,False
 NYJ,2001,OL,Bill Muir,Bill Muir,1,OL,False,False
 NYJ,2001,DL,,,0,,False,False
 NYJ,2001,LB,Robert Sutton,Bob Sutton,1,LB,False,False
@@ -7758,7 +7758,7 @@ NYJ,2002,STC,Mike Westhoff,Mike Westhoff,1,STC,False,False
 NYJ,2002,QB,,,0,,False,False
 NYJ,2002,RB,Bishop Harris,Bishop Harris,1,RB,False,False
 NYJ,2002,WR,Mose Rison,Mose Rison,1,WR,False,False
-NYJ,2002,TE,Phil Pettey,Phil Pettey,1,TE,False,False
+NYJ,2002,TE,,,0,,False,False
 NYJ,2002,OL,Doug Marrone,Doug Marrone,1,OL,False,False
 NYJ,2002,DL,,,0,,False,False
 NYJ,2002,LB,Robert Sutton,Bob Sutton,1,LB,False,False
@@ -9390,7 +9390,7 @@ TB,2004,STC,Rich Bisaccia,Richard Bisaccia,1,STC,False,False
 TB,2004,QB,John Shoop,John Shoop,1,QB,False,False
 TB,2004,RB,Art Valero,Art Valero,1,RB,False,False
 TB,2004,WR,Richard Mann,Richard Mann,1,WR,False,False
-TB,2004,TE,Ron Middleton,Ron Middleton,1,TE,True,False
+TB,2004,TE,,,0,,False,False
 TB,2004,OL,Bill Muir,Bill Muir,1,OL,False,False
 TB,2004,DL,Rod Marinelli,Rod Marinelli,1,DL,False,False
 TB,2004,LB,Joe Barry,Joe Barry,1,LB,False,False
@@ -9402,7 +9402,7 @@ TB,2005,STC,Rich Bisaccia,Rich Bisaccia,1,STC,False,False
 TB,2005,QB,Paul Hackett,Paul Hackett,1,QB,False,False
 TB,2005,RB,Art Valero,Art Valero,1,RB,False,False
 TB,2005,WR,Richard Mann,Richard Mann,1,WR,False,False
-TB,2005,TE,Ron Middleton,Ron Middleton,1,TE,True,False
+TB,2005,TE,,,0,,False,False
 TB,2005,OL,Bill Muir,Bill Muir,1,OL,False,False
 TB,2005,DL,Rod Marinelli,Rod Marinelli,1,DL,False,False
 TB,2005,LB,Joe Barry,Joe Barry,1,LB,False,False
@@ -9414,7 +9414,7 @@ TB,2006,STC,Rich Bisaccia,Richard Bisaccia,1,STC,False,False
 TB,2006,QB,Paul Hackett,Paul Hackett,1,QB,False,False
 TB,2006,RB,Art Valero,Art Valero,1,RB,False,False
 TB,2006,WR,Richard Mann,Richard Mann,1,WR,False,False
-TB,2006,TE,Ron Middleton,Ron Middleton,1,TE,True,False
+TB,2006,TE,,,0,,False,False
 TB,2006,OL,Bill Muir,Bill Muir,1,OL,False,False
 TB,2006,DL,Jethro Franklin,Jethro Franklin,1,DL,False,False
 TB,2006,LB,Joe Barry,Joe Barry,1,LB,False,False
@@ -9976,7 +9976,7 @@ TEN,2026,OC,Brian Daboll,Brian Daboll,1,OC,False,False
 TEN,2026,DC,Gus Bradley,Gus Bradley,1,DC,False,False
 TEN,2026,STC,John Fassel,John Fassel,1,STC,False,False
 TEN,2026,QB,Shea Tierney,Shea Tierney,1,QB,False,False
-TEN,2026,RB,Randy Jordan,Randy Jordan,1,RB,True,False
+TEN,2026,RB,,,0,,False,False
 TEN,2026,WR,Greg Lewis,Greg Lewis,1,WR,False,False
 TEN,2026,TE,Luke Stocker,Luke Stocker,1,TE,False,False
 TEN,2026,OL,Carmen Bricillo,Carmen Bricillo,1,OL,False,False

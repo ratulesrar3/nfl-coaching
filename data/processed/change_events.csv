@@ -514,7 +514,7 @@ ATL,2015,TE,new,Chris Scelfo,Wade Harman,True,OC,True,False,internal,off_nfl_lis
 ATL,2015,OL,new,Mike Tice,Chris Morgan,True,OC,True,False,other_nfl:SEA,left_to:LV:OL
 ATL,2015,DL,same,Bryan Cox,Bryan Cox,True,DC,True,False,,
 ATL,2015,LB,new,Glenn Pires|Mark Collins,Jeff Ulbrich,True,DC,True,False,outside_nfl_listings,left_to:CHI:ILB|left_to:NYJ:OLB
-ATL,2015,DB,new,Joe Danna|Tim Lewis,Chad Walker|Marquand Manuel,True,DC,True,False,outside_nfl_listings|other_nfl:SEA,left_to:NYJ:DB|left_to:SF:DB
+ATL,2015,DB,new,Joe Danna|Tim Lewis,Marquand Manuel,True,DC,True,False,other_nfl:SEA,left_to:NYJ:DB|left_to:SF:DB
 ATL,2016,HC,same,Dan Quinn,Dan Quinn,False,,,False,,
 ATL,2016,OC,same,Kyle Shanahan,Kyle Shanahan,False,,,False,,
 ATL,2016,DC,same,Richard Smith,Richard Smith,False,,,False,,
@@ -526,7 +526,7 @@ ATL,2016,TE,same,Wade Harman,Wade Harman,False,OC,False,False,,
 ATL,2016,OL,same,Chris Morgan,Chris Morgan,False,OC,False,False,,
 ATL,2016,DL,same,Bryan Cox,Bryan Cox,False,DC,False,False,,
 ATL,2016,LB,same,Jeff Ulbrich,Jeff Ulbrich,False,DC,False,False,,
-ATL,2016,DB,same,Chad Walker|Marquand Manuel,Chad Walker|Marquand Manuel,False,DC,False,False,,
+ATL,2016,DB,same,Marquand Manuel,Marquand Manuel,False,DC,False,False,,
 ATL,2017,HC,same,Dan Quinn,Dan Quinn,False,,,False,,
 ATL,2017,OC,new,Kyle Shanahan,Steve Sarkisian,False,,,True,outside_nfl_listings,left_to:SF:HC
 ATL,2017,DC,new,Richard Smith,Marquand Manuel,False,,,True,internal,left_to:LAC:LB
@@ -538,7 +538,7 @@ ATL,2017,TE,same,Wade Harman,Wade Harman,False,OC,True,False,,
 ATL,2017,OL,same,Chris Morgan,Chris Morgan,False,OC,True,False,,
 ATL,2017,DL,new,Bryan Cox,Bryant Young,False,DC,True,False,outside_nfl_listings,off_nfl_listings
 ATL,2017,LB,same,Jeff Ulbrich,Jeff Ulbrich,False,DC,True,False,,
-ATL,2017,DB,new,Chad Walker|Marquand Manuel,Doug Mallory,False,DC,True,False,internal,off_nfl_listings|reassigned:DC
+ATL,2017,DB,new,Marquand Manuel,Doug Mallory,False,DC,True,False,internal,reassigned:DC
 ATL,2018,HC,same,Dan Quinn,Dan Quinn,False,,,False,,
 ATL,2018,OC,same,Steve Sarkisian,Steve Sarkisian,False,,,False,,
 ATL,2018,DC,same,Marquand Manuel,Marquand Manuel,False,,,False,,
@@ -783,7 +783,7 @@ BAL,2011,HC,same,John Harbaugh,John Harbaugh,False,,,False,,
 BAL,2011,OC,same,Cam Cameron,Cam Cameron,False,,,False,,
 BAL,2011,DC,new,Greg Mattison,Chuck Pagano,False,,,True,internal,off_nfl_listings
 BAL,2011,STC,same,Jerry Rosburg,Jerry Rosburg,False,,,False,,
-BAL,2011,QB,new,Jim Zorn,Craig Ver Steeg,False,OC,False,True,internal,left_to:KC:QB
+BAL,2011,QB,unknown (lead missing),Jim Zorn,,False,OC,False,False,,
 BAL,2011,RB,same,Wilbert Montgomery,Wilbert Montgomery,False,OC,False,False,,
 BAL,2011,WR,same,Jim Hostler,Jim Hostler,False,OC,False,False,,
 BAL,2011,TE,same,Wade Harman,Wade Harman,False,OC,False,False,,
@@ -795,7 +795,7 @@ BAL,2012,HC,same,John Harbaugh,John Harbaugh,False,,,False,,
 BAL,2012,OC,partial,Cam Cameron,Cam Cameron|Jim Caldwell,False,,,False,other_nfl:IND,
 BAL,2012,DC,new,Chuck Pagano,Dean Pees,False,,,True,internal,left_to:IND:HC
 BAL,2012,STC,same,Jerry Rosburg,Jerry Rosburg,False,,,False,,
-BAL,2012,QB,new,Craig Ver Steeg,Jim Caldwell,False,OC,False,True,other_nfl:IND,reassigned:OFF_ASST
+BAL,2012,QB,unknown (lead missing),,Jim Caldwell,False,OC,False,False,,
 BAL,2012,RB,same,Wilbert Montgomery,Wilbert Montgomery,False,OC,False,False,,
 BAL,2012,WR,same,Jim Hostler,Jim Hostler,False,OC,False,False,,
 BAL,2012,TE,same,Wade Harman,Wade Harman,False,OC,False,False,,
@@ -870,7 +870,7 @@ BAL,2018,STC,same,Jerry Rosburg,Jerry Rosburg,False,,,False,,
 BAL,2018,QB,new,Marty Mornhinweg,James Urban,False,OC,False,True,other_nfl:CIN,reassigned:OC
 BAL,2018,RB,same,Thomas Hammock,Thomas Hammock,False,OC,False,False,,
 BAL,2018,WR,partial,Bobby Engram,Bobby Engram|Matt Weiss,False,OC,False,False,internal,
-BAL,2018,TE,new,Greg Roman,Andy Bischoff,False,OC,False,True,internal,reassigned:AHC;OC
+BAL,2018,TE,unknown (lead missing),Greg Roman,,False,OC,False,False,,
 BAL,2018,OL,same,Joe D'Alessandris,Joe D'Alessandris,False,OC,False,False,,
 BAL,2018,DL,same,Joe Cullen,Joe Cullen,False,DC,True,False,,
 BAL,2018,LB,new,Don Martindale,Mike MacDonald,False,DC,True,False,internal,reassigned:DC
@@ -882,7 +882,7 @@ BAL,2019,STC,new,Jerry Rosburg,Chris Horton,False,,,True,internal,off_nfl_listin
 BAL,2019,QB,same,James Urban,James Urban,False,OC,False,False,,
 BAL,2019,RB,new,Thomas Hammock,Matt Weiss,False,OC,False,True,internal,off_nfl_listings
 BAL,2019,WR,new,Bobby Engram|Matt Weiss,David Culley,False,OC,False,True,other_nfl:BUF,reassigned:TE|reassigned:RB
-BAL,2019,TE,new,Andy Bischoff,Bobby Engram,False,OC,False,True,internal,reassigned:TE
+BAL,2019,TE,unknown (lead missing),,Bobby Engram,False,OC,False,False,,
 BAL,2019,OL,same,Joe D'Alessandris,Joe D'Alessandris,False,OC,False,False,,
 BAL,2019,DL,same,Joe Cullen,Joe Cullen,False,DC,False,False,,
 BAL,2019,LB,same,Mike MacDonald,Mike Macdonald,False,DC,False,False,,
@@ -1263,7 +1263,7 @@ CAR,2000,HC,same,George Seifert,George Seifert,False,,,False,,
 CAR,2000,OC,new,Gil Haskell,Bill Musgrave,False,,,True,internal,left_to:SEA:OC
 CAR,2000,DC,same,John Marshall,John Marshall,False,,,False,,
 CAR,2000,STC,same,Scott O'Brien,Scott O'Brien,False,,,False,,
-CAR,2000,QB,new,Bill Musgrave,Mike McCoy,False,OC,True,False,outside_nfl_listings,reassigned:OC
+CAR,2000,QB,unknown (lead missing),Bill Musgrave,,False,OC,True,False,,
 CAR,2000,RB,same,Chick Harris,Chick Harris,False,OC,True,False,,
 CAR,2000,WR,unknown (lead missing),Richard Williamson,,False,OC,True,False,,
 CAR,2000,TE,same,Don Breaux,Don Breaux,False,OC,True,False,,
@@ -1275,7 +1275,7 @@ CAR,2001,HC,same,George Seifert,George Seifert,False,,,False,,
 CAR,2001,OC,new,Bill Musgrave,Richard Williamson,False,,,True,internal,off_nfl_listings
 CAR,2001,DC,same,John Marshall,John Marshall,False,,,False,,
 CAR,2001,STC,same,Scott O'Brien,Scott O'Brien,False,,,False,,
-CAR,2001,QB,new,Mike McCoy,Turk Schonert,False,OC,True,False,other_nfl:BUF,reassigned:WR
+CAR,2001,QB,unknown (lead missing),,Turk Schonert,False,OC,True,False,,
 CAR,2001,RB,same,Chick Harris,Chick Harris,False,OC,True,False,,
 CAR,2001,WR,unknown (lead missing),,Mike McCoy,False,OC,True,False,,
 CAR,2001,TE,same,Don Breaux,Don Breaux,False,OC,True,False,,
@@ -1287,9 +1287,9 @@ CAR,2002,HC,new,George Seifert,John Fox,True,,,False,other_nfl:NYG,off_nfl_listi
 CAR,2002,OC,new,Richard Williamson,Dan Henning,True,,,False,outside_nfl_listings,reassigned:WR
 CAR,2002,DC,new,John Marshall,Jack Del Rio,True,,,False,other_nfl:BAL,left_to:DET:DL
 CAR,2002,STC,same,Scott O'Brien,Scott O'Brien,True,,,False,,
-CAR,2002,QB,new,Turk Schonert,Mike McCoy,True,OC,True,False,internal,off_nfl_listings
+CAR,2002,QB,unknown (lead missing),Turk Schonert,,True,OC,True,False,,
 CAR,2002,RB,new,Chick Harris,Jim Skipper,True,OC,True,False,outside_nfl_listings,left_to:HOU:RB
-CAR,2002,WR,new,Mike McCoy,Richard Williamson,True,OC,True,False,internal,reassigned:QB
+CAR,2002,WR,new,Mike McCoy,Richard Williamson,True,OC,True,False,internal,reassigned:OFF_ASST;QB
 CAR,2002,TE,same,Don Breaux,Don Breaux,True,OC,True,False,,
 CAR,2002,OL,same,Paul Boudreau,Paul Boudreau,True,OC,True,False,,
 CAR,2002,DL,new,Jacob Burney,Mike Trgovac,True,DC,True,False,other_nfl:WAS,left_to:DEN:DL
@@ -1299,7 +1299,7 @@ CAR,2003,HC,same,John Fox,John Fox,False,,,False,,
 CAR,2003,OC,same,Dan Henning,Dan Henning,False,,,False,,
 CAR,2003,DC,new,Jack Del Rio,Mike Trgovac,False,,,True,internal,left_to:JAX:HC
 CAR,2003,STC,same,Scott O'Brien,Scott O'Brien,False,,,False,,
-CAR,2003,QB,same,Mike McCoy,Mike McCoy,False,OC,False,False,,
+CAR,2003,QB,unknown (lead missing),,,False,OC,False,False,,
 CAR,2003,RB,same,Jim Skipper,Jim Skipper,False,OC,False,False,,
 CAR,2003,WR,same,Richard Williamson,Richard Williamson,False,OC,False,False,,
 CAR,2003,TE,new,Don Breaux,Dave Magazu,False,OC,False,True,outside_nfl_listings,off_nfl_listings
@@ -1311,7 +1311,7 @@ CAR,2004,HC,same,John Fox,John Fox,False,,,False,,
 CAR,2004,OC,same,Dan Henning,Dan Henning,False,,,False,,
 CAR,2004,DC,same,Mike Trgovac,Mike Trgovac,False,,,False,,
 CAR,2004,STC,same,Scott O'Brien,Scott O'Brien,False,,,False,,
-CAR,2004,QB,same,Mike McCoy,Mike McCoy,False,OC,False,False,,
+CAR,2004,QB,unknown (lead missing),,,False,OC,False,False,,
 CAR,2004,RB,same,Jim Skipper,Jim Skipper,False,OC,False,False,,
 CAR,2004,WR,same,Richard Williamson,Richard Williamson,False,OC,False,False,,
 CAR,2004,TE,same,Dave Magazu,Dave Magazu,False,OC,False,False,,
@@ -1323,7 +1323,7 @@ CAR,2005,HC,same,John Fox,John Fox,False,,,False,,
 CAR,2005,OC,same,Dan Henning,Dan Henning,False,,,False,,
 CAR,2005,DC,same,Mike Trgovac,Mike Trgovac,False,,,False,,
 CAR,2005,STC,new,Scott O'Brien,Danny Crossman,False,,,True,internal,off_nfl_listings
-CAR,2005,QB,same,Mike McCoy,Mike McCoy,False,OC,False,False,,
+CAR,2005,QB,unknown (lead missing),,,False,OC,False,False,,
 CAR,2005,RB,same,Jim Skipper,Jim Skipper,False,OC,False,False,,
 CAR,2005,WR,same,Richard Williamson,Richard Williamson,False,OC,False,False,,
 CAR,2005,TE,same,Dave Magazu,Dave Magazu,False,OC,False,False,,
@@ -1335,7 +1335,7 @@ CAR,2006,HC,same,John Fox,John Fox,False,,,False,,
 CAR,2006,OC,same,Dan Henning,Dan Henning,False,,,False,,
 CAR,2006,DC,same,Mike Trgovac,Mike Trgovac,False,,,False,,
 CAR,2006,STC,same,Danny Crossman,Danny Crossman,False,,,False,,
-CAR,2006,QB,same,Mike McCoy,Mike McCoy,False,OC,False,False,,
+CAR,2006,QB,unknown (lead missing),,Mike McCoy,False,OC,False,False,,
 CAR,2006,RB,same,Jim Skipper,Jim Skipper,False,OC,False,False,,
 CAR,2006,WR,same,Richard Williamson,Richard Williamson,False,OC,False,False,,
 CAR,2006,TE,same,Dave Magazu,Dave Magazu,False,OC,False,False,,
@@ -1350,7 +1350,7 @@ CAR,2007,STC,same,Danny Crossman,Danny Crossman,False,,,False,,
 CAR,2007,QB,same,Mike McCoy,Mike McCoy,False,OC,True,False,,
 CAR,2007,RB,same,Jim Skipper,Jim Skipper,False,OC,True,False,,
 CAR,2007,WR,same,Richard Williamson,Richard Williamson,False,OC,True,False,,
-CAR,2007,TE,new,Dave Magazu,Geep Chryst,False,OC,True,False,internal,reassigned:OL
+CAR,2007,TE,unknown (lead missing),Dave Magazu,,False,OC,True,False,,
 CAR,2007,OL,new,Mike Maser,Dave Magazu,False,OC,True,False,internal,off_nfl_listings
 CAR,2007,DL,same,Sal Sunseri,Sal Sunseri,False,DC,False,False,,
 CAR,2007,LB,same,Ken Flajole,Ken Flajole,False,DC,False,False,,
@@ -1362,7 +1362,7 @@ CAR,2008,STC,same,Danny Crossman,Danny Crossman,False,,,False,,
 CAR,2008,QB,same,Mike McCoy,Mike McCoy,False,OC,False,False,,
 CAR,2008,RB,same,Jim Skipper,Jim Skipper,False,OC,False,False,,
 CAR,2008,WR,same,Richard Williamson,Richard Williamson,False,OC,False,False,,
-CAR,2008,TE,same,Geep Chryst,Geep Chryst,False,OC,False,False,,
+CAR,2008,TE,unknown (lead missing),,,False,OC,False,False,,
 CAR,2008,OL,same,Dave Magazu,Dave Magazu,False,OC,False,False,,
 CAR,2008,DL,same,Sal Sunseri,Sal Sunseri,False,DC,False,False,,
 CAR,2008,LB,same,Ken Flajole,Ken Flajole,False,DC,False,False,,
@@ -1374,7 +1374,7 @@ CAR,2009,STC,same,Danny Crossman,Danny Crossman,False,,,False,,
 CAR,2009,QB,new,Mike McCoy,Rip Scherer,False,OC,False,True,other_nfl:CLE,left_to:DEN:OC;QB
 CAR,2009,RB,same,Jim Skipper,Jim Skipper,False,OC,False,False,,
 CAR,2009,WR,same,Richard Williamson,Richard Williamson,False,OC,False,False,,
-CAR,2009,TE,same,Geep Chryst,Geep Chryst,False,OC,False,False,,
+CAR,2009,TE,unknown (lead missing),,,False,OC,False,False,,
 CAR,2009,OL,same,Dave Magazu,Dave Magazu,False,OC,False,False,,
 CAR,2009,DL,new,Sal Sunseri,Brian Baker,False,DC,True,False,outside_nfl_listings,off_nfl_listings
 CAR,2009,LB,new,Ken Flajole,Richard Smith,False,DC,True,False,other_nfl:HOU,left_to:LA:DC
@@ -1386,7 +1386,7 @@ CAR,2010,STC,new,Danny Crossman,Jeff Rodgers,False,,,True,internal,left_to:DET:S
 CAR,2010,QB,same,Rip Scherer,Rip Scherer,False,OC,False,False,,
 CAR,2010,RB,same,Jim Skipper,Jim Skipper,False,OC,False,False,,
 CAR,2010,WR,new,Richard Williamson,Tyke Tolbert,False,OC,False,True,other_nfl:BUF,off_nfl_listings
-CAR,2010,TE,same,Geep Chryst,Geep Chryst,False,OC,False,False,,
+CAR,2010,TE,unknown (lead missing),,,False,OC,False,False,,
 CAR,2010,OL,same,Dave Magazu,Dave Magazu,False,OC,False,False,,
 CAR,2010,DL,same,Brian Baker,Brian Baker,False,DC,False,False,,
 CAR,2010,LB,same,Richard Smith,Richard Smith,False,DC,False,False,,
@@ -1398,7 +1398,7 @@ CAR,2011,STC,new,Jeff Rodgers,Brian Murphy,True,,,False,other_nfl:MIN,left_to:DE
 CAR,2011,QB,new,Rip Scherer,Mike Shula,True,OC,True,False,other_nfl:JAX,off_nfl_listings
 CAR,2011,RB,new,Jim Skipper,John Settle|Ron Meeks,True,OC,True,False,outside_nfl_listings|internal,left_to:TEN:RB
 CAR,2011,WR,new,Tyke Tolbert,Fred Graves,True,OC,True,False,other_nfl:TEN,left_to:DEN:WR
-CAR,2011,TE,new,Geep Chryst,Pete Hoener,True,OC,True,False,other_nfl:SF,left_to:SF:QB
+CAR,2011,TE,unknown (lead missing),,Pete Hoener,True,OC,True,False,,
 CAR,2011,OL,new,Dave Magazu,John Matsko,True,OC,True,False,other_nfl:BAL,left_to:DEN:OL
 CAR,2011,DL,new,Brian Baker,Eric Washington,True,DC,True,False,other_nfl:CHI,left_to:DAL:DL
 CAR,2011,LB,new,Richard Smith,Warren Belin,True,DC,True,False,outside_nfl_listings,left_to:DEN:LB
@@ -1496,7 +1496,7 @@ CAR,2019,RB,new,Jim Skipper,Jake Peetz,False,OC,False,True,outside_nfl_listings,
 CAR,2019,WR,new,Lance Taylor,Jim Hostler,False,OC,False,True,other_nfl:GB,off_nfl_listings
 CAR,2019,TE,same,Pete Hoener,Pete Hoener,False,OC,False,False,,
 CAR,2019,OL,unknown (lead missing),,,False,OC,False,False,,
-CAR,2019,DL,new,Brady Hoke,Sam Mills III,False,DC,False,True,internal,off_nfl_listings
+CAR,2019,DL,unknown (lead missing),Brady Hoke,,False,DC,False,False,,
 CAR,2019,LB,same,Steve Russ,Steve Russ,False,DC,False,False,,
 CAR,2019,DB,new,Richard Rodgers,Perry Fewell,False,DC,False,True,other_nfl:JAX,reassigned:S
 CAR,2020,HC,new,Perry Fewell|Ron Rivera,Matt Rhule,True,,,False,outside_nfl_listings,off_nfl_listings|left_to:WAS:HC
@@ -1508,7 +1508,7 @@ CAR,2020,RB,new,Jake Peetz,Jeff Nixon,True,OC,True,False,outside_nfl_listings,re
 CAR,2020,WR,new,Jim Hostler,Frisman Jackson,True,OC,True,False,outside_nfl_listings,left_to:WAS:WR
 CAR,2020,TE,new,Pete Hoener,Brian Angelichio,True,OC,True,False,other_nfl:WAS,left_to:WAS:TE
 CAR,2020,OL,unknown (lead missing),,Pat Meyer,True,OC,True,False,,
-CAR,2020,DL,new,Sam Mills III,Mike Phair,True,DC,True,False,other_nfl:IND,left_to:WAS:DL
+CAR,2020,DL,unknown (lead missing),,Mike Phair,True,DC,True,False,,
 CAR,2020,LB,new,Steve Russ,Mike Siravo,True,DC,True,False,outside_nfl_listings,left_to:WAS:LB
 CAR,2020,DB,new,Perry Fewell,Jason Simmons,True,DC,True,False,other_nfl:GB,off_nfl_listings
 CAR,2021,HC,same,Matt Rhule,Matt Rhule,False,,,False,,
@@ -1877,7 +1877,7 @@ CHI,2024,DC,new,Alan Williams,Eric Washington,False,,,True,other_nfl:BUF,off_nfl
 CHI,2024,STC,same,Richard Hightower,Richard Hightower,False,,,False,,
 CHI,2024,QB,new,Andrew Janocko,Kerry Joseph,False,OC,True,False,other_nfl:SEA,left_to:NO:QB
 CHI,2024,RB,new,David Walker,Chad Morton,False,OC,True,False,other_nfl:SEA,off_nfl_listings
-CHI,2024,WR,new,Tyke Tolbert,Robbie Picazo|Ryan Griffin,False,OC,True,False,outside_nfl_listings|other_nfl:SEA,left_to:TEN:WR
+CHI,2024,WR,unknown (lead missing),Tyke Tolbert,,False,OC,True,False,,
 CHI,2024,TE,same,Jim Dray,Jim Dray,False,OC,True,False,,
 CHI,2024,OL,same,Chris Morgan,Chris Morgan,False,OC,True,False,,
 CHI,2024,DL,same,Travis Smith,Travis Smith,False,DC,True,False,,
@@ -1889,7 +1889,7 @@ CHI,2025,DC,new,Eric Washington,Dennis Allen,True,,,False,other_nfl:NO,left_to:N
 CHI,2025,STC,same,Richard Hightower,Richard Hightower,True,,,False,,
 CHI,2025,QB,new,Kerry Joseph,JT Barrett,True,OC,True,False,other_nfl:DET,off_nfl_listings
 CHI,2025,RB,new,Chad Morton,Eric Bieniemy,True,OC,True,False,outside_nfl_listings,left_to:JAX:RB
-CHI,2025,WR,new,Robbie Picazo|Ryan Griffin,Antwaan Randle El,True,OC,True,False,other_nfl:DET,off_nfl_listings|reassigned:QB;WR
+CHI,2025,WR,unknown (lead missing),,Antwaan Randle El,True,OC,True,False,,
 CHI,2025,TE,same,Jim Dray,Jim Dray,True,OC,True,False,,
 CHI,2025,OL,new,Chris Morgan,Dan Roushar,True,OC,True,False,outside_nfl_listings,left_to:DEN:OL
 CHI,2025,DL,new,Travis Smith,Jeremy Garrett,True,DC,True,False,other_nfl:JAX,left_to:TEN:RGC_D
@@ -2238,7 +2238,7 @@ CLE,2000,STC,new,Ken Whisenhunt,Jon Fabris|Mark Michaels,False,,,True,outside_nf
 CLE,2000,QB,same,John Hufnagel,John Hufnagel,False,OC,,False,,
 CLE,2000,RB,new,Dick Portee,Ray Perkins,False,OC,,False,internal,off_nfl_listings
 CLE,2000,WR,same,Jerry Butler,Jerry Butler,False,OC,,False,,
-CLE,2000,TE,new,Ray Perkins,Pete Carmichael Jr.,False,OC,,False,outside_nfl_listings,reassigned:RB
+CLE,2000,TE,unknown (lead missing),Ray Perkins,,False,OC,,False,,
 CLE,2000,OL,new,Bob Palcic,Tony Sparano,False,OC,,False,internal,left_to:NO:TE
 CLE,2000,DL,new,Clarence Brooks,Romeo Crennel,False,DC,True,False,outside_nfl_listings,left_to:MIA:DL
 CLE,2000,LB,same,Keith Butler,Keith Butler,False,DC,True,False,,
@@ -2250,7 +2250,7 @@ CLE,2001,STC,new,Jon Fabris|Mark Michaels,Jerry Rosburg,True,,,False,outside_nfl
 CLE,2001,QB,new,John Hufnagel,Carl Smith,True,OC,True,False,outside_nfl_listings,left_to:IND:QB
 CLE,2001,RB,new,Ray Perkins,Todd McNair,True,OC,True,False,outside_nfl_listings,off_nfl_listings
 CLE,2001,WR,new,Jerry Butler,Terry Robiskie,True,OC,True,False,other_nfl:WAS,off_nfl_listings
-CLE,2001,TE,new,Pete Carmichael Jr.,Steve Hagen,True,OC,True,False,outside_nfl_listings,left_to:WAS:OFF_ASST
+CLE,2001,TE,unknown (lead missing),,Steve Hagen,True,OC,True,False,,
 CLE,2001,OL,new,Tony Sparano,Larry Zierlein,True,OC,True,False,outside_nfl_listings,left_to:WAS:TE
 CLE,2001,DL,new,Romeo Crennel,Ray Hamilton,True,DC,True,False,other_nfl:NYJ,left_to:NE:DC
 CLE,2001,LB,same,Keith Butler,Keith Butler,True,DC,True,False,,
@@ -2511,7 +2511,7 @@ CLE,2023,HC,same,Kevin Stefanski,Kevin Stefanski,False,,,False,,
 CLE,2023,OC,same,Alex Van Pelt,Alex Van Pelt,False,,,False,,
 CLE,2023,DC,new,Joe Woods,Jim Schwartz,False,,,True,other_nfl:TEN,left_to:NO:DC
 CLE,2023,STC,new,Mike Priefer,Raymond Ventrone,False,,,True,other_nfl:IND,off_nfl_listings
-CLE,2023,QB,new,Drew Petzing,Ashton Grant,False,OC,False,True,internal,left_to:ARI:OC
+CLE,2023,QB,unknown (lead missing),Drew Petzing,,False,OC,False,False,,
 CLE,2023,RB,same,Stump Mitchell,Stump Mitchell,False,OC,False,False,,
 CLE,2023,WR,same,Chad O'Shea,Chad O'Shea,False,OC,False,False,,
 CLE,2023,TE,same,T. C. McCartney,T. C. McCartney,False,OC,False,False,,
@@ -2523,7 +2523,7 @@ CLE,2024,HC,same,Kevin Stefanski,Kevin Stefanski,False,,,False,,
 CLE,2024,OC,new,Alex Van Pelt,Ken Dorsey,False,,,True,other_nfl:BUF,left_to:NE:OC
 CLE,2024,DC,same,Jim Schwartz,Jim Schwartz,False,,,False,,
 CLE,2024,STC,same,Raymond Ventrone,Ray Ventrone,False,,,False,,
-CLE,2024,QB,same,Ashton Grant,Ashton Grant,False,OC,True,False,,
+CLE,2024,QB,unknown (lead missing),,,False,OC,True,False,,
 CLE,2024,RB,new,Stump Mitchell,Duce Staley,False,OC,True,False,other_nfl:CAR,off_nfl_listings
 CLE,2024,WR,same,Chad O'Shea,Chad O'Shea,False,OC,True,False,,
 CLE,2024,TE,new,T. C. McCartney,Tommy Rees,False,OC,True,False,outside_nfl_listings,left_to:NE:QB
@@ -2535,7 +2535,7 @@ CLE,2025,HC,same,Kevin Stefanski,Kevin Stefanski,False,,,False,,
 CLE,2025,OC,new,Ken Dorsey,Tommy Rees,False,,,True,internal,left_to:DAL:PGC_O
 CLE,2025,DC,same,Jim Schwartz,Jim Schwartz,False,,,False,,
 CLE,2025,STC,same,Ray Ventrone,Ray Ventrone,False,,,False,,
-CLE,2025,QB,new,Ashton Grant,Bill Musgrave,False,OC,True,False,internal,left_to:NE:QB
+CLE,2025,QB,unknown (lead missing),,Bill Musgrave,False,OC,True,False,,
 CLE,2025,RB,same,Duce Staley,Duce Staley,False,OC,True,False,,
 CLE,2025,WR,same,Chad O'Shea,Chad O'Shea,False,OC,True,False,,
 CLE,2025,TE,new,Tommy Rees,Christian Jones,False,OC,True,False,other_nfl:NYG,reassigned:OC
@@ -3963,7 +3963,7 @@ HOU,2022,HC,new,David Culley,Lovie Smith,True,,,False,internal,off_nfl_listings
 HOU,2022,OC,new,Tim Kelly,Pep Hamilton,True,,,False,internal,left_to:TEN:PGC_O
 HOU,2022,DC,unknown (lead missing),Lovie Smith,,True,,,False,,
 HOU,2022,STC,same,Frank Ross,Frank Ross,True,,,False,,
-HOU,2022,QB,new,Pep Hamilton,Ted White,True,OC,True,False,outside_nfl_listings,reassigned:OC
+HOU,2022,QB,unknown (lead missing),Pep Hamilton,,True,OC,True,False,,
 HOU,2022,RB,same,Danny Barrett,Danny Barrett,True,OC,True,False,,
 HOU,2022,WR,new,Robert Prince,Ben McDaniels,True,OC,True,False,internal,left_to:DAL:WR
 HOU,2022,TE,new,Andy Bischoff,Tim Berbenich,True,OC,True,False,other_nfl:LV,left_to:NYG:TE
@@ -3975,7 +3975,7 @@ HOU,2023,HC,new,Lovie Smith,DeMeco Ryans,True,,,False,other_nfl:SF,off_nfl_listi
 HOU,2023,OC,new,Pep Hamilton,Bobby Slowik,True,,,False,other_nfl:SF,off_nfl_listings
 HOU,2023,DC,unknown (lead missing),,Matt Burke,True,,,False,,
 HOU,2023,STC,same,Frank Ross,Frank Ross,True,,,False,,
-HOU,2023,QB,new,Ted White,Jerrod Johnson,True,OC,True,False,other_nfl:MIN,off_nfl_listings
+HOU,2023,QB,unknown (lead missing),,Jerrod Johnson,True,OC,True,False,,
 HOU,2023,RB,same,Danny Barrett,Danny Barrett,True,OC,True,False,,
 HOU,2023,WR,same,Ben McDaniels,Ben McDaniels,True,OC,True,False,,
 HOU,2023,TE,new,Tim Berbenich,Jake Moreland,True,OC,True,False,other_nfl:DEN,left_to:LA:ST_ASST
@@ -4336,7 +4336,7 @@ JAX,2003,OC,unknown (lead missing),,Bill Musgrave,True,,,False,,
 JAX,2003,DC,new,John Pease,Mike Smith,True,,,False,other_nfl:BAL,off_nfl_listings
 JAX,2003,STC,new,John Bonamego,Bill Bates,True,,,False,other_nfl:DAL,left_to:GB:STC
 JAX,2003,QB,new,John Hufnagel,Ken Anderson,True,OC,,False,other_nfl:CIN,left_to:NE:QB
-JAX,2003,RB,new,Jerald Ingram,Anthony Lynn,True,OC,,False,other_nfl:DEN,off_nfl_listings
+JAX,2003,RB,unknown (lead missing),Jerald Ingram,,True,OC,,False,,
 JAX,2003,WR,new,John McNulty,Larry Kirksey,True,OC,,False,other_nfl:DET,off_nfl_listings
 JAX,2003,TE,new,Tony Sparano,Alfredo Roberts,True,OC,,False,outside_nfl_listings,off_nfl_listings
 JAX,2003,OL,new,Mike Maser,Paul Boudreau,True,OC,,False,other_nfl:CAR,left_to:CAR:OL
@@ -4348,7 +4348,7 @@ JAX,2004,OC,same,Bill Musgrave,Bill Musgrave,False,,,False,,
 JAX,2004,DC,same,Mike Smith,Mike Smith,False,,,False,,
 JAX,2004,STC,new,Bill Bates,Charles Banks|Pete Rodriguez,False,,,True,outside_nfl_listings|outside_nfl_listings,off_nfl_listings
 JAX,2004,QB,same,Ken Anderson,Ken Anderson,False,OC,False,False,,
-JAX,2004,RB,same,Anthony Lynn,Anthony Lynn,False,OC,False,False,,
+JAX,2004,RB,unknown (lead missing),,,False,OC,False,False,,
 JAX,2004,WR,new,Larry Kirksey,Ken Anderson,False,OC,False,True,internal,off_nfl_listings
 JAX,2004,TE,same,Alfredo Roberts,Alfredo Roberts,False,OC,False,False,,
 JAX,2004,OL,same,Paul Boudreau,Paul Boudreau,False,OC,False,False,,
@@ -4360,7 +4360,7 @@ JAX,2005,OC,new,Bill Musgrave,Carl Smith,False,,,True,outside_nfl_listings,left_
 JAX,2005,DC,same,Mike Smith,Mike Smith,False,,,False,,
 JAX,2005,STC,partial,Charles Banks|Pete Rodriguez,Pete Rodriguez,False,,,False,,off_nfl_listings
 JAX,2005,QB,same,Ken Anderson,Ken Anderson,False,OC,True,False,,
-JAX,2005,RB,new,Anthony Lynn,Kennedy Polamalu,False,OC,True,False,other_nfl:CLE,left_to:DAL:RB
+JAX,2005,RB,unknown (lead missing),,Kennedy Polamalu,False,OC,True,False,,
 JAX,2005,WR,new,Ken Anderson,Steve Walters,False,OC,True,False,other_nfl:TEN,reassigned:QB
 JAX,2005,TE,same,Alfredo Roberts,Alfredo Roberts,False,OC,True,False,,
 JAX,2005,OL,same,Paul Boudreau,Paul Boudreau,False,OC,True,False,,
@@ -4434,7 +4434,7 @@ JAX,2013,STC,new,John Bonamego,Mike Mallory,True,,,False,other_nfl:NO,left_to:DE
 JAX,2013,QB,new,Greg Olson,Frank Scelfo,True,OC,True,False,outside_nfl_listings,left_to:LV:OC
 JAX,2013,RB,new,Sylvester Croom,Terry Richardson,True,OC,True,False,outside_nfl_listings,left_to:TEN:RB
 JAX,2013,WR,same,Jerry Sullivan,Jerry Sullivan,True,OC,True,False,,
-JAX,2013,TE,new,Bobby Johnson,Ron Middleton,True,OC,True,False,outside_nfl_listings,left_to:DET:TE
+JAX,2013,TE,unknown (lead missing),Bobby Johnson,,True,OC,True,False,,
 JAX,2013,OL,new,Andy Heck,George Yarno,True,OC,True,False,other_nfl:DET,left_to:KC:OL
 JAX,2013,DL,new,Joe Cullen,Todd Wash,True,DC,True,False,other_nfl:SEA,left_to:CLE:DL
 JAX,2013,LB,same,Mark Duffner,Mark Duffner,True,DC,True,False,,
@@ -4446,7 +4446,7 @@ JAX,2014,STC,same,Mike Mallory,Mike Mallory,False,,,False,,
 JAX,2014,QB,same,Frank Scelfo,Frank Scelfo,False,OC,False,False,,
 JAX,2014,RB,same,Terry Richardson,Terry Richardson,False,OC,False,False,,
 JAX,2014,WR,same,Jerry Sullivan,Jerry Sullivan,False,OC,False,False,,
-JAX,2014,TE,same,Ron Middleton,Ron Middleton,False,OC,False,False,,
+JAX,2014,TE,unknown (lead missing),,,False,OC,False,False,,
 JAX,2014,OL,same,George Yarno,George Yarno,False,OC,False,False,,
 JAX,2014,DL,same,Todd Wash,Todd Wash,False,DC,False,False,,
 JAX,2014,LB,new,Mark Duffner,Robert Saleh,False,DC,False,True,other_nfl:SEA,left_to:MIA:LB
@@ -4458,7 +4458,7 @@ JAX,2015,STC,same,Mike Mallory,Mike Mallory,False,,,False,,
 JAX,2015,QB,new,Frank Scelfo,Nathaniel Hackett,False,OC,True,False,other_nfl:BUF,reassigned:OFF_ASST
 JAX,2015,RB,new,Terry Richardson,Kelly Skipper,False,OC,True,False,other_nfl:LV,off_nfl_listings
 JAX,2015,WR,same,Jerry Sullivan,Jerry Sullivan,False,OC,True,False,,
-JAX,2015,TE,same,Ron Middleton,Ron Middleton,False,OC,True,False,,
+JAX,2015,TE,unknown (lead missing),,,False,OC,True,False,,
 JAX,2015,OL,new,George Yarno,Doug Marrone,False,OC,True,False,other_nfl:BUF,off_nfl_listings
 JAX,2015,DL,same,Todd Wash,Todd Wash,False,DC,False,False,,
 JAX,2015,LB,same,Robert Saleh,Robert Saleh,False,DC,False,False,,
@@ -4470,7 +4470,7 @@ JAX,2016,STC,same,Mike Mallory,Mike Mallory,False,,,False,,
 JAX,2016,QB,same,Nathaniel Hackett,Nathaniel Hackett,False,OC,False,False,,
 JAX,2016,RB,same,Kelly Skipper,Kelly Skipper,False,OC,False,False,,
 JAX,2016,WR,same,Jerry Sullivan,Jerry Sullivan,False,OC,False,False,,
-JAX,2016,TE,same,Ron Middleton,Ron Middleton,False,OC,False,False,,
+JAX,2016,TE,unknown (lead missing),,Ron Middleton,False,OC,False,False,,
 JAX,2016,OL,same,Doug Marrone,Doug Marrone,False,OC,False,False,,
 JAX,2016,DL,unknown (lead missing),Todd Wash,,False,DC,True,False,,
 JAX,2016,LB,same,Robert Saleh,Robert Saleh,False,DC,True,False,,
@@ -5127,7 +5127,7 @@ LA,2026,HC,same,Sean McVay,Sean McVay,False,,,False,,
 LA,2026,OC,new,Mike LaFleur,Nathan Scheelhaase,False,,,True,internal,left_to:ARI:HC
 LA,2026,DC,same,Chris Shula,Chris Shula,False,,,False,,
 LA,2026,STC,new,Ben Kotwica,Ray Ventrone,False,,,True,other_nfl:CLE,left_to:BAL:ST_ASST
-LA,2026,QB,same,Dave Ragone,Dave Ragone,False,OC,True,False,,
+LA,2026,QB,unknown (lead missing),Dave Ragone,,False,OC,True,False,,
 LA,2026,RB,same,Ron Gould,Ron Gould,False,OC,True,False,,
 LA,2026,WR,new,Eric Yarber,Rob Calabrese,False,OC,True,False,internal,reassigned:WR
 LA,2026,TE,same,Scott Huff,Scott Huff,False,OC,True,False,,
@@ -5787,7 +5787,7 @@ MIA,2003,HC,same,Dave Wannstedt,Dave Wannstedt,False,,,False,,
 MIA,2003,OC,same,Norv Turner,Norv Turner,False,,,False,,
 MIA,2003,DC,same,Jim Bates,Jim Bates,False,,,False,,
 MIA,2003,STC,same,Keith Armstrong,Keith Armstrong,False,,,False,,
-MIA,2003,QB,new,Mike Shula,Judd Garrett,False,OC,False,True,internal,off_nfl_listings
+MIA,2003,QB,unknown (lead missing),Mike Shula,,False,OC,False,False,,
 MIA,2003,RB,same,Joel Collier,Joel Collier,False,OC,False,False,,
 MIA,2003,WR,same,Robert Ford,Robert Ford,False,OC,False,False,,
 MIA,2003,TE,same,Pat Jones,Pat Jones,False,OC,False,False,,
@@ -5799,7 +5799,7 @@ MIA,2004,HC,same,Dave Wannstedt,Dave Wannstedt,False,,,False,,
 MIA,2004,OC,new,Norv Turner,Chris Foerster,False,,,True,outside_nfl_listings,left_to:LV:HC
 MIA,2004,DC,same,Jim Bates,Jim Bates,False,,,False,,
 MIA,2004,STC,partial,Keith Armstrong,Jeff Dellenbach|Keith Armstrong,False,,,False,outside_nfl_listings,
-MIA,2004,QB,new,Judd Garrett,Marc Trestman,False,OC,True,False,other_nfl:LV,reassigned:WR
+MIA,2004,QB,unknown (lead missing),,Marc Trestman,False,OC,True,False,,
 MIA,2004,RB,same,Joel Collier,Joel Collier,False,OC,True,False,,
 MIA,2004,WR,new,Robert Ford,Jerry Sullivan,False,OC,True,False,other_nfl:ARI,left_to:ARI:WR
 MIA,2004,TE,new,Pat Jones,Bernie Parmalee,False,OC,True,False,internal,left_to:LV:OLB
@@ -5845,7 +5845,7 @@ MIA,2007,LB,same,George Edwards,George Edwards,True,DC,False,False,,
 MIA,2007,DB,partial,Mel Phillips,Brett Maxie|Mel Phillips,True,DC,False,False,other_nfl:ATL,
 MIA,2008,HC,new,Cam Cameron,Tony Sparano,True,,,False,outside_nfl_listings,left_to:BAL:OC
 MIA,2008,OC,unknown (lead missing),,Dan Henning,True,,,False,,
-MIA,2008,DC,new,Dom Capers,Paul Pasqualoni,True,,,False,outside_nfl_listings,left_to:NE:DB
+MIA,2008,DC,new,Dom Capers,Paul Pasqualoni,True,,,False,outside_nfl_listings,left_to:NE:DB;DEF_ASST
 MIA,2008,STC,new,Keith Armstrong,John Bonamego,True,,,False,other_nfl:NO,left_to:ATL:STC
 MIA,2008,QB,new,Terry Shea,David Lee,True,OC,,False,outside_nfl_listings,off_nfl_listings
 MIA,2008,RB,new,Bobby Jackson,James Saxon,True,OC,,False,outside_nfl_listings,off_nfl_listings
@@ -6390,7 +6390,7 @@ MIN,2026,STC,same,Matt Daniels,Matt Daniels,False,,,False,,
 MIN,2026,QB,same,Josh McCown,Josh McCown,False,OC,False,False,,
 MIN,2026,RB,same,Curtis Modkins,Curtis Modkins,False,OC,False,False,,
 MIN,2026,WR,same,Keenan McCardell,Keenan McCardell,False,OC,False,False,,
-MIN,2026,TE,new,Brian Angelichio,Ryan Cordell,False,OC,False,True,internal,left_to:PIT:OC
+MIN,2026,TE,unknown (lead missing),Brian Angelichio,,False,OC,False,False,,
 MIN,2026,OL,new,Chris Kuper,Keith Carter,False,OC,False,True,internal,left_to:PHI:OL
 MIN,2026,DL,unknown (lead missing),Marcus Dixon,,False,DC,False,False,,
 MIN,2026,LB,partial,Mike Siravo|Thad Bogardus,Thad Bogardus,False,DC,False,False,,reassigned:ILB
@@ -6502,7 +6502,7 @@ NE,2008,TE,same,Pete Mangurian,Pete Mangurian,False,OC,False,False,,
 NE,2008,OL,same,Dante Scarnecchia,Dante Scarnecchia,False,OC,False,False,,
 NE,2008,DL,same,Pepper Johnson,Pepper Johnson,False,DC,False,False,,
 NE,2008,LB,same,Matt Patricia,Matt Patricia,False,DC,False,False,,
-NE,2008,DB,new,Joel Collier,Dom Capers,False,DC,False,True,other_nfl:MIA,off_nfl_listings
+NE,2008,DB,unknown (lead missing),Joel Collier,,False,DC,False,False,,
 NE,2009,HC,same,Bill Belichick,Bill Belichick,False,,,False,,
 NE,2009,OC,unknown (lead missing),Josh McDaniels,,False,,,False,,
 NE,2009,DC,same,Dean Pees,Dean Pees,False,,,False,,
@@ -6514,7 +6514,7 @@ NE,2009,TE,new,Pete Mangurian,Shane Waldron,False,OC,,False,internal,left_to:TB:
 NE,2009,OL,same,Dante Scarnecchia,Dante Scarnecchia,False,OC,,False,,
 NE,2009,DL,same,Pepper Johnson,Pepper Johnson,False,DC,False,False,,
 NE,2009,LB,same,Matt Patricia,Matt Patricia,False,DC,False,False,,
-NE,2009,DB,new,Dom Capers,Josh Boyer,False,DC,False,True,internal,left_to:GB:DC
+NE,2009,DB,unknown (lead missing),,Josh Boyer,False,DC,False,False,,
 NE,2010,HC,same,Bill Belichick,Bill Belichick,False,,,False,,
 NE,2010,OC,unknown (lead missing),,,False,,,False,,
 NE,2010,DC,unknown (lead missing),Dean Pees,,False,,,False,,
@@ -6663,7 +6663,7 @@ NE,2022,HC,same,Bill Belichick,Bill Belichick,False,,,False,,
 NE,2022,OC,unknown (lead missing),Josh McDaniels,,False,,,False,,
 NE,2022,DC,unknown (lead missing),,,False,,,False,,
 NE,2022,STC,same,Cam Achord,Cam Achord,False,,,False,,
-NE,2022,QB,new,Josh McDaniels,Joe Judge,False,OC,,False,other_nfl:NYG,left_to:LV:HC
+NE,2022,QB,unknown (lead missing),Josh McDaniels,,False,OC,,False,,
 NE,2022,RB,partial,Ivan Fears|Vinnie Sunseri,Vinnie Sunseri,False,OC,,False,,off_nfl_listings
 NE,2022,WR,partial,Mick Lombardi|Troy Brown,Troy Brown,False,OC,,False,,left_to:LV:OC
 NE,2022,TE,same,Nick Caley,Nick Caley,False,OC,,False,,
@@ -6675,7 +6675,7 @@ NE,2023,HC,same,Bill Belichick,Bill Belichick,False,,,False,,
 NE,2023,OC,unknown (lead missing),,Bill O'Brien,False,,,False,,
 NE,2023,DC,unknown (lead missing),,,False,,,False,,
 NE,2023,STC,same,Cam Achord,Cam Achord,False,,,False,,
-NE,2023,QB,new,Joe Judge,Bill O'Brien,False,OC,,False,outside_nfl_listings,reassigned:AHC
+NE,2023,QB,unknown (lead missing),,Bill O'Brien,False,OC,,False,,
 NE,2023,RB,same,Vinnie Sunseri,Vinnie Sunseri,False,OC,,False,,
 NE,2023,WR,partial,Troy Brown,Ross Douglas|Troy Brown,False,OC,,False,internal,
 NE,2023,TE,new,Nick Caley,Will Lawing,False,OC,,False,outside_nfl_listings,left_to:LA:TE
@@ -6790,7 +6790,7 @@ NO,2005,TE,same,Bob Palcic,Bob Palcic,False,OC,True,False,,
 NO,2005,OL,unknown (lead missing),Jack Henry,,False,OC,True,False,,
 NO,2005,DL,same,John Pease,John Pease,False,DC,False,False,,
 NO,2005,LB,same,Winston Moss,Winston Moss,False,DC,False,False,,
-NO,2005,DB,new,Greg Brown|Joe Baker,Willy Robinson,False,DC,False,True,outside_nfl_listings,reassigned:CB|left_to:GB:DB;S
+NO,2005,DB,new,Greg Brown|Joe Baker,Willy Robinson,False,DC,False,True,outside_nfl_listings,reassigned:CB;DEF_ASST|left_to:GB:DB;S
 NO,2006,HC,new,Jim Haslett,Sean Payton,True,,,False,other_nfl:DAL,left_to:LA:DC
 NO,2006,OC,new,Mike Sheppard,Doug Marrone,True,,,False,other_nfl:NYJ,off_nfl_listings
 NO,2006,DC,new,Rick Venturi,Gary Gibbs,True,,,False,other_nfl:DAL,left_to:LA:AHC;LB
@@ -7247,7 +7247,7 @@ NYG,2021,OL,new,Dave DeGuglielmo|Marc Colombo,Rob Sale,False,OC,False,True,outsi
 NYG,2021,DL,same,Sean Spencer,Sean Spencer,False,DC,False,False,,
 NYG,2021,LB,same,Kevin Sherrer,Kevin Sherrer,False,DC,False,False,,
 NYG,2021,DB,same,Jerome Henderson,Jerome Henderson,False,DC,False,False,,
-NYG,2022,HC,new,Joe Judge,Brian Daboll,True,,,False,other_nfl:BUF,left_to:NE:QB
+NYG,2022,HC,new,Joe Judge,Brian Daboll,True,,,False,other_nfl:BUF,left_to:NE:OFF_ASST;QB
 NYG,2022,OC,new,Freddie Kitchens|Jason Garrett,Mike Kafka,True,,,False,other_nfl:KC,off_nfl_listings|off_nfl_listings
 NYG,2022,DC,new,Patrick Graham,Don Martindale,True,,,False,other_nfl:BAL,left_to:LV:DC
 NYG,2022,STC,partial,Thomas McGaughey,Nick Williams|Thomas McGaughey,True,,,False,internal,
@@ -7314,7 +7314,7 @@ NYJ,2001,STC,new,Mike Sweatman,Mike Westhoff,True,,,False,other_nfl:MIA,left_to:
 NYJ,2001,QB,unknown (lead missing),,,True,OC,True,False,,
 NYJ,2001,RB,new,Maurice Carthon,Bishop Harris,True,OC,True,False,outside_nfl_listings,left_to:DET:OC;RB
 NYJ,2001,WR,new,Todd Haley,Mose Rison,True,OC,True,False,outside_nfl_listings,left_to:CHI:WR
-NYJ,2001,TE,new,Ken Whisenhunt,Phil Pettey,True,OC,True,False,other_nfl:NO,left_to:PIT:TE
+NYJ,2001,TE,unknown (lead missing),Ken Whisenhunt,,True,OC,True,False,,
 NYJ,2001,OL,partial,Bill Muir|Ray Lavigne,Bill Muir,True,OC,True,False,,off_nfl_listings
 NYJ,2001,DL,unknown (lead missing),Ray Hamilton,,True,DC,True,False,,
 NYJ,2001,LB,same,Bob Sutton,Bob Sutton,True,DC,True,False,,
@@ -7326,7 +7326,7 @@ NYJ,2002,STC,same,Mike Westhoff,Mike Westhoff,False,,,False,,
 NYJ,2002,QB,unknown (lead missing),,,False,OC,False,False,,
 NYJ,2002,RB,same,Bishop Harris,Bishop Harris,False,OC,False,False,,
 NYJ,2002,WR,same,Mose Rison,Mose Rison,False,OC,False,False,,
-NYJ,2002,TE,same,Phil Pettey,Phil Pettey,False,OC,False,False,,
+NYJ,2002,TE,unknown (lead missing),,,False,OC,False,False,,
 NYJ,2002,OL,new,Bill Muir,Doug Marrone,False,OC,False,True,outside_nfl_listings,left_to:TB:OC;OL
 NYJ,2002,DL,unknown (lead missing),,,False,DC,False,False,,
 NYJ,2002,LB,same,Bob Sutton,Bob Sutton,False,DC,False,False,,
@@ -7338,7 +7338,7 @@ NYJ,2003,STC,same,Mike Westhoff,Mike Westhoff,False,,,False,,
 NYJ,2003,QB,unknown (lead missing),,Jim Hostler,False,OC,False,False,,
 NYJ,2003,RB,same,Bishop Harris,Bishop Harris,False,OC,False,False,,
 NYJ,2003,WR,new,Mose Rison,Jim Hostler,False,OC,False,True,other_nfl:NO,off_nfl_listings
-NYJ,2003,TE,unknown (lead missing),Phil Pettey,,False,OC,False,False,,
+NYJ,2003,TE,unknown (lead missing),,,False,OC,False,False,,
 NYJ,2003,OL,same,Doug Marrone,Doug Marrone,False,OC,False,False,,
 NYJ,2003,DL,unknown (lead missing),,,False,DC,False,False,,
 NYJ,2003,LB,same,Bob Sutton,Bob Sutton,False,DC,False,False,,
@@ -8850,7 +8850,7 @@ TB,2004,STC,same,Richard Bisaccia,Richard Bisaccia,False,,,False,,
 TB,2004,QB,new,Stan Parrish,John Shoop,False,OC,False,True,other_nfl:CHI,off_nfl_listings
 TB,2004,RB,new,Kirby Wilson,Art Valero,False,OC,False,True,internal,left_to:ARI:RB
 TB,2004,WR,same,Richard Mann,Richard Mann,False,OC,False,False,,
-TB,2004,TE,new,Art Valero,Ron Middleton,False,OC,False,True,outside_nfl_listings,reassigned:RB
+TB,2004,TE,unknown (lead missing),Art Valero,,False,OC,False,False,,
 TB,2004,OL,same,Bill Muir,Bill Muir,False,OC,False,False,,
 TB,2004,DL,same,Rod Marinelli,Rod Marinelli,False,DC,False,False,,
 TB,2004,LB,same,Joe Barry,Joe Barry,False,DC,False,False,,
@@ -8862,7 +8862,7 @@ TB,2005,STC,same,Richard Bisaccia,Rich Bisaccia,False,,,False,,
 TB,2005,QB,new,John Shoop,Paul Hackett,False,OC,False,True,other_nfl:NYJ,left_to:LV:QB
 TB,2005,RB,same,Art Valero,Art Valero,False,OC,False,False,,
 TB,2005,WR,same,Richard Mann,Richard Mann,False,OC,False,False,,
-TB,2005,TE,same,Ron Middleton,Ron Middleton,False,OC,False,False,,
+TB,2005,TE,unknown (lead missing),,,False,OC,False,False,,
 TB,2005,OL,same,Bill Muir,Bill Muir,False,OC,False,False,,
 TB,2005,DL,same,Rod Marinelli,Rod Marinelli,False,DC,False,False,,
 TB,2005,LB,same,Joe Barry,Joe Barry,False,DC,False,False,,
@@ -8874,7 +8874,7 @@ TB,2006,STC,same,Rich Bisaccia,Richard Bisaccia,False,,,False,,
 TB,2006,QB,same,Paul Hackett,Paul Hackett,False,OC,False,False,,
 TB,2006,RB,same,Art Valero,Art Valero,False,OC,False,False,,
 TB,2006,WR,same,Richard Mann,Richard Mann,False,OC,False,False,,
-TB,2006,TE,same,Ron Middleton,Ron Middleton,False,OC,False,False,,
+TB,2006,TE,unknown (lead missing),,,False,OC,False,False,,
 TB,2006,OL,same,Bill Muir,Bill Muir,False,OC,False,False,,
 TB,2006,DL,new,Rod Marinelli,Jethro Franklin,False,DC,False,True,outside_nfl_listings,left_to:DET:HC
 TB,2006,LB,same,Joe Barry,Joe Barry,False,DC,False,False,,
@@ -8886,7 +8886,7 @@ TB,2007,STC,same,Richard Bisaccia,Richard Bisaccia,False,,,False,,
 TB,2007,QB,same,Paul Hackett,Paul Hackett,False,OC,False,False,,
 TB,2007,RB,same,Art Valero,Art Valero,False,OC,False,False,,
 TB,2007,WR,same,Richard Mann,Richard Mann,False,OC,False,False,,
-TB,2007,TE,new,Ron Middleton,Bob Casullo,False,OC,False,True,other_nfl:SEA,off_nfl_listings
+TB,2007,TE,unknown (lead missing),,Bob Casullo,False,OC,False,False,,
 TB,2007,OL,same,Bill Muir,Bill Muir,False,OC,False,False,,
 TB,2007,DL,new,Jethro Franklin,Larry Coyer,False,DC,False,True,other_nfl:DEN,left_to:HOU:DL
 TB,2007,LB,new,Joe Barry,Gus Bradley,False,DC,False,True,internal,left_to:DET:DC
@@ -9250,7 +9250,7 @@ TEN,2012,TE,same,John Zernhelt,John Zernhelt,False,OC,False,False,,
 TEN,2012,OL,same,Bruce Matthews,Bruce Matthews,False,OC,False,False,,
 TEN,2012,DL,same,Tracy Rocker,Tracy Rocker,False,DC,False,False,,
 TEN,2012,LB,same,Frank Bush,Frank Bush,False,DC,False,False,,
-TEN,2012,DB,new,Marcus Robertson,Brett Maxie,False,DC,False,True,other_nfl:DAL,left_to:DET:DB
+TEN,2012,DB,new,Marcus Robertson,Brett Maxie,False,DC,False,True,other_nfl:DAL,left_to:DET:DB;DEF_ASST
 TEN,2013,HC,same,Mike Munchak,Mike Munchak,False,,,False,,
 TEN,2013,OC,partial,Chris Palmer|Dowell Loggains,Dowell Loggains,False,,,False,,off_nfl_listings
 TEN,2013,DC,same,Jerry Gray,Jerry Gray,False,,,False,,
@@ -9412,7 +9412,7 @@ TEN,2026,OC,new,Nick Holz,Brian Daboll,True,,,False,other_nfl:NYG,left_to:LV:PGC
 TEN,2026,DC,new,Dennard Wilson,Gus Bradley,True,,,False,other_nfl:SF,left_to:NYG:DC
 TEN,2026,STC,same,John Fassel,John Fassel,True,,,False,,
 TEN,2026,QB,new,Bo Hardegree,Shea Tierney,True,OC,True,False,other_nfl:NYG,left_to:BUF:QB
-TEN,2026,RB,same,Randy Jordan,Randy Jordan,True,OC,True,False,,
+TEN,2026,RB,unknown (lead missing),Randy Jordan,,True,OC,True,False,,
 TEN,2026,WR,new,Tyke Tolbert,Greg Lewis,True,OC,True,False,other_nfl:BAL,left_to:MIA:WR
 TEN,2026,TE,same,Luke Stocker,Luke Stocker,True,OC,True,False,,
 TEN,2026,OL,new,Scott Fuchs,Carmen Bricillo,True,OC,True,False,other_nfl:NYG,left_to:GB:DEF_ASST

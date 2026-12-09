@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 [ -f data/raw/nflverse/games.csv ] || curl -sL -o data/raw/nflverse/games.csv \
   https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv
-[ -f data/raw/wiki/manifest.csv ] || python3 src/fetch_wiki.py
+ls data/raw/wiki/*.wiki >/dev/null 2>&1 || python3 src/fetch_wiki.py
 python3 src/parse_staff.py
 python3 src/normalize_roles.py > /dev/null
 python3 src/resolve_ids.py
@@ -13,3 +13,9 @@ python3 src/fetch_bios.py
 python3 src/build_panel.py      # pass 1 (no bio filter yet on a fresh run)
 python3 src/parse_bios.py
 python3 src/build_panel.py      # pass 2 drops bio-contradicted listings
+
+# ---- phase 2: outcomes, player-coach links, power check ----
+[ -f data/raw/nflverse/pbp.parquet ] || python3 src/fetch_nflverse.py
+python3 src/build_outcomes.py
+python3 src/build_links.py
+python3 src/power_check.py
