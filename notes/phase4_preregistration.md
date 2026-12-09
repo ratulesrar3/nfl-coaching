@@ -7,6 +7,20 @@ The estimation code (`src/event_study.py`) is written against this document and 
 real labels. Anything changed after the real run goes in `notes/phase4_deviations.md`, with the
 reason.
 
+**Revision history (both versions precede any real-label estimate):**
+
+* **v1** (commit `8dd2c2d`): original plan; blind run permuted labels player by player.
+* **v2** (this version), changed after the blind dry run only:
+  1. The blind permutation moves whole (team, season, arm) units, as real treatment is
+     assigned per team-season. The player-level shuffle spread "treated" over too many
+     team-seasons (e.g. 93 DL events instead of 43), so it did not mimic the real clustering.
+  2. **Inference:** primary p-values come from a **randomization-t** test (§6), not the CR1
+     normal approximation. Reason: under within-season label permutation, the CR1 test
+     rejected at a nominal 5% in 6.6% of draws on average for the primaries, 8.6% for the
+     placebo arms (max 10.2%). The excess grows as treated samples shrink (§9).
+  3. Empty or redundant fixed-effect columns are dropped from the design, so the CR1
+     small-sample factor counts only identified parameters (statsmodels counted all columns).
+
 ## 1. Questions
 
 * **H1 (position coaches):** in the seasons after an *isolated* new position coach (new lead
@@ -74,7 +88,8 @@ From `family_leads.csv` and `team_season.parquet`.
 | P6 | DC | −(defense EPA/play allowed) |
 
 **Primary estimand:** the pooled post-period coefficient, using e = 0 and e = +1 observations
-together (§6). **Holm** correction across the six primary p-values, family-wise α = 0.05.
+together (§6). **Holm** correction across the six primary (permutation) p-values, family-wise
+α = 0.05.
 
 ## 6. Model
 
@@ -90,9 +105,17 @@ For each family, and each event time e ∈ {−2, 0, +1} separately, plus a pool
 * Team-level models are the same, without the age terms. Tenure is the OC's (DC's) tenure.
 * Coach tenure is the incumbent lead's consecutive seasons through t−1 (`p3_transitions.tenure_prev`).
   If tenure is missing, it is set to the sample mean and a missing-indicator is added.
-* Unweighted OLS. Standard errors clustered by **team** (CR1).
+* Unweighted OLS. Standard errors clustered by **team** (CR1). Empty or redundant
+  fixed-effect columns are dropped first (k = number of identified parameters).
+* **p-values (v2):** randomization-t. The test statistic is the CR1 t-statistic of `treated`.
+  The reference distribution comes from 2,000 permutations of the treated label across
+  (team, season, arm) units within (family, season) strata, one fixed seed per coefficient.
+  The model and clustering are unchanged in every draw.
+  p = (1 + #{|t_b| ≥ |t|}) / 2,001. The CR1 normal p-value is also reported (`p_cr1`).
+* **Confidence intervals:** β ± c·SE, where c is the 95th percentile of |t_b| (the
+  permutation critical value, about 1.9–2.4 here instead of 1.96).
 * **Pre-trend check:** β at e = −2. A primary result is called *credible* only if the e = −2
-  coefficient for that family has p ≥ 0.05.
+  coefficient for that family has permutation p ≥ 0.05.
 * Effect sizes are reported in metric units and in SDs of the metric's level (the `sd_level`
   values from `power_player.csv` / `power_team.csv`).
 
@@ -146,8 +169,10 @@ For each family, and each event time e ∈ {−2, 0, +1} separately, plus a pool
 
 ## 8. Outputs
 
-* `results/phase4/estimates.csv`: every coefficient (analysis, family, outcome, e, β, SE, p,
-  Holm-adjusted p for primaries, n treated / n control / n treated clusters).
+* `results/phase4/estimates.csv`: every coefficient (analysis, family, outcome, e, β, SE,
+  `p_ri` (permutation), `p_cr1`, Holm-adjusted p for primaries (`p_holm` on `p_ri`, and
+  `p_holm_cr1`), permutation critical value, CR1 size under permutation, n treated / n control /
+  n treated events / n clusters).
 * `results/phase4/retention.csv`: share of each arm observed at e = +1.
 * `figures/p4_event_study.png`: six panels (P1–P6), β by event time with 95% CI, and the placebo
   in gray.
@@ -156,9 +181,26 @@ For each family, and each event time e ∈ {−2, 0, +1} separately, plus a pool
 ## 9. Blind dry run
 
 Before the real run, the full code runs with treated/control labels **randomly permuted within
-season** (fixed seed). The output goes to `results/phase4_blind/` and is committed. Its purpose is
-only to confirm the code runs end to end, the sample sizes match phase 2, and the figure renders.
-Estimates from the blind run are expected to be near zero and are not interpreted.
+season** (fixed seed). From v2 on, labels move as whole (team, season, arm) units within
+(family, season). The output goes to `results/phase4_blind/` and is committed. Its purpose is
+only to confirm the code runs end to end, that sample sizes match phase 2, and that the figure
+renders. Estimates from the blind run are expected to be near zero and are not interpreted.
+
+**Blind checks (v2 run):**
+
+* Real label counts at e = 0 match phase 2: QB 62 treated / 241 control, WR 149 / 413,
+  DL 129 / 485, DB 182 / 541. OC 129 / 369 team-seasons, DC 132 / 411.
+* Covariates: age and prior win % are complete. Coach tenure is missing for 4% of QB rows
+  (handled by the missing-indicator) and complete elsewhere.
+* **CR1 calibration.** These numbers depend only on the unit structure, not on which units are
+  really treated, so they apply unchanged to the real run.
+
+  | Set | Estimates | CR1 (normal) rejection at 5%: mean | max | with t(G−1): mean | permutation critical value |
+  |---|---|---|---|---|---|
+  | Primary (P1–P6, all e) | 24 | 6.6% | 8.4% | 5.6% | 1.93–2.27 |
+  | Placebo (new HC) | 16 | 8.6% | 10.2% | 7.6% | 2.14–2.40 |
+  | Secondary | 64 | 7.1% | 9.5% | 6.1% | 1.99–2.36 |
+  | Pooled R1–R3, PL | 16 | 6.8% | 7.7% | 5.8% | 2.03–2.19 |
 
 ## 10. Deviations policy
 

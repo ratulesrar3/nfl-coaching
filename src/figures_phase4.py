@@ -31,8 +31,8 @@ def _series(res, analysis, name):
     for e, x in EPOS.items():
         if e in d.index:
             r = d.loc[e]
-            b, s = r.beta / r.sd_level, r.se / r.sd_level
-            xs.append(x), ys.append(b), lo.append(b - 1.96 * s), hi.append(b + 1.96 * s)
+            b, s = r.beta / r.sd_level, r.se / r.sd_level * r.t_crit_ri
+            xs.append(x), ys.append(b), lo.append(b - s), hi.append(b + s)
     o = np.argsort(xs)
     return np.array(xs)[o], np.array(ys)[o], np.array(lo)[o], np.array(hi)[o]
 
@@ -40,41 +40,45 @@ def _series(res, analysis, name):
 def make(res, tag="", headline=None):
     FIG.mkdir(exist_ok=True)
     blind = tag == "_blind"
-    fig, axes = plt.subplots(2, 3, figsize=(13, 8), sharey=True)
-    fig.subplots_adjust(left=0.07, right=0.98, top=0.83, bottom=0.12, hspace=0.55, wspace=0.12)
+    fig, axes = plt.subplots(2, 3, figsize=(13, 8.6), sharey=True)
+    fig.subplots_adjust(left=0.07, right=0.98, top=0.78, bottom=0.11, hspace=0.75, wspace=0.12)
+    lim = 0.6
     for ax, (name, title, metric) in zip(axes.flat, PANELS):
         ax.axvspan(1.5, 3.5, color=SHADE, zorder=0)
         ax.axhline(0, color=GRAY, lw=1, zorder=1)
         analysis = "primary"
         if name in ("P1", "P2", "P3", "P4"):
             x, y, lo, hi = _series(res, "placebo_hc_change", name)
+            lim = max(lim, np.abs(np.r_[lo, hi]).max())
             ax.vlines(x + 0.08, lo, hi, color=GRAY, lw=1.5, zorder=2)
             ax.plot(x + 0.08, y, "-o", color=GRAY, ms=5, lw=1.5, mec=SURF, mew=1.5, zorder=2)
         x, y, lo, hi = _series(res, analysis, name)
+        lim = max(lim, np.abs(np.r_[lo, hi]).max())
         ax.vlines(x, lo, hi, color=BLUE, lw=2, zorder=3)
         ax.plot(x, y, "-o", color=BLUE, ms=8, lw=2.5, mec=SURF, mew=2, zorder=4)
         post = res[(res.analysis == analysis) & (res.name == name) & (res.e == "post")]
         if len(post):
             r = post.iloc[0]
-            note = (f"Years 1-2: {r.beta / r.sd_level:+.2f} SD  "
-                    f"(Holm p = {r.p_holm:.2f}; {int(r.n_treated_events)} events)")
-            ax.text(0.02, 0.97, note, transform=ax.transAxes, fontsize=8.5, color=INK2, va="top")
-        ax.set_title(f"{title}\n", fontsize=11, color=INK, loc="left", fontweight="bold")
-        ax.text(0, 1.02, metric, transform=ax.transAxes, fontsize=9, color=INK2)
+            note = (f"Years 1-2: {r.beta / r.sd_level:+.2f} SD, Holm-adjusted p = {r.p_holm:.2f}, "
+                    f"{int(r.n_treated_events)} events")
+            ax.text(0, 1.03, note, transform=ax.transAxes, fontsize=8.5, color=INK)
+        ax.text(0, 1.25, title, transform=ax.transAxes, fontsize=11.5, color=INK, fontweight="bold")
+        ax.text(0, 1.14, metric, transform=ax.transAxes, fontsize=9, color=INK2)
         ax.set_xticks(range(4))
         ax.set_xticklabels(XLAB, fontsize=8.5)
         ax.set_xlim(-0.4, 3.5)
         ax.grid(axis="y", color=GRID, lw=0.8)
     for ax in axes[:, 0]:
         ax.set_ylabel("Change vs. season before,\nminus control change (SD)")
-    axes[0, 0].set_ylim(-0.8, 0.8)
+    lim = np.ceil(lim / 0.2) * 0.2
+    axes[0, 0].set_ylim(-lim, lim)
     head = headline or "Change in performance after an isolated new position coach or coordinator"
     if blind:
         head = "BLIND DRY RUN - treatment labels permuted; not results"
-    fig.text(0.07, 0.965, head, fontsize=14, fontweight="bold", va="top")
-    fig.text(0.07, 0.925,
+    fig.text(0.07, 0.975, head, fontsize=14, fontweight="bold", va="top")
+    fig.text(0.07, 0.94,
              "Blue: players (or units) with a new coach, same head coach and coordinator, vs. those who kept their coach. "
-             "Gray: coach kept but new head coach.\nDots: adjusted difference; lines: 95% CI (clustered by team). "
+             "Gray: coach kept but new head coach.\nDots: adjusted difference; lines: 95% CI (team-clustered SE, permutation critical value). "
              "Shaded: seasons with the new coach.", fontsize=9.5, color=INK2, va="top")
     fig.text(0.07, 0.02, "Adjusted for prior level, age, prior win %, coach tenure, season fixed effects. "
              "Source: nflverse play-by-play 1999-2025; Wikipedia staff listings.", fontsize=8, color=INK2)
@@ -94,9 +98,10 @@ def make(res, tag="", headline=None):
         if not len(d):
             continue
         r = d.iloc[0]
-        ax.plot([r.beta - 1.96 * r.se, r.beta + 1.96 * r.se], [yi, yi], color=col, lw=2, solid_capstyle="round")
+        h = r.t_crit_ri * r.se
+        ax.plot([r.beta - h, r.beta + h], [yi, yi], color=col, lw=2, solid_capstyle="round")
         ax.plot(r.beta, yi, "o", ms=8, color=col, mec=SURF, mew=2)
-        ax.text(r.beta + 1.96 * r.se + 0.01, yi, f"{r.beta:+.2f}  (p = {r.p:.2f}; {int(r.n_treated_obs)} obs)",
+        ax.text(r.beta + h + 0.015, yi, f"{r.beta:+.2f} SD  (p = {r.p_ri:.2f}; {int(r.n_treated_events)} events)",
                 va="center", fontsize=8.5, color=INK2)
     ax.set_yticks(range(len(rows))[::-1])
     ax.set_yticklabels([lab for _, lab, _ in rows])
@@ -107,6 +112,6 @@ def make(res, tag="", headline=None):
     t1 = "BLIND DRY RUN - labels permuted; not results" if blind else "Pooled position coaches, by how the old coach left"
     fig.text(0.02, 1 - 0.15 / h, t1, fontsize=13, fontweight="bold", va="top")
     fig.text(0.02, 1 - 0.45 / h, "QB, WR, TE, RB, DL, LB, DB key metrics, z-scored within position and season. "
-             "Dots: estimate; lines: 95% CI.", fontsize=9.5, color=INK2, va="top")
+             "Dots: estimate; lines: 95% CI; p from permutation test.", fontsize=9.5, color=INK2, va="top")
     fig.savefig(FIG / f"p4_pulled_pushed{tag}.png", dpi=200)
     plt.close(fig)

@@ -5,21 +5,29 @@
 
 Outputs: results/phase4[_blind]/estimates.csv, retention.csv, samples.csv and
 figures/p4_event_study[_blind].png, figures/p4_pulled_pushed[_blind].png
+
+Inference (pre-registration v2, section 6): the primary p-value is a randomization-t p-value.
+The CR1 t-statistic of `treated` is recomputed after permuting the treated label across
+(team, season, arm) units within (family, season) strata, DRAWS times. CR1 p-values are also kept.
 """
 import argparse
 import sys
 import warnings
+import zlib
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import statsmodels.formula.api as smf
+import patsy
+import statsmodels.api as sm
+from scipy import stats
 
 warnings.filterwarnings("ignore")
 ROOT = Path(__file__).resolve().parents[1]
 PROC = ROOT / "data" / "processed"
 SEED = 20261209
 LAST = 2025
+DRAWS = 2000  # randomization-inference permutations per estimate
 FIX = {"OAK": "LV", "SD": "LAC", "STL": "LA"}
 
 # name: (family, metric, volume col, threshold, sign, sub-positions or None, first t, label)
@@ -149,23 +157,26 @@ def team_events(fl, ts, win, tenure, fam, outcome, sign, also_same):
     return pd.DataFrame(rows)
 
 
-def permute(df, rng, unit_cols):
-    """Blind mode: shuffle (group, exit_group) labels across units within season."""
+def permute(df, rng):
+    """Blind mode: shuffle (group, exit_group) across (team, season, arm) units within (family, season).
+    All players of a team-season arm move together, as treatment is assigned at that level."""
     if df.empty:
         return df
-    units = df[unit_cols + ["group", "exit_group"]].drop_duplicates(unit_cols)
+    df = df.copy()
+    df["unit"] = df.groupby(["family", "team", "season", "group", "exit_group"]).ngroup()
+    units = df.drop_duplicates("unit")[["unit", "family", "season", "group", "exit_group"]]
     out = []
-    for _, u in units.groupby("season"):
-        idx = rng.permutation(len(u))
+    for _, u in units.groupby(["family", "season"]):
         u = u.copy()
-        u[["group", "exit_group"]] = u[["group", "exit_group"]].values[idx]
+        u[["group", "exit_group"]] = u[["group", "exit_group"]].values[rng.permutation(len(u))]
         out.append(u)
-    lab = pd.concat(out).set_index(unit_cols)[["group", "exit_group"]]
-    return df.drop(columns=["group", "exit_group"]).join(lab, on=unit_cols)
+    lab = pd.concat(out).set_index("unit")[["group", "exit_group"]]
+    return df.drop(columns=["group", "exit_group"]).join(lab, on="unit").drop(columns="unit")
 
 
 # --------------------------------------------------------------------------- model
-def estimate(df, treat_group, es, pooled_families=False, team_level=False, exit_filter=None):
+def prepare(df, treat_group, es, pooled_families=False, team_level=False, exit_filter=None):
+    """Estimation sample and formula for one coefficient (see pre-registration section 6)."""
     d = df[df.e.isin(es) & df.group.isin([treat_group, "control"])].copy()
     if exit_filter:
         d = d[(d.group == "control") | (d.exit_group == exit_filter)]
@@ -193,13 +204,84 @@ def estimate(df, treat_group, es, pooled_families=False, team_level=False, exit_
     fe = "C(season)" if len(es) == 1 else "C(season):C(e)"
     if pooled_families:
         fe = fe.replace("C(season)", "C(family):C(season)")
-    m = smf.ols(f"delta ~ {' + '.join(terms)} + {fe}", data=d).fit(
-        cov_type="cluster", cov_kwds={"groups": pd.factorize(d.team)[0]})
+    d = d.reset_index(drop=True)
+    y, X = patsy.dmatrices(f"delta ~ {' + '.join(terms)} + {fe}", d, return_type="dataframe")
+    return d, y.delta.values, full_rank(X)
+
+
+def full_rank(X):
+    """Drop empty or redundant fixed-effect columns (e.g. family x season cells with no data), so the
+    CR1 small-sample factor (n-1)/(n-k) uses k = number of identified parameters. Columns are kept
+    in order (intercept, treated, covariates, then FE), so only FE columns can be dropped."""
+    first = ["Intercept", "treated"] + [c for c in X.columns if ":" not in c and not c.startswith("C(")
+                                        and c not in ("Intercept", "treated")]
+    X = X[first + [c for c in X.columns if c not in first]]
+    X = X.loc[:, np.abs(X.values).sum(0) > 0]
+    r = np.abs(np.diag(np.linalg.qr(X.values, mode="r")))
+    keep = r > 1e-8 * np.linalg.norm(X.values, axis=0)
+    assert keep[: len(first)].all(), "a covariate is collinear with the fixed effects"
+    return X.loc[:, keep]
+
+
+def perm_t(d, yv, X, draws, key):
+    """CR1 t-statistic of `treated`: observed, and under `draws` within-stratum permutations of
+    the treated label across (team, season, arm) units. Uses Frisch-Waugh-Lovell: only the
+    treated column changes between draws, so the other regressors are partialled out once."""
+    j = list(X.columns).index("treated")
+    Xv = X.values
+    n, k = Xv.shape
+    Z = np.delete(Xv, j, axis=1)
+    P = np.linalg.pinv(Z)
+    yt = yv - Z @ (P @ yv)
+    g = pd.factorize(d.team)[0]
+    G = g.max() + 1
+    order = np.argsort(g, kind="stable")
+    starts = np.r_[0, np.flatnonzero(np.diff(g[order])) + 1]
+    c = G / (G - 1) * (n - 1) / (n - k)  # statsmodels CR1 correction
+
+    def tstats(T):
+        Tt = T - Z @ (P @ T)
+        tt = (Tt * Tt).sum(0)
+        b = (Tt * yt[:, None]).sum(0) / tt
+        S = np.add.reduceat((Tt * (yt[:, None] - Tt * b))[order], starts, axis=0)
+        return b / np.sqrt(c * (S ** 2).sum(0) / tt ** 2)
+
+    t_obs = tstats(d.treated.values[:, None].astype(float))[0]
+    unit = d.groupby(["family", "team", "season", "treated"]).ngroup().values
+    stratum = d.groupby(["family", "season"]).ngroup().values
+    U = unit.max() + 1
+    ulab, ustr = np.zeros(U), np.zeros(U, int)
+    ulab[unit], ustr[unit] = d.treated.values, stratum
+    base = np.lexsort((np.arange(U), ustr))
+    rng = np.random.default_rng([SEED, zlib.crc32(key.encode())])
+    out = []
+    for start in range(0, draws, 250):
+        m = min(250, draws - start)
+        L = np.empty((U, m))
+        for b in range(m):
+            L[base, b] = ulab[np.lexsort((rng.random(U), ustr))]
+        out.append(tstats(L[unit]))
+    return t_obs, np.concatenate(out), G
+
+
+def estimate(df, treat_group, es, pooled_families=False, team_level=False, exit_filter=None, draws=0, key=""):
+    prep = prepare(df, treat_group, es, pooled_families, team_level, exit_filter)
+    if prep is None:
+        return None
+    d, y, X = prep
+    m = sm.OLS(y, X).fit(cov_type="cluster", cov_kwds={"groups": pd.factorize(d.team)[0]})
     tr = d[d.treated == 1]
-    return dict(beta=m.params["treated"], se=m.bse["treated"], p=m.pvalues["treated"],
-                n_treated_obs=int(len(tr)), n_control_obs=int((d.treated == 0).sum()),
-                n_treated_events=int(tr[["team", "season"]].drop_duplicates().shape[0]),
-                n_clusters=int(d.team.nunique()))
+    res = dict(beta=m.params["treated"], se=m.bse["treated"], p_cr1=m.pvalues["treated"],
+               n_treated_obs=int(len(tr)), n_control_obs=int((d.treated == 0).sum()),
+               n_treated_events=int(tr[["team", "season"]].drop_duplicates().shape[0]),
+               n_clusters=int(d.team.nunique()))
+    if draws:
+        t_obs, t_perm, G = perm_t(d, y, X, draws, key)
+        assert np.isclose(t_obs, m.tvalues["treated"], rtol=1e-6, atol=1e-9), (key, t_obs, m.tvalues["treated"])
+        a = np.abs(t_perm)
+        res.update(p_ri=(1 + (a >= abs(t_obs)).sum()) / (draws + 1), t_crit_ri=np.quantile(a, 0.95),
+                   size_cr1=(a > stats.norm.ppf(0.975)).mean(), size_cr1_tG=(a > stats.t.ppf(0.975, G - 1)).mean())
+    return res
 
 
 def holm(pvals):
@@ -239,7 +321,7 @@ def main():
     def record(analysis, name, label, df, treat_group="treated", pooled=False, team_level=False, exit_filter=None,
                primary=False):
         for es, ename in [([-2], "-2"), ([0], "0"), ([1], "+1"), ([0, 1], "post")]:
-            r = estimate(df, treat_group, es, pooled, team_level, exit_filter)
+            r = estimate(df, treat_group, es, pooled, team_level, exit_filter, DRAWS, f"{analysis}|{name}|{ename}")
             if r:
                 results.append(dict(analysis=analysis, name=name, outcome=label, e=ename, primary=primary
                                     and ename == "post", sd_level=sd_level.get(label, np.nan), **r))
@@ -258,7 +340,7 @@ def main():
         fam, metric, vol, thr, sign, subs, first_t, label = spec
         df = player_events(ps, pan, win, tenure, exit_type, fam, metric, vol, thr, sign, subs, first_t)
         if args.blind:
-            df = permute(df, rng, ["pid", "season"])
+            df = permute(df, rng)
         samples.append(df.assign(name=name))
         with_retention(name, df, ["pid", "season"])
         prim = name in PRIMARY_PLAYER
@@ -270,7 +352,7 @@ def main():
     for name, (fam, outcome, sign, also_same, label, prim) in TEAM.items():
         df = team_events(fl, ts, win, tenure, fam, outcome, sign, also_same)
         if args.blind:
-            df = permute(df, rng, ["team", "season"])
+            df = permute(df, rng)
         samples.append(df.assign(name=name))
         with_retention(name, df, ["team", "season"])
         record("primary" if prim else "secondary", name, label, df, team_level=True, primary=prim)
@@ -281,7 +363,7 @@ def main():
         pooled.append(player_events(ps, pan, win, tenure, exit_type, fam, metric, vol, thr, 1, None, first_t, zscore=True))
     pooled = pd.concat(pooled, ignore_index=True)
     if args.blind:
-        pooled = permute(pooled, rng, ["pid", "season"])
+        pooled = permute(pooled, rng)
     samples.append(pooled.assign(name="pooled"))
     record("R1_all_isolated", "pooled", "pooled z", pooled, pooled=True)
     record("R2_pulled", "pooled", "pooled z", pooled, pooled=True, exit_filter="pulled")
@@ -291,7 +373,9 @@ def main():
     res = pd.DataFrame(results)
     prim = res.primary
     res["p_holm"] = np.nan
-    res.loc[prim, "p_holm"] = holm(res.loc[prim, "p"].values)
+    res.loc[prim, "p_holm"] = holm(res.loc[prim, "p_ri"].values)
+    res["p_holm_cr1"] = np.nan
+    res.loc[prim, "p_holm_cr1"] = holm(res.loc[prim, "p_cr1"].values)
     res["beta_in_sd"] = res.beta / res.sd_level
     res.to_csv(out / "estimates.csv", index=False)
     pd.DataFrame(retention).to_csv(out / "retention.csv", index=False)
@@ -299,8 +383,8 @@ def main():
     smp.groupby(["name", "e", "group"]).size().unstack("group").fillna(0).astype(int).to_csv(out / "samples.csv")
 
     pd.set_option("display.width", 250)
-    show = res[res.e.isin(["post", "-2"])][["analysis", "name", "outcome", "e", "beta", "se", "p", "p_holm",
-                                            "n_treated_obs", "n_treated_events", "n_control_obs"]]
+    show = res[res.e.isin(["post", "-2"])][["analysis", "name", "outcome", "e", "beta", "se", "p_cr1", "p_ri",
+                                            "p_holm", "size_cr1", "n_treated_obs", "n_treated_events", "n_control_obs"]]
     print(("BLIND DRY RUN (permuted labels) -- not interpretable\n" if args.blind else "") + show.round(4).to_string(index=False))
     print(pd.DataFrame(retention).round(3).to_string(index=False))
 
