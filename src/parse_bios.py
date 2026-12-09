@@ -92,7 +92,14 @@ def spells_from_bio(text):
 
 
 def main():
-    panel = pd.read_csv(PROC / "coach_team_season.csv", keep_default_na=False)
+    # Use the full (pre-drop) staff listings, not coach_team_season.csv: that file already
+    # excludes bio-contradicted rows, which would make this step depend on its own output.
+    st = pd.read_csv(PROC / "staff_roles_ids.csv", keep_default_na=False)
+    st = st[st.role != "UNMAPPED"]
+    lead = st[st.level.isin(["lead", "asst_generic"])].groupby(["coach_id", "team", "season"]).role.agg(
+        lambda s: ";".join(sorted(set(s))))
+    panel = (st.groupby(["coach_id", "team", "season"]).size().rename("n").reset_index())
+    panel["lead_roles"] = [lead.get((c, t, y), "") for c, t, y in zip(panel.coach_id, panel.team, panel.season)]
     linked = sorted({c for c in panel.coach_id if c and not c.startswith(("name:", "redlink:"))})
     rows, parsed = [], 0
     for c in linked:
@@ -103,7 +110,7 @@ def main():
         if sp:
             parsed += 1
         rows.extend(dict(coach_id=c, team=t, season=y) for t, y in sp)
-    bio = pd.DataFrame(rows).drop_duplicates()
+    bio = pd.DataFrame(rows).drop_duplicates().sort_values(["coach_id", "season", "team"])
     bio.to_csv(PROC / "bio_spells.csv", index=False)
     has_bio = set(bio.coach_id)
     print(f"{len(linked)} linked coaches, {parsed} with parseable NFL coaching history, {len(bio)} spells")

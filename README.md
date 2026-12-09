@@ -8,6 +8,8 @@ players whose coach stayed.
 * **Phase 1:** coaching-staff panel, 1999–2026 (who coached each position group, each team-season)
 * **Phase 2:** player- and team-season outcomes from nflverse, players linked to their position
   coach, and a blind power check
+* **Phase 3:** who gets replaced, after what kind of season, and where coaches come from and go
+  (selection only; no post-hire outcomes are used)
 
 Rebuild everything with `./run_pipeline.sh`. Downloads (~750 MB) are cached in `data/raw/`
 and not committed; the pipeline refetches them.
@@ -200,7 +202,101 @@ The MDE is the smallest true effect the design would detect 80% of the time at t
 
 Treat RB, TE, ILB and K as exploratory, or pool them (e.g. "skill-position coach") to gain power.
 
-### Code
+---
+
+## Phase 3: who gets replaced, and after what kind of season
+
+This phase uses only performance up to the season *before* a change, so the phase 4 effect
+estimates stay blind. Tables are `data/processed/p3_*.csv`; the figures are in `figures/`.
+
+### 1. Turnover is high and rising
+
+![Turnover](figures/p3_turnover.png)
+
+* **About a third of position-coach jobs turn over each year** (33.5%, 2000–25). The rate rose
+  from 30% in 2000–07 to 37.5% in 2016–25. Coordinator turnover is higher still: about 47% a
+  year recently, on a 3-season average.
+* **Most changes ride along with a head-coach change.** When the head coach changes, 75% of
+  position jobs get a new coach; when he stays, 23% do. Only 23–34% of position-coach changes are
+  *isolated* (same head coach and coordinator), against about half of coordinator changes.
+* **Tenures are short.** The median uncensored spell is **2 seasons** for every position group
+  (mean 2.1 for QB coaches to 3.0 for RB coaches), versus 3 for head coaches. So the 3rd and 4th
+  seasons "with the new coach" in an event study only include coaches who survived, a selected
+  group. Phase 4 should treat years 1–2 as primary.
+
+### 2. How coaches arrive and leave
+
+| | Share of position-coach changes |
+|---|---|
+| **Previous coach…** | |
+| left the NFL staff listings (fired, retired, college) | 38% |
+| took a same-level job with another team | 34% |
+| was promoted by another team | 12% |
+| was promoted in-house | 9% |
+| was reassigned in-house | 8% |
+| **New coach…** | |
+| came from another NFL team | 49% |
+| came from outside NFL staffs (mostly college) | 32% |
+| moved within the same staff | 14% |
+| was promoted from an assistant role | 6% |
+
+Promotions make up a much bigger share of exits for QB (34%), LB (28%) and DB (26%) coaches than
+for RB, OL and DL coaches (12–15%). The career data show why: within 3 seasons, **31% of
+first-time QB coaches become a coordinator (or head coach)**, and 23% of LB coaches, against
+7–11% for every other group. Head-coach promotions within 3 years are 1–3% everywhere.
+
+![Career paths](figures/p3_career_paths.png)
+
+### 3. Selection: coaches who are pushed out leave behind bad units
+
+![Selection](figures/p3_selection.png)
+
+Exits fall into two kinds that look very different the season before:
+
+* **Pushed:** the coach leaves the NFL or takes a same-level job elsewhere. These exits follow
+  units performing **0.35–0.37 SD below average** (coordinators: −0.48 SD).
+* **Pulled:** the coach is promoted, in-house or by another team. These exits follow average or
+  above-average units (+0.09 to +0.17 SD). Coordinators hired away as head coaches leave behind
+  units +0.75 SD above average.
+
+**Within isolated changes the pattern is weaker.** Holding head coach and coordinator fixed, a logit
+of "new position coach next season" (`p3_selection_logit.csv`) finds that the unit's own stats
+barely predict a change once team record is known; OC changes are the exception, at −7 points of
+probability per SD of offensive EPA (p = .01). Team record matters more: a 4-win-worse season
+raises the chance of a new OL or TE coach by about 8 points (p < .02), with similar but marginal
+effects for QB, RB and DL (p ≈ .06–.08). QB coaches, OCs and DCs are more likely to be replaced
+the longer they've been in place (p ≤ .001), which partly reflects established coaches being
+hired away.
+
+Most of the "replaced after a bad year" pattern runs through head-coach firings, which take whole
+staffs with them. Those changes are excluded from the isolated design anyway.
+
+### 4. Player-level balance: "pulled" changes look like the control group
+
+![Player balance](figures/p3_player_balance.png)
+
+Pooled across positions, returning players whose new coach replaced one who was **promoted away**
+were +0.16 SD the season before. The control group (same coach) was +0.15. Players whose old coach
+was **pushed out** were lower: +0.04 SD for out-of-NFL exits and +0.09 for sideways moves. The
+pushed groups' confidence intervals overlap the control's, but the direction matches phase 2's
+negative baseline gaps.
+
+### Implications for phase 4
+
+1. **Primary design stays the same:** isolated changes vs. clean controls, adjusting for prior
+   level, prior team record (win %) and coach tenure, with t−2/t−1 pre-trend checks.
+2. **Add the "pulled" subsample as the cleaner test.** When the old coach is promoted away, the
+   change is driven by *his* success, not the unit's failure, and baseline balance holds. These
+   are the isolated events available: QB 39, DB 30, LB 23, WR 19, TE 13, DL 10, OL 10, RB 6;
+   OC 39, DC 35. Too few per position for a standalone test, so pool position groups
+   (about 150 events) and run it as the key robustness check.
+3. **Primary horizon is years 1–2.** With median tenures of 2 seasons, later post-periods
+   condition on the coach surviving. Report those as intent-to-treat by hire cohort (keep the
+   player in the cohort even if the coach leaves).
+4. **Expect the "pushed" events to show some bounce-back on their own.** A gap that appears only
+   for pushed events and not for pulled ones is mean reversion, not coaching.
+
+## Code
 
 | Script | Does |
 |---|---|
@@ -211,11 +307,12 @@ Treat RB, TE, ILB and K as exploratory, or pool them (e.g. "skill-position coach
 | `src/build_outcomes.py` | Player- and team-season outcomes |
 | `src/build_links.py` | Player → coach links, stayer classification |
 | `src/power_check.py` | Blind power check |
+| `src/descriptives.py` | Phase 3 selection descriptives (`p3_*.csv`) |
+| `src/figures_phase3.py` | Phase 3 figures (`figures/`) |
 
-### Next (phase 3–4)
+## Next (phase 4)
 
-* **Phase 3 (descriptives):** turnover rates; what predicts a position-coach change (prior
-  performance, coach origin and fate); the fired-vs-poached split.
-* **Phase 4 (estimation):** stacked event study (t−2 … t+2) with matched controls, prior-level
-  adjustment and placebo head-coach changes, on the primary tests above. Run it once and report
-  everything.
+Stacked event study (t−2 … t+2) on the primary tests from phase 2, in two samples: all isolated
+changes and the pooled "pulled" subsample. Adjust for prior level, win % and tenure; use
+head-coach changes with retained position coaches as a placebo. Pre-register the specification
+in `notes/` before running, run it once, and report everything.

@@ -19,3 +19,7 @@ python3 src/build_panel.py      # pass 2 drops bio-contradicted listings
 python3 src/build_outcomes.py
 python3 src/build_links.py
 python3 src/power_check.py
+
+# ---- phase 3: selection descriptives + figures ----
+python3 src/descriptives.py
+python3 src/figures_phase3.py
