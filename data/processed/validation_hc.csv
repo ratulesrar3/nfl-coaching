@@ -1,0 +1,894 @@
+team,season,nflverse_hc,lead_names,interim,status
+ARI,1999,Vince Tobin,Vince Tobin,False,match
+ATL,1999,Dan Reeves,Dan Reeves,False,match
+BAL,1999,Brian Billick,Brian Billick,False,match
+BUF,1999,Wade Phillips,Wade Phillips,False,match
+CAR,1999,George Seifert,George Seifert,False,match
+CHI,1999,Dick Jauron,Dick Jauron,False,match
+CIN,1999,Bruce Coslet,Bruce Coslet,False,match
+CLE,1999,Chris Palmer,Chris Palmer,False,match
+DAL,1999,Chan Gailey,,,no_wiki_staff
+DEN,1999,Mike Shanahan,Mike Shanahan,False,match
+DET,1999,Bobby Ross,Bobby Ross,False,match
+GB,1999,Ray Rhodes,Ray Rhodes,False,match
+IND,1999,Jim Mora,Jim E. Mora,False,partial (midseason change or extra listing)
+JAX,1999,Tom Coughlin,Tom Coughlin,False,match
+KC,1999,Gunther Cunningham,Gunther Cunningham,False,match
+LA,1999,Dick Vermeil,Dick Vermeil,False,match
+LAC,1999,Mike Riley,Mike Riley,False,match
+LV,1999,Jon Gruden,Jon Gruden,False,match
+MIA,1999,Jimmy Johnson,,,no_wiki_staff
+MIN,1999,Dennis Green,Dennis Green,False,match
+NE,1999,Pete Carroll,Pete Carroll,False,match
+NO,1999,Mike Ditka,Mike Ditka,False,match
+NYG,1999,Jim Fassel,,,no_wiki_staff
+NYJ,1999,Bill Parcells,,,no_wiki_staff
+PHI,1999,Andy Reid,Andy Reid,False,match
+PIT,1999,Bill Cowher,Bill Cowher,False,match
+SEA,1999,Mike Holmgren,Mike Holmgren,False,match
+SF,1999,Steve Mariucci,Steve Mariucci,False,match
+TB,1999,Tony Dungy,,,no_wiki_staff
+TEN,1999,Jeff Fisher,Jeff Fisher,False,match
+WAS,1999,Norv Turner,Norv Turner,False,match
+ARI,2000,Dave McGinnis|Vince Tobin,Dave McGinnis|Vince Tobin,False,match
+ATL,2000,Dan Reeves,Dan Reeves,False,match
+BAL,2000,Brian Billick,Brian Billick,False,match
+BUF,2000,Wade Phillips,Wade Phillips,False,match
+CAR,2000,George Seifert,George Seifert,False,match
+CHI,2000,Dick Jauron,Dick Jauron,False,match
+CIN,2000,Bruce Coslet|Dick LeBeau,Bruce Coslet,False,partial (midseason change or extra listing)
+CLE,2000,Chris Palmer,Chris Palmer,False,match
+DAL,2000,Dave Campo,,,no_wiki_staff
+DEN,2000,Mike Shanahan,Mike Shanahan,False,match
+DET,2000,Bobby Ross|Gary Moeller,Bobby Ross,False,partial (midseason change or extra listing)
+GB,2000,Mike Sherman,Mike Sherman,False,match
+IND,2000,Jim Mora,Jim E. Mora,False,partial (midseason change or extra listing)
+JAX,2000,Tom Coughlin,Tom Coughlin,False,match
+KC,2000,Gunther Cunningham,Gunther Cunningham,False,match
+LA,2000,Mike Martz,Mike Martz,False,match
+LAC,2000,Mike Riley,Mike Riley,False,match
+LV,2000,Jon Gruden,Jon Gruden,False,match
+MIA,2000,Dave Wannstedt,Dave Wannstedt,False,match
+MIN,2000,Dennis Green,Dennis Green,False,match
+NE,2000,Bill Belichick,Bill Belichick,False,match
+NO,2000,Jim Haslett,Jim Haslett,False,match
+NYG,2000,Jim Fassel,Jim Fassel,False,match
+NYJ,2000,Al Groh,Al Groh,False,match
+PHI,2000,Andy Reid,Andy Reid,False,match
+PIT,2000,Bill Cowher,Bill Cowher,False,match
+SEA,2000,Mike Holmgren,Mike Holmgren,False,match
+SF,2000,Steve Mariucci,Steve Mariucci,False,match
+TB,2000,Tony Dungy,Tony Dungy,False,match
+TEN,2000,Jeff Fisher,Jeff Fisher,False,match
+WAS,2000,Norv Turner|Terry Robiskie,Norv Turner,False,partial (midseason change or extra listing)
+ARI,2001,Dave McGinnis,Dave McGinnis,False,match
+ATL,2001,Dan Reeves,Dan Reeves,False,match
+BAL,2001,Brian Billick,Brian Billick,False,match
+BUF,2001,Gregg Williams,Gregg Williams,False,match
+CAR,2001,George Seifert,George Seifert,False,match
+CHI,2001,Dick Jauron,Dick Jauron,False,match
+CIN,2001,Dick LeBeau,Dick LeBeau,False,match
+CLE,2001,Butch Davis,Butch Davis,False,match
+DAL,2001,Dave Campo,Dave Campo,False,match
+DEN,2001,Mike Shanahan,Mike Shanahan,False,match
+DET,2001,Marty Mornhinweg,Marty Mornhinweg,False,match
+GB,2001,Mike Sherman,Mike Sherman,False,match
+IND,2001,Jim Mora,Jim E. Mora,False,partial (midseason change or extra listing)
+JAX,2001,Tom Coughlin,Tom Coughlin,False,match
+KC,2001,Dick Vermeil,Dick Vermeil,False,match
+LA,2001,Mike Martz,Mike Martz,False,match
+LAC,2001,Mike Riley,Mike Riley,False,match
+LV,2001,Jon Gruden,Jon Gruden,False,match
+MIA,2001,Dave Wannstedt,Dave Wannstedt,False,match
+MIN,2001,Dennis Green|Mike Tice,Dennis Green,False,partial (midseason change or extra listing)
+NE,2001,Bill Belichick,Bill Belichick,False,match
+NO,2001,Jim Haslett,Jim Haslett,False,match
+NYG,2001,Jim Fassel,Jim Fassel,False,match
+NYJ,2001,Herm Edwards,Herman Edwards,False,partial (midseason change or extra listing)
+PHI,2001,Andy Reid,Andy Reid,False,match
+PIT,2001,Bill Cowher,Bill Cowher,False,match
+SEA,2001,Mike Holmgren,,,no_wiki_staff
+SF,2001,Steve Mariucci,Steve Mariucci,False,match
+TB,2001,Tony Dungy,Tony Dungy,False,match
+TEN,2001,Jeff Fisher,Jeff Fisher,False,match
+WAS,2001,Marty Schottenheimer,Marty Schottenheimer,False,match
+ARI,2002,Dave McGinnis,Dave McGinnis,False,match
+ATL,2002,Dan Reeves,Dan Reeves,False,match
+BAL,2002,Brian Billick,Brian Billick,False,match
+BUF,2002,Gregg Williams,Gregg Williams,False,match
+CAR,2002,John Fox,John Fox,False,match
+CHI,2002,Dick Jauron,Dick Jauron,False,match
+CIN,2002,Dick LeBeau,Dick LeBeau,False,match
+CLE,2002,Butch Davis,Butch Davis,False,match
+DAL,2002,Dave Campo,Dave Campo,False,match
+DEN,2002,Mike Shanahan,Mike Shanahan,False,match
+DET,2002,Marty Mornhinweg,Marty Mornhinweg,False,match
+GB,2002,Mike Sherman,Mike Sherman,False,match
+HOU,2002,Dom Capers,Dom Capers,False,match
+IND,2002,Tony Dungy,Tony Dungy,False,match
+JAX,2002,Tom Coughlin,Tom Coughlin,False,match
+KC,2002,Dick Vermeil,Dick Vermeil,False,match
+LA,2002,Mike Martz,,,no_wiki_staff
+LAC,2002,Marty Schottenheimer,Marty Schottenheimer,False,match
+LV,2002,Bill Callahan,Bill Callahan,False,match
+MIA,2002,Dave Wannstedt,Dave Wannstedt,False,match
+MIN,2002,Mike Tice,Mike Tice,False,match
+NE,2002,Bill Belichick,Bill Belichick,False,match
+NO,2002,Jim Haslett,Jim Haslett,False,match
+NYG,2002,Jim Fassel,Jim Fassel,False,match
+NYJ,2002,Herm Edwards,Herman Edwards,False,partial (midseason change or extra listing)
+PHI,2002,Andy Reid,Andy Reid,False,match
+PIT,2002,Bill Cowher,Bill Cowher,False,match
+SEA,2002,Mike Holmgren,Mike Holmgren,False,match
+SF,2002,Steve Mariucci,Steve Mariucci,False,match
+TB,2002,Jon Gruden,Jon Gruden,False,match
+TEN,2002,Jeff Fisher,Jeff Fisher,False,match
+WAS,2002,Steve Spurrier,Steve Spurrier,False,match
+ARI,2003,Dave McGinnis,Dave McGinnis,False,match
+ATL,2003,Dan Reeves|Wade Phillips,Dan Reeves|Wade Phillips,True,match
+BAL,2003,Brian Billick,Brian Billick,False,match
+BUF,2003,Gregg Williams,,,no_wiki_staff
+CAR,2003,John Fox,John Fox,False,match
+CHI,2003,Dick Jauron,Dick Jauron,False,match
+CIN,2003,Marvin Lewis,Marvin Lewis,False,match
+CLE,2003,Butch Davis,Butch Davis,False,match
+DAL,2003,Bill Parcells,,,no_wiki_staff
+DEN,2003,Mike Shanahan,Mike Shanahan,False,match
+DET,2003,Steve Mariucci,Steve Mariucci,False,match
+GB,2003,Mike Sherman,Mike Sherman,False,match
+HOU,2003,Dom Capers,Dom Capers,False,match
+IND,2003,Tony Dungy,,,no_wiki_staff
+JAX,2003,Jack Del Rio,Jack Del Rio,False,match
+KC,2003,Dick Vermeil,Dick Vermeil,False,match
+LA,2003,Mike Martz,,,no_wiki_staff
+LAC,2003,Marty Schottenheimer,Marty Schottenheimer,False,match
+LV,2003,Bill Callahan,Bill Callahan,False,match
+MIA,2003,Dave Wannstedt,Dave Wannstedt,False,match
+MIN,2003,Mike Tice,Mike Tice,False,match
+NE,2003,Bill Belichick,Bill Belichick,False,match
+NO,2003,Jim Haslett,Jim Haslett,False,match
+NYG,2003,Jim Fassel,,,no_wiki_staff
+NYJ,2003,Herm Edwards,Herman Edwards,False,partial (midseason change or extra listing)
+PHI,2003,Andy Reid,Andy Reid,False,match
+PIT,2003,Bill Cowher,Bill Cowher,False,match
+SEA,2003,Mike Holmgren,,,no_wiki_staff
+SF,2003,Dennis Erickson,Dennis Erickson,False,match
+TB,2003,Jon Gruden,Jon Gruden,False,match
+TEN,2003,Jeff Fisher,Jeff Fisher,False,match
+WAS,2003,Steve Spurrier,,,no_wiki_staff
+ARI,2004,Dennis Green,Dennis Green,False,match
+ATL,2004,Jim Mora,Jim L. Mora,False,partial (midseason change or extra listing)
+BAL,2004,Brian Billick,Brian Billick,False,match
+BUF,2004,Mike Mularkey,,,no_wiki_staff
+CAR,2004,John Fox,John Fox,False,match
+CHI,2004,Lovie Smith,Lovie Smith,False,match
+CIN,2004,Marvin Lewis,Marvin Lewis,False,match
+CLE,2004,Butch Davis|Terry Robiskie,Butch Davis|Terry Robiskie,True,match
+DAL,2004,Bill Parcells,,,no_wiki_staff
+DEN,2004,Mike Shanahan,Mike Shanahan,False,match
+DET,2004,Steve Mariucci,Steve Mariucci,False,match
+GB,2004,Mike Sherman,Mike Sherman,False,match
+HOU,2004,Dom Capers,Dom Capers,False,match
+IND,2004,Tony Dungy,,,no_wiki_staff
+JAX,2004,Jack Del Rio,Jack Del Rio,False,match
+KC,2004,Dick Vermeil,Dick Vermeil,False,match
+LA,2004,Mike Martz,,,no_wiki_staff
+LAC,2004,Marty Schottenheimer,Marty Schottenheimer,False,match
+LV,2004,Norv Turner,Norv Turner,False,match
+MIA,2004,Dave Wannstedt|Jim Bates,Dave Wannstedt,False,partial (midseason change or extra listing)
+MIN,2004,Mike Tice,Mike Tice,False,match
+NE,2004,Bill Belichick,Bill Belichick,False,match
+NO,2004,Jim Haslett,Jim Haslett,False,match
+NYG,2004,Tom Coughlin,,,no_wiki_staff
+NYJ,2004,Herm Edwards,Herman Edwards,False,partial (midseason change or extra listing)
+PHI,2004,Andy Reid,Andy Reid,False,match
+PIT,2004,Bill Cowher,Bill Cowher,False,match
+SEA,2004,Mike Holmgren,,,no_wiki_staff
+SF,2004,Dennis Erickson,,,no_wiki_staff
+TB,2004,Jon Gruden,Jon Gruden,False,match
+TEN,2004,Jeff Fisher,Jeff Fisher,False,match
+WAS,2004,Joe Gibbs,Joe Gibbs,False,match
+ARI,2005,Dennis Green,Dennis Green,False,match
+ATL,2005,Jim Mora,Jim L. Mora,False,partial (midseason change or extra listing)
+BAL,2005,Brian Billick,Brian Billick,False,match
+BUF,2005,Mike Mularkey,Mike Mularkey,False,match
+CAR,2005,John Fox,John Fox,False,match
+CHI,2005,Lovie Smith,Lovie Smith,False,match
+CIN,2005,Marvin Lewis,Marvin Lewis,False,match
+CLE,2005,Romeo Crennel,Romeo Crennel,False,match
+DAL,2005,Bill Parcells,Bill Parcells,False,match
+DEN,2005,Mike Shanahan,Mike Shanahan,False,match
+DET,2005,Dick Jauron|Steve Mariucci,Dick Jauron|Steve Mariucci,True,match
+GB,2005,Mike Sherman,Mike Sherman,False,match
+HOU,2005,Dom Capers,Dom Capers,False,match
+IND,2005,Tony Dungy,,,no_wiki_staff
+JAX,2005,Jack Del Rio,Jack Del Rio,False,match
+KC,2005,Dick Vermeil,Dick Vermeil,False,match
+LA,2005,Joe Vitt|Mike Martz,,,no_wiki_staff
+LAC,2005,Marty Schottenheimer,Marty Schottenheimer,False,match
+LV,2005,Norv Turner,Norv Turner,False,match
+MIA,2005,Nick Saban,Nick Saban,False,match
+MIN,2005,Mike Tice,Mike Tice,False,match
+NE,2005,Bill Belichick,Bill Belichick,False,match
+NO,2005,Jim Haslett,Jim Haslett,False,match
+NYG,2005,Tom Coughlin,,,no_wiki_staff
+NYJ,2005,Herm Edwards,Herman Edwards,False,partial (midseason change or extra listing)
+PHI,2005,Andy Reid,Andy Reid,False,match
+PIT,2005,Bill Cowher,Bill Cowher,False,match
+SEA,2005,Mike Holmgren,Mike Holmgren,False,match
+SF,2005,Mike Nolan,Mike Nolan,False,match
+TB,2005,Jon Gruden,Jon Gruden,False,match
+TEN,2005,Jeff Fisher,Jeff Fisher,False,match
+WAS,2005,Joe Gibbs,Joe Gibbs,False,match
+ARI,2006,Dennis Green,Dennis Green,False,match
+ATL,2006,Jim Mora,Jim Mora Jr.,False,match
+BAL,2006,Brian Billick,Brian Billick,False,match
+BUF,2006,Dick Jauron,Dick Jauron,False,match
+CAR,2006,John Fox,John Fox,False,match
+CHI,2006,Lovie Smith,Lovie Smith,False,match
+CIN,2006,Marvin Lewis,Marvin Lewis,False,match
+CLE,2006,Romeo Crennel,Romeo Crennel,False,match
+DAL,2006,Bill Parcells,Bill Parcells,False,match
+DEN,2006,Mike Shanahan,Mike Shanahan,False,match
+DET,2006,Rod Marinelli,Rod Marinelli,False,match
+GB,2006,Mike McCarthy,Mike McCarthy,False,match
+HOU,2006,Gary Kubiak,Gary Kubiak,False,match
+IND,2006,Tony Dungy,Tony Dungy,False,match
+JAX,2006,Jack Del Rio,Jack Del Rio,False,match
+KC,2006,Herm Edwards,Herm Edwards,False,match
+LA,2006,Scott Linehan,Scott Linehan,False,match
+LAC,2006,Marty Schottenheimer,Marty Schottenheimer,False,match
+LV,2006,Art Shell,,,no_wiki_staff
+MIA,2006,Nick Saban,Nick Saban,False,match
+MIN,2006,Brad Childress,Brad Childress,False,match
+NE,2006,Bill Belichick,Bill Belichick,False,match
+NO,2006,Sean Payton,Sean Payton,False,match
+NYG,2006,Tom Coughlin,Tom Coughlin,False,match
+NYJ,2006,Eric Mangini,Eric Mangini,False,match
+PHI,2006,Andy Reid,Andy Reid,False,match
+PIT,2006,Bill Cowher,Bill Cowher,False,match
+SEA,2006,Mike Holmgren,Mike Holmgren,False,match
+SF,2006,Mike Nolan,Mike Nolan,False,match
+TB,2006,Jon Gruden,Jon Gruden,False,match
+TEN,2006,Jeff Fisher,Jeff Fisher,False,match
+WAS,2006,Joe Gibbs,Joe Gibbs,False,match
+ARI,2007,Ken Whisenhunt,Ken Whisenhunt,False,match
+ATL,2007,Bobby Petrino|Emmitt Thomas,Bobby Petrino|Emmitt Thomas,True,match
+BAL,2007,Brian Billick,Brian Billick,False,match
+BUF,2007,Dick Jauron,Dick Jauron,False,match
+CAR,2007,John Fox,John Fox,False,match
+CHI,2007,Lovie Smith,Lovie Smith,False,match
+CIN,2007,Marvin Lewis,Marvin Lewis,False,match
+CLE,2007,Romeo Crennel,Romeo Crennel,False,match
+DAL,2007,Wade Phillips,,,no_wiki_staff
+DEN,2007,Mike Shanahan,Mike Shanahan,False,match
+DET,2007,Rod Marinelli,Rod Marinelli,False,match
+GB,2007,Mike McCarthy,,,no_wiki_staff
+HOU,2007,Gary Kubiak,Gary Kubiak,False,match
+IND,2007,Tony Dungy,Tony Dungy,False,match
+JAX,2007,Jack Del Rio,Jack Del Rio,False,match
+KC,2007,Herm Edwards,,,no_wiki_staff
+LA,2007,Scott Linehan,Scott Linehan,False,match
+LAC,2007,Norv Turner,Norv Turner,False,match
+LV,2007,Lane Kiffin,Lane Kiffin,False,match
+MIA,2007,Cam Cameron,Cam Cameron,False,match
+MIN,2007,Brad Childress,Brad Childress,False,match
+NE,2007,Bill Belichick,Bill Belichick,False,match
+NO,2007,Sean Payton,Sean Payton,False,match
+NYG,2007,Tom Coughlin,Tom Coughlin,False,match
+NYJ,2007,Eric Mangini,Eric Mangini,False,match
+PHI,2007,Andy Reid,Andy Reid,False,match
+PIT,2007,Mike Tomlin,Mike Tomlin,False,match
+SEA,2007,Mike Holmgren,Mike Holmgren,False,match
+SF,2007,Mike Nolan,Mike Nolan,False,match
+TB,2007,Jon Gruden,Jon Gruden,False,match
+TEN,2007,Jeff Fisher,Jeff Fisher,False,match
+WAS,2007,Joe Gibbs,,,no_wiki_staff
+ARI,2008,Ken Whisenhunt,Ken Whisenhunt,False,match
+ATL,2008,Mike Smith,Mike Smith,False,match
+BAL,2008,John Harbaugh,John Harbaugh,False,match
+BUF,2008,Dick Jauron,Dick Jauron,False,match
+CAR,2008,John Fox,John Fox,False,match
+CHI,2008,Lovie Smith,Lovie Smith,False,match
+CIN,2008,Marvin Lewis,Marvin Lewis,False,match
+CLE,2008,Romeo Crennel,Romeo Crennel,False,match
+DAL,2008,Wade Phillips,,,no_wiki_staff
+DEN,2008,Mike Shanahan,Mike Shanahan,False,match
+DET,2008,Rod Marinelli,Rod Marinelli,False,match
+GB,2008,Mike McCarthy,Mike McCarthy,False,match
+HOU,2008,Gary Kubiak,Gary Kubiak,False,match
+IND,2008,Tony Dungy,Tony Dungy,False,match
+JAX,2008,Jack Del Rio,,,no_wiki_staff
+KC,2008,Herm Edwards,Herman Edwards,False,partial (midseason change or extra listing)
+LA,2008,Jim Haslett|Scott Linehan,,,no_wiki_staff
+LAC,2008,Norv Turner,Norv Turner,False,match
+LV,2008,Lane Kiffin|Tom Cable,Lane Kiffin|Tom Cable,True,match
+MIA,2008,Tony Sparano,Tony Sparano,False,match
+MIN,2008,Brad Childress,Brad Childress,False,match
+NE,2008,Bill Belichick,Bill Belichick,False,match
+NO,2008,Sean Payton,Sean Payton,False,match
+NYG,2008,Tom Coughlin,Tom Coughlin,False,match
+NYJ,2008,Eric Mangini,Eric Mangini,False,match
+PHI,2008,Andy Reid,Andy Reid,False,match
+PIT,2008,Mike Tomlin,Mike Tomlin,False,match
+SEA,2008,Mike Holmgren,,,no_wiki_staff
+SF,2008,Mike Nolan|Mike Singletary,Mike Nolan|Mike Singletary,True,match
+TB,2008,Jon Gruden,Jon Gruden,False,match
+TEN,2008,Jeff Fisher,,,no_wiki_staff
+WAS,2008,Jim Zorn,Jim Zorn,False,match
+ARI,2009,Ken Whisenhunt,Ken Whisenhunt,False,match
+ATL,2009,Mike Smith,Mike Smith,False,match
+BAL,2009,John Harbaugh,John Harbaugh,False,match
+BUF,2009,Dick Jauron|Perry Fewell,Dick Jauron|Perry Fewell,True,match
+CAR,2009,John Fox,John Fox,False,match
+CHI,2009,Lovie Smith,Lovie Smith,False,match
+CIN,2009,Marvin Lewis,Marvin Lewis,False,match
+CLE,2009,Eric Mangini,Eric Mangini,False,match
+DAL,2009,Wade Phillips,Wade Phillips,False,match
+DEN,2009,Josh McDaniels,Josh McDaniels,False,match
+DET,2009,Jim Schwartz,Jim Schwartz,False,match
+GB,2009,Mike McCarthy,Mike McCarthy,False,match
+HOU,2009,Gary Kubiak,Gary Kubiak,False,match
+IND,2009,Jim Caldwell,Jim Caldwell,False,match
+JAX,2009,Jack Del Rio,Jack Del Rio,False,match
+KC,2009,Todd Haley,Todd Haley,False,match
+LA,2009,Steve Spagnuolo,Steve Spagnuolo,False,match
+LAC,2009,Norv Turner,Norv Turner,False,match
+LV,2009,Tom Cable,Tom Cable,False,match
+MIA,2009,Tony Sparano,Tony Sparano,False,match
+MIN,2009,Brad Childress,Brad Childress,False,match
+NE,2009,Bill Belichick,Bill Belichick,False,match
+NO,2009,Sean Payton,Sean Payton,False,match
+NYG,2009,Tom Coughlin,Tom Coughlin,False,match
+NYJ,2009,Rex Ryan,Rex Ryan,False,match
+PHI,2009,Andy Reid,Andy Reid,False,match
+PIT,2009,Mike Tomlin,Mike Tomlin,False,match
+SEA,2009,Jim Mora,Jim Mora,False,match
+SF,2009,Mike Singletary,Mike Singletary,False,match
+TB,2009,Raheem Morris,Raheem Morris,False,match
+TEN,2009,Jeff Fisher,Jeff Fisher,False,match
+WAS,2009,Jim Zorn,Jim Zorn,False,match
+ARI,2010,Ken Whisenhunt,Ken Whisenhunt,False,match
+ATL,2010,Mike Smith,Mike Smith,False,match
+BAL,2010,John Harbaugh,John Harbaugh,False,match
+BUF,2010,Chan Gailey,Chan Gailey,False,match
+CAR,2010,John Fox,John Fox,False,match
+CHI,2010,Lovie Smith,Lovie Smith,False,match
+CIN,2010,Marvin Lewis,Marvin Lewis,False,match
+CLE,2010,Eric Mangini,Eric Mangini,False,match
+DAL,2010,Jason Garrett|Wade Phillips,Jason Garrett|Wade Phillips,True,match
+DEN,2010,Eric Studesville|Josh McDaniels,Josh McDaniels,False,partial (midseason change or extra listing)
+DET,2010,Jim Schwartz,Jim Schwartz,False,match
+GB,2010,Mike McCarthy,Mike McCarthy,False,match
+HOU,2010,Gary Kubiak,Gary Kubiak,False,match
+IND,2010,Jim Caldwell,Jim Caldwell,False,match
+JAX,2010,Jack Del Rio,Jack Del Rio,False,match
+KC,2010,Todd Haley,Todd Haley,False,match
+LA,2010,Steve Spagnuolo,Steve Spagnuolo,False,match
+LAC,2010,Norv Turner,Norv Turner,False,match
+LV,2010,Tom Cable,Tom Cable,False,match
+MIA,2010,Tony Sparano,Tony Sparano,False,match
+MIN,2010,Brad Childress|Leslie Frazier,Brad Childress|Leslie Frazier,True,match
+NE,2010,Bill Belichick,Bill Belichick,False,match
+NO,2010,Sean Payton,Sean Payton,False,match
+NYG,2010,Tom Coughlin,Tom Coughlin,False,match
+NYJ,2010,Rex Ryan,Rex Ryan,False,match
+PHI,2010,Andy Reid,Andy Reid,False,match
+PIT,2010,Mike Tomlin,Mike Tomlin,False,match
+SEA,2010,Pete Carroll,Pete Carroll,False,match
+SF,2010,Jim Tomsula|Mike Singletary,Jim Tomsula|Mike Singletary,True,match
+TB,2010,Raheem Morris,Raheem Morris,False,match
+TEN,2010,Jeff Fisher,Jeff Fisher,False,match
+WAS,2010,Mike Shanahan,Mike Shanahan,False,match
+ARI,2011,Ken Whisenhunt,Ken Whisenhunt,False,match
+ATL,2011,Mike Smith,Mike Smith,False,match
+BAL,2011,John Harbaugh,John Harbaugh,False,match
+BUF,2011,Chan Gailey,Chan Gailey,False,match
+CAR,2011,Ron Rivera,Ron Rivera,False,match
+CHI,2011,Lovie Smith,Lovie Smith,False,match
+CIN,2011,Marvin Lewis,Marvin Lewis,False,match
+CLE,2011,Pat Shurmur,Pat Shurmur,False,match
+DAL,2011,Jason Garrett,Jason Garrett,False,match
+DEN,2011,John Fox,John Fox,False,match
+DET,2011,Jim Schwartz,Jim Schwartz,False,match
+GB,2011,Mike McCarthy,Mike McCarthy,False,match
+HOU,2011,Gary Kubiak,Gary Kubiak,False,match
+IND,2011,Jim Caldwell,Jim Caldwell,False,match
+JAX,2011,Jack Del Rio|Mel Tucker,Jack Del Rio|Mel Tucker,True,match
+KC,2011,Romeo Crennel|Todd Haley,Romeo Crennel|Todd Haley,True,match
+LA,2011,Steve Spagnuolo,Steve Spagnuolo,False,match
+LAC,2011,Norv Turner,Norv Turner,False,match
+LV,2011,Hue Jackson,Hue Jackson,False,match
+MIA,2011,Todd Bowles|Tony Sparano,Todd Bowles,True,partial (midseason change or extra listing)
+MIN,2011,Leslie Frazier,Leslie Frazier,False,match
+NE,2011,Bill Belichick,Bill Belichick,False,match
+NO,2011,Sean Payton,Sean Payton,False,match
+NYG,2011,Tom Coughlin,Tom Coughlin,False,match
+NYJ,2011,Rex Ryan,Rex Ryan,False,match
+PHI,2011,Andy Reid,Andy Reid,False,match
+PIT,2011,Mike Tomlin,Mike Tomlin,False,match
+SEA,2011,Pete Carroll,Pete Carroll,False,match
+SF,2011,Jim Harbaugh,Jim Harbaugh,False,match
+TB,2011,Raheem Morris,Raheem Morris,False,match
+TEN,2011,Mike Munchak,Mike Munchak,False,match
+WAS,2011,Mike Shanahan,Mike Shanahan,False,match
+ARI,2012,Ken Whisenhunt,Ken Whisenhunt,False,match
+ATL,2012,Mike Smith,Mike Smith,False,match
+BAL,2012,John Harbaugh,John Harbaugh,False,match
+BUF,2012,Chan Gailey,Chan Gailey,False,match
+CAR,2012,Ron Rivera,Ron Rivera,False,match
+CHI,2012,Lovie Smith,Lovie Smith,False,match
+CIN,2012,Marvin Lewis,Marvin Lewis,False,match
+CLE,2012,Pat Shurmur,Pat Shurmur,False,match
+DAL,2012,Jason Garrett,Jason Garrett,False,match
+DEN,2012,John Fox,John Fox,False,match
+DET,2012,Jim Schwartz,Jim Schwartz,False,match
+GB,2012,Mike McCarthy,Mike McCarthy,False,match
+HOU,2012,Gary Kubiak,Gary Kubiak,False,match
+IND,2012,Chuck Pagano,Bruce Arians|Chuck Pagano,True,partial (midseason change or extra listing)
+JAX,2012,Mike Mularkey,Mike Mularkey,False,match
+KC,2012,Romeo Crennel,Romeo Crennel,False,match
+LA,2012,Jeff Fisher,Jeff Fisher,False,match
+LAC,2012,Norv Turner,Norv Turner,False,match
+LV,2012,Dennis Allen,Dennis Allen,False,match
+MIA,2012,Joe Philbin,Joe Philbin,False,match
+MIN,2012,Leslie Frazier,Leslie Frazier,False,match
+NE,2012,Bill Belichick,Bill Belichick,False,match
+NO,2012,Aaron Kromer|Joe Vitt,Aaron Kromer|Joe Vitt|Sean Payton,True,partial (midseason change or extra listing)
+NYG,2012,Tom Coughlin,Tom Coughlin,False,match
+NYJ,2012,Rex Ryan,Rex Ryan,False,match
+PHI,2012,Andy Reid,Andy Reid,False,match
+PIT,2012,Mike Tomlin,Mike Tomlin,False,match
+SEA,2012,Pete Carroll,Pete Carroll,False,match
+SF,2012,Jim Harbaugh,Jim Harbaugh,False,match
+TB,2012,Greg Schiano,Greg Schiano,False,match
+TEN,2012,Mike Munchak,Mike Munchak,False,match
+WAS,2012,Mike Shanahan,Mike Shanahan,False,match
+ARI,2013,Bruce Arians,Bruce Arians,False,match
+ATL,2013,Mike Smith,Mike Smith,False,match
+BAL,2013,John Harbaugh,John Harbaugh,False,match
+BUF,2013,Doug Marrone,Doug Marrone,False,match
+CAR,2013,Ron Rivera,Ron Rivera,False,match
+CHI,2013,Marc Trestman,Marc Trestman,False,match
+CIN,2013,Marvin Lewis,Marvin Lewis,False,match
+CLE,2013,Rob Chudzinski,Rob Chudzinski,False,match
+DAL,2013,Jason Garrett,Jason Garrett,False,match
+DEN,2013,John Fox,John Fox,False,match
+DET,2013,Jim Schwartz,Jim Schwartz,False,match
+GB,2013,Mike McCarthy,Mike McCarthy,False,match
+HOU,2013,Gary Kubiak|Wade Phillips,Gary Kubiak|Wade Phillips,True,match
+IND,2013,Chuck Pagano,Chuck Pagano,False,match
+JAX,2013,Gus Bradley,Gus Bradley,False,match
+KC,2013,Andy Reid,Andy Reid,False,match
+LA,2013,Jeff Fisher,Jeff Fisher,False,match
+LAC,2013,Mike McCoy,Mike McCoy,False,match
+LV,2013,Dennis Allen,Dennis Allen,False,match
+MIA,2013,Joe Philbin,Joe Philbin,False,match
+MIN,2013,Leslie Frazier,Leslie Frazier,False,match
+NE,2013,Bill Belichick,Bill Belichick,False,match
+NO,2013,Sean Payton,Sean Payton,False,match
+NYG,2013,Tom Coughlin,Tom Coughlin,False,match
+NYJ,2013,Rex Ryan,Rex Ryan,False,match
+PHI,2013,Chip Kelly,Chip Kelly,False,match
+PIT,2013,Mike Tomlin,Mike Tomlin,False,match
+SEA,2013,Pete Carroll,Pete Carroll,False,match
+SF,2013,Jim Harbaugh,Jim Harbaugh,False,match
+TB,2013,Greg Schiano,Greg Schiano,False,match
+TEN,2013,Mike Munchak,Mike Munchak,False,match
+WAS,2013,Mike Shanahan,Mike Shanahan,False,match
+ARI,2014,Bruce Arians,Bruce Arians,False,match
+ATL,2014,Mike Smith,Mike Smith,False,match
+BAL,2014,John Harbaugh,John Harbaugh,False,match
+BUF,2014,Doug Marrone,Doug Marrone,False,match
+CAR,2014,Ron Rivera,Ron Rivera,False,match
+CHI,2014,Marc Trestman,Marc Trestman,False,match
+CIN,2014,Marvin Lewis,Marvin Lewis,False,match
+CLE,2014,Mike Pettine,Mike Pettine,False,match
+DAL,2014,Jason Garrett,Jason Garrett,False,match
+DEN,2014,John Fox,John Fox,False,match
+DET,2014,Jim Caldwell,Jim Caldwell,False,match
+GB,2014,Mike McCarthy,Mike McCarthy,False,match
+HOU,2014,Bill O'Brien,Bill O'Brien,False,match
+IND,2014,Chuck Pagano,Chuck Pagano,False,match
+JAX,2014,Gus Bradley,Gus Bradley,False,match
+KC,2014,Andy Reid,Andy Reid,False,match
+LA,2014,Jeff Fisher,Jeff Fisher,False,match
+LAC,2014,Mike McCoy,Mike McCoy,False,match
+LV,2014,Dennis Allen|Tony Sparano,Dennis Allen|Tony Sparano,True,match
+MIA,2014,Joe Philbin,Joe Philbin,False,match
+MIN,2014,Mike Zimmer,Mike Zimmer,False,match
+NE,2014,Bill Belichick,Bill Belichick,False,match
+NO,2014,Sean Payton,Sean Payton,False,match
+NYG,2014,Tom Coughlin,Tom Coughlin,False,match
+NYJ,2014,Rex Ryan,Rex Ryan,False,match
+PHI,2014,Chip Kelly,Chip Kelly,False,match
+PIT,2014,Mike Tomlin,Mike Tomlin,False,match
+SEA,2014,Pete Carroll,Pete Carroll,False,match
+SF,2014,Jim Harbaugh,Jim Harbaugh,False,match
+TB,2014,Lovie Smith,Lovie Smith,False,match
+TEN,2014,Ken Whisenhunt,Ken Whisenhunt,False,match
+WAS,2014,Jay Gruden,Jay Gruden,False,match
+ARI,2015,Bruce Arians,Bruce Arians,False,match
+ATL,2015,Dan Quinn,Dan Quinn,False,match
+BAL,2015,John Harbaugh,John Harbaugh,False,match
+BUF,2015,Rex Ryan,Rex Ryan,False,match
+CAR,2015,Ron Rivera,Ron Rivera,False,match
+CHI,2015,John Fox,John Fox,False,match
+CIN,2015,Marvin Lewis,Marvin Lewis,False,match
+CLE,2015,Mike Pettine,Mike Pettine,False,match
+DAL,2015,Jason Garrett,Jason Garrett,False,match
+DEN,2015,Gary Kubiak,Gary Kubiak,False,match
+DET,2015,Jim Caldwell,Jim Caldwell,False,match
+GB,2015,Mike McCarthy,Mike McCarthy,False,match
+HOU,2015,Bill O'Brien,Bill O'Brien,False,match
+IND,2015,Chuck Pagano,Chuck Pagano,False,match
+JAX,2015,Gus Bradley,Gus Bradley,False,match
+KC,2015,Andy Reid,Andy Reid,False,match
+LA,2015,Jeff Fisher,Jeff Fisher,False,match
+LAC,2015,Mike McCoy,Mike McCoy,False,match
+LV,2015,Jack Del Rio,Jack Del Rio,False,match
+MIA,2015,Joe Philbin,Dan Campbell|Joe Philbin,True,partial (midseason change or extra listing)
+MIN,2015,Mike Zimmer,Mike Zimmer,False,match
+NE,2015,Bill Belichick,Bill Belichick,False,match
+NO,2015,Sean Payton,Sean Payton,False,match
+NYG,2015,Tom Coughlin,Tom Coughlin,False,match
+NYJ,2015,Todd Bowles,Todd Bowles,False,match
+PHI,2015,Chip Kelly|Pat Shurmur,Chip Kelly|Pat Shurmur,True,match
+PIT,2015,Mike Tomlin,Mike Tomlin,False,match
+SEA,2015,Pete Carroll,Pete Carroll,False,match
+SF,2015,Jim Tomsula,Jim Tomsula,False,match
+TB,2015,Lovie Smith,Lovie Smith,False,match
+TEN,2015,Ken Whisenhunt,Ken Whisenhunt|Mike Mularkey,True,partial (midseason change or extra listing)
+WAS,2015,Jay Gruden,Jay Gruden,False,match
+ARI,2016,Bruce Arians,Bruce Arians,False,match
+ATL,2016,Dan Quinn,Dan Quinn,False,match
+BAL,2016,John Harbaugh,John Harbaugh,False,match
+BUF,2016,Anthony Lynn|Rex Ryan,Anthony Lynn,True,partial (midseason change or extra listing)
+CAR,2016,Ron Rivera,Ron Rivera,False,match
+CHI,2016,John Fox,John Fox,False,match
+CIN,2016,Marvin Lewis,Marvin Lewis,False,match
+CLE,2016,Hue Jackson,Hue Jackson,False,match
+DAL,2016,Jason Garrett,Jason Garrett,False,match
+DEN,2016,Gary Kubiak,Gary Kubiak,False,match
+DET,2016,Jim Caldwell,Jim Caldwell,False,match
+GB,2016,Mike McCarthy,Mike McCarthy,False,match
+HOU,2016,Bill O'Brien,Bill O'Brien,False,match
+IND,2016,Chuck Pagano,Chuck Pagano,False,match
+JAX,2016,Doug Marrone|Gus Bradley,Doug Marrone|Gus Bradley,True,match
+KC,2016,Andy Reid,Andy Reid,False,match
+LA,2016,Jeff Fisher,Jeff Fisher|John Fassel,True,partial (midseason change or extra listing)
+LAC,2016,Mike McCoy,Mike McCoy,False,match
+LV,2016,Jack Del Rio,Jack Del Rio,False,match
+MIA,2016,Adam Gase,Adam Gase,False,match
+MIN,2016,Mike Zimmer,Mike Zimmer,False,match
+NE,2016,Bill Belichick,Bill Belichick,False,match
+NO,2016,Sean Payton,Sean Payton,False,match
+NYG,2016,Ben McAdoo,Ben McAdoo,False,match
+NYJ,2016,Todd Bowles,Todd Bowles,False,match
+PHI,2016,Doug Pederson,Doug Pederson,False,match
+PIT,2016,Mike Tomlin,Mike Tomlin,False,match
+SEA,2016,Pete Carroll,Pete Carroll,False,match
+SF,2016,Chip Kelly,Chip Kelly,False,match
+TB,2016,Dirk Koetter,Dirk Koetter,False,match
+TEN,2016,Mike Mularkey,Mike Mularkey,False,match
+WAS,2016,Jay Gruden,Jay Gruden,False,match
+ARI,2017,Bruce Arians,Bruce Arians,False,match
+ATL,2017,Dan Quinn,Dan Quinn,False,match
+BAL,2017,John Harbaugh,John Harbaugh,False,match
+BUF,2017,Sean McDermott,Sean McDermott,False,match
+CAR,2017,Ron Rivera,Ron Rivera,False,match
+CHI,2017,John Fox,John Fox,False,match
+CIN,2017,Marvin Lewis,Marvin Lewis,False,match
+CLE,2017,Hue Jackson,Hue Jackson,False,match
+DAL,2017,Jason Garrett,Jason Garrett,False,match
+DEN,2017,Vance Joseph,Vance Joseph,False,match
+DET,2017,Jim Caldwell,Jim Caldwell,False,match
+GB,2017,Mike McCarthy,Mike McCarthy,False,match
+HOU,2017,Bill O'Brien,Bill O'Brien,False,match
+IND,2017,Chuck Pagano,Chuck Pagano,False,match
+JAX,2017,Doug Marrone,Doug Marrone,False,match
+KC,2017,Andy Reid,Andy Reid,False,match
+LA,2017,Sean McVay,Sean McVay,False,match
+LAC,2017,Anthony Lynn,Anthony Lynn,False,match
+LV,2017,Jack Del Rio,Jack Del Rio,False,match
+MIA,2017,Adam Gase,Adam Gase,False,match
+MIN,2017,Mike Zimmer,Mike Zimmer,False,match
+NE,2017,Bill Belichick,Bill Belichick,False,match
+NO,2017,Sean Payton,Sean Payton,False,match
+NYG,2017,Ben McAdoo|Steve Spagnuolo,Ben McAdoo|Steve Spagnuolo,True,match
+NYJ,2017,Todd Bowles,Todd Bowles,False,match
+PHI,2017,Doug Pederson,Doug Pederson,False,match
+PIT,2017,Mike Tomlin,Mike Tomlin,False,match
+SEA,2017,Pete Carroll,Pete Carroll,False,match
+SF,2017,Kyle Shanahan,Kyle Shanahan,False,match
+TB,2017,Dirk Koetter,Dirk Koetter,False,match
+TEN,2017,Mike Mularkey,Mike Mularkey,False,match
+WAS,2017,Jay Gruden,Jay Gruden,False,match
+ARI,2018,Steve Wilks,Steve Wilks,False,match
+ATL,2018,Dan Quinn,Dan Quinn,False,match
+BAL,2018,John Harbaugh,John Harbaugh,False,match
+BUF,2018,Sean McDermott,Sean McDermott,False,match
+CAR,2018,Ron Rivera,Ron Rivera,False,match
+CHI,2018,Matt Nagy,Matt Nagy,False,match
+CIN,2018,Marvin Lewis,Marvin Lewis,False,match
+CLE,2018,Gregg Williams|Hue Jackson,Gregg Williams|Hue Jackson,True,match
+DAL,2018,Jason Garrett,Jason Garrett,False,match
+DEN,2018,Vance Joseph,Vance Joseph,False,match
+DET,2018,Matt Patricia,Matt Patricia,False,match
+GB,2018,Joe Philbin|Mike McCarthy,Joe Philbin,True,partial (midseason change or extra listing)
+HOU,2018,Bill O'Brien,Bill O'Brien,False,match
+IND,2018,Frank Reich,Frank Reich,False,match
+JAX,2018,Doug Marrone,Doug Marrone,False,match
+KC,2018,Andy Reid,Andy Reid,False,match
+LA,2018,Sean McVay,Sean McVay,False,match
+LAC,2018,Anthony Lynn,Anthony Lynn,False,match
+LV,2018,Jon Gruden,Jon Gruden,False,match
+MIA,2018,Adam Gase,Adam Gase,False,match
+MIN,2018,Mike Zimmer,Mike Zimmer,False,match
+NE,2018,Bill Belichick,Bill Belichick,False,match
+NO,2018,Sean Payton,Sean Payton,False,match
+NYG,2018,Pat Shurmur,Pat Shurmur,False,match
+NYJ,2018,Todd Bowles,Todd Bowles,False,match
+PHI,2018,Doug Pederson,Doug Pederson,False,match
+PIT,2018,Mike Tomlin,Mike Tomlin,False,match
+SEA,2018,Pete Carroll,Pete Carroll,False,match
+SF,2018,Kyle Shanahan,Kyle Shanahan,False,match
+TB,2018,Dirk Koetter,Dirk Koetter,False,match
+TEN,2018,Mike Vrabel,Mike Vrabel,False,match
+WAS,2018,Jay Gruden,Jay Gruden,False,match
+ARI,2019,Kliff Kingsbury,Kliff Kingsbury,False,match
+ATL,2019,Dan Quinn,Dan Quinn,False,match
+BAL,2019,John Harbaugh,John Harbaugh,False,match
+BUF,2019,Sean McDermott,Sean McDermott,False,match
+CAR,2019,Ron Rivera,Perry Fewell|Ron Rivera,True,partial (midseason change or extra listing)
+CHI,2019,Matt Nagy,Matt Nagy,False,match
+CIN,2019,Zac Taylor,Zac Taylor,False,match
+CLE,2019,Freddie Kitchens,Freddie Kitchens,False,match
+DAL,2019,Jason Garrett,Jason Garrett,False,match
+DEN,2019,Vic Fangio,Vic Fangio,False,match
+DET,2019,Matt Patricia,Matt Patricia,False,match
+GB,2019,Matt LaFleur,Matt LaFleur,False,match
+HOU,2019,Bill O'Brien,Bill O'Brien,False,match
+IND,2019,Frank Reich,Frank Reich,False,match
+JAX,2019,Doug Marrone,Doug Marrone,False,match
+KC,2019,Andy Reid,Andy Reid,False,match
+LA,2019,Sean McVay,Sean McVay,False,match
+LAC,2019,Anthony Lynn,Anthony Lynn,False,match
+LV,2019,Jon Gruden,Jon Gruden,False,match
+MIA,2019,Brian Flores,Brian Flores,False,match
+MIN,2019,Mike Zimmer,Mike Zimmer,False,match
+NE,2019,Bill Belichick,Bill Belichick,False,match
+NO,2019,Sean Payton,Sean Payton,False,match
+NYG,2019,Pat Shurmur,Pat Shurmur,False,match
+NYJ,2019,Adam Gase,Adam Gase,False,match
+PHI,2019,Doug Pederson,Doug Pederson,False,match
+PIT,2019,Mike Tomlin,Mike Tomlin,False,match
+SEA,2019,Pete Carroll,Pete Carroll,False,match
+SF,2019,Kyle Shanahan,Kyle Shanahan,False,match
+TB,2019,Bruce Arians,Bruce Arians,False,match
+TEN,2019,Mike Vrabel,Mike Vrabel,False,match
+WAS,2019,Bill Callahan|Jay Gruden,Bill Callahan|Jay Gruden,True,match
+ARI,2020,Kliff Kingsbury,Kliff Kingsbury,False,match
+ATL,2020,Dan Quinn|Raheem Morris,Dan Quinn|Raheem Morris,True,match
+BAL,2020,John Harbaugh,John Harbaugh,False,match
+BUF,2020,Sean McDermott,Sean McDermott,False,match
+CAR,2020,Matt Rhule,Matt Rhule,False,match
+CHI,2020,Matt Nagy,Matt Nagy,False,match
+CIN,2020,Zac Taylor,Zac Taylor,False,match
+CLE,2020,Kevin Stefanski,Kevin Stefanski,False,match
+DAL,2020,Mike McCarthy,Mike McCarthy,False,match
+DEN,2020,Vic Fangio,Vic Fangio,False,match
+DET,2020,Darrell Bevell|Matt Patricia,Darrell Bevell,True,partial (midseason change or extra listing)
+GB,2020,Matt LaFleur,Matt LaFleur,False,match
+HOU,2020,Bill O'Brien|Romeo Crennel,Bill O'Brien|Romeo Crennel,True,match
+IND,2020,Frank Reich,Frank Reich,False,match
+JAX,2020,Doug Marrone,Doug Marrone,False,match
+KC,2020,Andy Reid,Andy Reid,False,match
+LA,2020,Sean McVay,Sean McVay,False,match
+LAC,2020,Anthony Lynn,Anthony Lynn,False,match
+LV,2020,Jon Gruden,Jon Gruden,False,match
+MIA,2020,Brian Flores,Brian Flores,False,match
+MIN,2020,Mike Zimmer,Mike Zimmer,False,match
+NE,2020,Bill Belichick,Bill Belichick,False,match
+NO,2020,Sean Payton,Sean Payton,False,match
+NYG,2020,Joe Judge,Joe Judge,False,match
+NYJ,2020,Adam Gase,Adam Gase,False,match
+PHI,2020,Doug Pederson,Doug Pederson,False,match
+PIT,2020,Mike Tomlin,Mike Tomlin,False,match
+SEA,2020,Pete Carroll,Pete Carroll,False,match
+SF,2020,Kyle Shanahan,Kyle Shanahan,False,match
+TB,2020,Bruce Arians,Bruce Arians,False,match
+TEN,2020,Mike Vrabel,Mike Vrabel,False,match
+WAS,2020,Ron Rivera,Ron Rivera,False,match
+ARI,2021,Kliff Kingsbury,Kliff Kingsbury,False,match
+ATL,2021,Arthur Smith,Arthur Smith,False,match
+BAL,2021,John Harbaugh,John Harbaugh,False,match
+BUF,2021,Sean McDermott,Sean McDermott,False,match
+CAR,2021,Matt Rhule,Matt Rhule,False,match
+CHI,2021,Matt Nagy,Matt Nagy,False,match
+CIN,2021,Zac Taylor,Zac Taylor,False,match
+CLE,2021,Kevin Stefanski,Kevin Stefanski|Mike Priefer,True,partial (midseason change or extra listing)
+DAL,2021,Mike McCarthy,Mike McCarthy,False,match
+DEN,2021,Vic Fangio,Vic Fangio,False,match
+DET,2021,Dan Campbell,Dan Campbell,False,match
+GB,2021,Matt LaFleur,Matt LaFleur,False,match
+HOU,2021,David Culley,David Culley,False,match
+IND,2021,Frank Reich,Frank Reich,False,match
+JAX,2021,Darrell Bevell|Urban Meyer,Darrell Bevell|Urban Meyer,True,match
+KC,2021,Andy Reid,Andy Reid,False,match
+LA,2021,Sean McVay,Sean McVay,False,match
+LAC,2021,Brandon Staley,Brandon Staley,False,match
+LV,2021,Jon Gruden|Rich Bisaccia,Rich Bisaccia,True,partial (midseason change or extra listing)
+MIA,2021,Brian Flores,Brian Flores,False,match
+MIN,2021,Mike Zimmer,Mike Zimmer,False,match
+NE,2021,Bill Belichick,Bill Belichick,False,match
+NO,2021,Sean Payton,Sean Payton,False,match
+NYG,2021,Joe Judge,Joe Judge,False,match
+NYJ,2021,Robert Saleh,Robert Saleh,False,match
+PHI,2021,Nick Sirianni,Nick Sirianni,False,match
+PIT,2021,Mike Tomlin,Mike Tomlin,False,match
+SEA,2021,Pete Carroll,Pete Carroll,False,match
+SF,2021,Kyle Shanahan,Kyle Shanahan,False,match
+TB,2021,Bruce Arians,Bruce Arians,False,match
+TEN,2021,Mike Vrabel,Mike Vrabel,False,match
+WAS,2021,Ron Rivera,Ron Rivera,False,match
+ARI,2022,Kliff Kingsbury,Kliff Kingsbury,False,match
+ATL,2022,Arthur Smith,Arthur Smith,False,match
+BAL,2022,John Harbaugh,John Harbaugh,False,match
+BUF,2022,Sean McDermott,Sean McDermott,False,match
+CAR,2022,Matt Rhule|Steve Wilks,Steve Wilks,True,partial (midseason change or extra listing)
+CHI,2022,Matt Eberflus,Matt Eberflus,False,match
+CIN,2022,Zac Taylor,Zac Taylor,False,match
+CLE,2022,Kevin Stefanski,Kevin Stefanski,False,match
+DAL,2022,Mike McCarthy,Mike McCarthy,False,match
+DEN,2022,Jay Rosburg|Nathaniel Hackett,Jerry Rosburg,True,partial (midseason change or extra listing)
+DET,2022,Dan Campbell,Dan Campbell,False,match
+GB,2022,Matt LaFleur,Matt LaFleur,False,match
+HOU,2022,Lovie Smith,Lovie Smith,False,match
+IND,2022,Frank Reich|Jeff Saturday,Jeff Saturday,True,partial (midseason change or extra listing)
+JAX,2022,Doug Pederson,Doug Pederson,False,match
+KC,2022,Andy Reid,Andy Reid,False,match
+LA,2022,Sean McVay,Sean McVay,False,match
+LAC,2022,Brandon Staley,Brandon Staley,False,match
+LV,2022,Josh McDaniels,Josh McDaniels,False,match
+MIA,2022,Mike McDaniel,Mike McDaniel,False,match
+MIN,2022,Kevin O'Connell,Kevin O'Connell,False,match
+NE,2022,Bill Belichick,Bill Belichick,False,match
+NO,2022,Dennis Allen,Dennis Allen,False,match
+NYG,2022,Brian Daboll,Brian Daboll,False,match
+NYJ,2022,Robert Saleh,Robert Saleh,False,match
+PHI,2022,Nick Sirianni,Nick Sirianni,False,match
+PIT,2022,Mike Tomlin,Mike Tomlin,False,match
+SEA,2022,Pete Carroll,Pete Carroll,False,match
+SF,2022,Kyle Shanahan,Kyle Shanahan,False,match
+TB,2022,Todd Bowles,Todd Bowles,False,match
+TEN,2022,Mike Vrabel,Mike Vrabel,False,match
+WAS,2022,Ron Rivera,Ron Rivera,False,match
+ARI,2023,Jonathan Gannon,Jonathan Gannon,False,match
+ATL,2023,Arthur Smith,Arthur Smith,False,match
+BAL,2023,John Harbaugh,John Harbaugh,False,match
+BUF,2023,Sean McDermott,Sean McDermott,False,match
+CAR,2023,Chris Tabor|Frank Reich,Chris Tabor|Frank Reich,True,match
+CHI,2023,Matt Eberflus,Matt Eberflus,False,match
+CIN,2023,Zac Taylor,Zac Taylor,False,match
+CLE,2023,Kevin Stefanski,Kevin Stefanski,False,match
+DAL,2023,Mike McCarthy,Mike McCarthy,False,match
+DEN,2023,Sean Payton,Sean Payton,False,match
+DET,2023,Dan Campbell,Dan Campbell,False,match
+GB,2023,Matt LaFleur,Matt LaFleur,False,match
+HOU,2023,DeMeco Ryans,DeMeco Ryans,False,match
+IND,2023,Shane Steichen,Shane Steichen,False,match
+JAX,2023,Doug Pederson,Doug Pederson,False,match
+KC,2023,Andy Reid,Andy Reid,False,match
+LA,2023,Sean McVay,Sean McVay,False,match
+LAC,2023,Brandon Staley|Giff Smith,Brandon Staley|Giff Smith,True,match
+LV,2023,Antonio Pierce|Josh McDaniels,Antonio Pierce|Josh McDaniels,True,match
+MIA,2023,Mike McDaniel,Mike McDaniel,False,match
+MIN,2023,Kevin O'Connell,Kevin O'Connell,False,match
+NE,2023,Bill Belichick,Bill Belichick,False,match
+NO,2023,Dennis Allen,Dennis Allen,False,match
+NYG,2023,Brian Daboll,Brian Daboll,False,match
+NYJ,2023,Robert Saleh,Robert Saleh,False,match
+PHI,2023,Nick Sirianni,Nick Sirianni,False,match
+PIT,2023,Mike Tomlin,Mike Tomlin,False,match
+SEA,2023,Pete Carroll,Pete Carroll,False,match
+SF,2023,Kyle Shanahan,Kyle Shanahan,False,match
+TB,2023,Todd Bowles,Todd Bowles,False,match
+TEN,2023,Mike Vrabel,Mike Vrabel,False,match
+WAS,2023,Ron Rivera,Ron Rivera,False,match
+ARI,2024,Jonathan Gannon,Jonathan Gannon,False,match
+ATL,2024,Raheem Morris,Raheem Morris,False,match
+BAL,2024,John Harbaugh,John Harbaugh,False,match
+BUF,2024,Sean McDermott,Sean McDermott,False,match
+CAR,2024,Dave Canales,Dave Canales,False,match
+CHI,2024,Matt Eberflus,Matt Eberflus|Thomas Brown,True,partial (midseason change or extra listing)
+CIN,2024,Zac Taylor,Zac Taylor,False,match
+CLE,2024,Kevin Stefanski,Kevin Stefanski,False,match
+DAL,2024,Mike McCarthy,Mike McCarthy,False,match
+DEN,2024,Sean Payton,Sean Payton,False,match
+DET,2024,Dan Campbell,Dan Campbell,False,match
+GB,2024,Matt LaFleur,Matt LaFleur,False,match
+HOU,2024,DeMeco Ryans,DeMeco Ryans,False,match
+IND,2024,Shane Steichen,Shane Steichen,False,match
+JAX,2024,Doug Pederson,Doug Pederson,False,match
+KC,2024,Andy Reid,Andy Reid,False,match
+LA,2024,Sean McVay,Sean McVay,False,match
+LAC,2024,Jim Harbaugh,Jim Harbaugh,False,match
+LV,2024,Antonio Pierce,Antonio Pierce,False,match
+MIA,2024,Mike McDaniel,Mike McDaniel,False,match
+MIN,2024,Kevin O'Connell,Kevin O'Connell,False,match
+NE,2024,Jerod Mayo,Jerod Mayo,False,match
+NO,2024,Dennis Allen,Darren Rizzi|Dennis Allen,True,partial (midseason change or extra listing)
+NYG,2024,Brian Daboll,Brian Daboll,False,match
+NYJ,2024,Robert Saleh,Jeff Ulbrich|Robert Saleh,True,partial (midseason change or extra listing)
+PHI,2024,Nick Sirianni,Nick Sirianni,False,match
+PIT,2024,Mike Tomlin,Mike Tomlin,False,match
+SEA,2024,Mike Macdonald,Mike Macdonald,False,match
+SF,2024,Kyle Shanahan,Kyle Shanahan,False,match
+TB,2024,Todd Bowles,Todd Bowles,False,match
+TEN,2024,Brian Callahan,Brian Callahan,False,match
+WAS,2024,Dan Quinn,Dan Quinn,False,match
+ARI,2025,Jonathan Gannon,Jonathan Gannon,False,match
+ATL,2025,Raheem Morris,Raheem Morris,False,match
+BAL,2025,John Harbaugh,John Harbaugh,False,match
+BUF,2025,Sean McDermott,Sean McDermott,False,match
+CAR,2025,Dave Canales,Dave Canales,False,match
+CHI,2025,Ben Johnson,Ben Johnson,False,match
+CIN,2025,Zac Taylor,Zac Taylor,False,match
+CLE,2025,Kevin Stefanski,Kevin Stefanski,False,match
+DAL,2025,Brian Schottenheimer,Brian Schottenheimer,False,match
+DEN,2025,Sean Payton,Sean Payton,False,match
+DET,2025,Dan Campbell,Dan Campbell,False,match
+GB,2025,Matt LaFleur,Matt LaFleur,False,match
+HOU,2025,DeMeco Ryans,DeMeco Ryans,False,match
+IND,2025,Shane Steichen,Shane Steichen,False,match
+JAX,2025,Liam Coen,Liam Coen,False,match
+KC,2025,Andy Reid,Andy Reid,False,match
+LA,2025,Sean McVay,Sean McVay,False,match
+LAC,2025,Jim Harbaugh,Jim Harbaugh,False,match
+LV,2025,Pete Carroll,Pete Carroll,False,match
+MIA,2025,Mike McDaniel,Mike McDaniel,False,match
+MIN,2025,Kevin O'Connell,Kevin O'Connell,False,match
+NE,2025,Mike Vrabel,Mike Vrabel,False,match
+NO,2025,Kellen Moore,Kellen Moore,False,match
+NYG,2025,Brian Daboll,Brian Daboll|Mike Kafka,True,partial (midseason change or extra listing)
+NYJ,2025,Aaron Glenn,Aaron Glenn,False,match
+PHI,2025,Nick Sirianni,Nick Sirianni,False,match
+PIT,2025,Mike Tomlin,Mike Tomlin,False,match
+SEA,2025,Mike Macdonald,Mike Macdonald,False,match
+SF,2025,Kyle Shanahan,Kyle Shanahan,False,match
+TB,2025,Todd Bowles,Todd Bowles,False,match
+TEN,2025,Brian Callahan,Brian Callahan|Mike McCoy,True,partial (midseason change or extra listing)
+WAS,2025,Dan Quinn,Dan Quinn,False,match
+ARI,2026,Mike LaFleur,Mike LaFleur,False,match
+ATL,2026,Kevin Stefanski,Kevin Stefanski,False,match
+BAL,2026,Jesse Minter,Jesse Minter,False,match
+BUF,2026,Joe Brady,Joe Brady,False,match
+CAR,2026,Dave Canales,Dave Canales,False,match
+CHI,2026,Ben Johnson,Ben Johnson,False,match
+CIN,2026,Zac Taylor,Zac Taylor,False,match
+CLE,2026,Todd Monken,Todd Monken,False,match
+DAL,2026,Brian Schottenheimer,Brian Schottenheimer,False,match
+DEN,2026,Sean Payton,Sean Payton,False,match
+DET,2026,Dan Campbell,Dan Campbell,False,match
+GB,2026,Matt LaFleur,Matt LaFleur,False,match
+HOU,2026,DeMeco Ryans,DeMeco Ryans,False,match
+IND,2026,Shane Steichen,Shane Steichen,False,match
+JAX,2026,Liam Coen,Liam Coen,False,match
+KC,2026,Andy Reid,Andy Reid,False,match
+LA,2026,Sean McVay,Sean McVay,False,match
+LAC,2026,Jim Harbaugh,Jim Harbaugh,False,match
+LV,2026,Klint Kubiak,Klint Kubiak,False,match
+MIA,2026,Jeff Hafley,Jeff Hafley,False,match
+MIN,2026,Kevin O'Connell,Kevin O'Connell,False,match
+NE,2026,Mike Vrabel,Mike Vrabel,False,match
+NO,2026,Kellen Moore,Kellen Moore,False,match
+NYG,2026,John Harbaugh,John Harbaugh,False,match
+NYJ,2026,Aaron Glenn,Aaron Glenn,False,match
+PHI,2026,Nick Sirianni,Nick Sirianni,False,match
+PIT,2026,Mike McCarthy,Mike McCarthy,False,match
+SEA,2026,Mike Macdonald,Mike Macdonald,False,match
+SF,2026,Kyle Shanahan,Kyle Shanahan,False,match
+TB,2026,Todd Bowles,Todd Bowles,False,match
+TEN,2026,Robert Saleh,Robert Saleh,False,match
+WAS,2026,Dan Quinn,Dan Quinn,False,match

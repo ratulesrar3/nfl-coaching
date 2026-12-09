@@ -1,0 +1,1017 @@
+title,section,n,roles_str
+Head coach,head,778,HC:lead
+Wide receivers,offense,762,WR:lead
+Defensive coordinator,defense,749,DC:lead
+Running backs,offense,747,RB:lead
+Defensive line,defense,745,DL:lead
+Tight ends,offense,744,TE:lead
+Offensive line,offense,698,OL:lead
+Offensive coordinator,offense,686,OC:lead
+Quarterbacks,offense,674,QB:lead
+Linebackers,defense,658,LB:lead
+Special teams coordinator,special_teams,545,STC:lead
+Assistant offensive line,offense,513,OL:asst
+Offensive assistant,offense,487,OFF_ASST:asst
+Assistant special teams,special_teams,472,ST_ASST:asst
+Defensive backs,defense,443,DB:lead
+Defensive assistant,defense,414,DEF_ASST:asst
+Defensive quality control,defense,408,DEF_ASST:asst
+Offensive quality control,offense,389,OFF_ASST:asst
+Assistant defensive line,defense,230,DL:asst
+Special teams,special_teams,212,STC:lead
+Secondary,defense,203,DB:lead
+Assistant defensive backs,defense,189,DB:asst
+Outside linebackers,defense,172,OLB:lead
+Safeties,defense,131,S:lead
+Inside linebackers,defense,124,ILB:lead
+Assistant wide receivers,offense,109,WR:asst
+Assistant linebackers,defense,98,LB:asst
+Senior defensive assistant,defense,92,DEF_ASST:asst
+Senior offensive assistant,offense,90,OFF_ASST:asst
+Assistant quarterbacks,offense,86,QB:asst
+Special teams assistant,special_teams,83,ST_ASST:asst
+Assistant secondary,defense,82,DB:asst
+Cornerbacks,defense,81,CB:lead
+Assistant to the head coach,head,80,SUPPORT:asst
+Assistant head coach/offensive line,head,63,AHC:lead; OL:lead
+Offensive assistant/quality control,offense,60,OFF_ASST:asst
+Defensive assistant/quality control,defense,51,DEF_ASST:asst
+Assistant head coach/special teams coordinator,head,48,AHC:lead; STC:lead
+Assistant head coach,head,46,AHC:lead
+Offensive coordinator/quarterbacks,offense,44,OC:lead; QB:lead
+Assistant head coach/running backs,head,37,AHC:lead; RB:lead
+Passing game coordinator,offense,34,PGC_O:lead
+Assistant head coach/defensive line,head,32,AHC:lead; DL:lead
+Coaching assistant,offense,32,OFF_ASST:asst
+Assistant head coach/linebackers,head,31,AHC:lead; LB:lead
+Coaching assistant,defense,29,DEF_ASST:asst
+Special teams quality control,special_teams,28,ST_ASST:asst
+Pass game coordinator,offense,27,PGC_O:lead
+Offensive coordinator/offensive line,offense,27,OC:lead; OL:lead
+Assistant special teams coordinator,special_teams,26,ST_ASST:asst
+Secondary/safeties,defense,25,DB:lead; S:lead
+Pass rush specialist,defense,25,PASS_RUSH:asst
+Assistant head coach/defensive coordinator,head,25,AHC:lead; DC:lead
+Coaching assistant,special_teams,24,ST_ASST:asst
+Offensive assistant/quarterbacks,offense,23,OFF_ASST:asst; QB:asst_generic
+Run game coordinator/offensive line,offense,22,RGC_O:lead; OL:lead
+Assistant head coach/offensive coordinator,head,22,AHC:lead; OC:lead
+Offensive line/run game coordinator,offense,21,OL:lead; RGC_O:lead
+Assistant tight ends,offense,21,TE:asst
+Assistant head coach/tight ends,head,20,AHC:lead; TE:lead
+Secondary/cornerbacks,defense,20,DB:lead; CB:lead
+Assistant head coach/offense,head,18,AHC:lead
+Pass game specialist,offense,18,PGC_O:lead
+Assistant head coach/secondary,head,17,AHC:lead; DB:lead
+Defensive backs/secondary,defense,17,DB:lead
+Quality control/defense,defense,16,DEF_ASST:asst
+Assistant running backs,offense,16,RB:asst
+Defensive quality control/assistant linebackers,defense,16,DEF_ASST:asst; LB:asst
+Defensive assistant/linebackers,defense,16,DEF_ASST:asst; LB:asst_generic
+Executive vice president/head coach,head,16,HC:lead
+Passing game coordinator/defensive backs,defense,16,PGC_D:lead; DB:lead
+Statistical analysis coordinator,offense,15,OFF_ASST:asst
+Assistant head coach/wide receivers,head,15,AHC:lead; WR:lead
+Run game coordinator,offense,15,RGC_O:lead
+Defensive Backs,defense,14,DB:lead
+Run game coordinator/running backs,offense,14,RGC_O:lead; RB:lead
+Run game coordinator/defensive line,defense,14,RGC_D:lead; DL:lead
+Tight ends/assistant offensive line,offense,14,TE:lead; OL:asst
+Defensive assistant/defensive line,defense,13,DEF_ASST:asst; DL:asst_generic
+Quality control/offense,offense,13,OFF_ASST:asst
+Offensive line assistant,offense,13,OL:asst
+Executive vice president of football operations/head coach,head,13,HC:lead
+Assistant head coach/defense,head,12,AHC:lead
+Assistant head coach/inside linebackers,head,12,AHC:lead; ILB:lead
+Quarterbacks/passing game coordinator,offense,12,QB:lead; PGC_O:lead
+Kicking consultant,special_teams,12,K:asst
+Quality control,offense,12,OFF_ASST:asst
+Defensive passing game coordinator,defense,11,PGC_D:lead
+Offensive consultant,offense,11,OFF_ASST:asst
+Quality control,defense,11,DEF_ASST:asst
+Assistant head coach/quarterbacks,head,11,AHC:lead; QB:lead
+Offensive coordinator/running backs,offense,11,OC:lead; RB:lead
+Assistant offensive line/tight ends,offense,11,OL:asst; TE:lead
+Assistant head coach/defensive backs,head,11,AHC:lead; DB:lead
+Defensive coordinator/defensive line,defense,11,DC:lead; DL:lead
+Defensive backs/cornerbacks,defense,11,DB:lead; CB:lead
+Defensive line/run game coordinator,defense,11,DL:lead; RGC_D:lead
+Passing game coordinator/quarterbacks,offense,11,PGC_O:lead; QB:lead
+Defensive coaching assistant,defense,10,DEF_ASST:asst
+Assistant to the head coach,special_teams,10,SUPPORT:asst
+Head Coach,head,10,HC:lead
+Senior defensive assistant/secondary,defense,10,DEF_ASST:asst; DB:asst_generic
+Linebackers/run game coordinator,defense,10,LB:lead; RGC_D:lead
+Special assistant to the head coach,head,10,SUPPORT:asst
+Coaching intern,offense,10,OFF_ASST:asst
+Executive assistant to the head coach,front_office,9,SUPPORT:asst
+Defensive assistant/secondary,defense,9,DEF_ASST:asst; DB:asst_generic
+Defensive backs/safeties,defense,9,DB:lead; S:lead
+Defensive pass game coordinator,defense,9,PGC_D:lead
+Pass game coordinator/secondary,defense,9,PGC_D:lead; DB:lead
+Assistant to head coach,head,9,SUPPORT:asst
+Interim head coach,head,9,HC:lead
+Head coach/executive vice president of football operations,head,9,HC:lead
+Offensive quality control/assistant quarterbacks,offense,9,OFF_ASST:asst; QB:asst
+Associate head coach/special teams coordinator,special_teams,9,AHC:lead; STC:lead
+Defensive Line,defense,9,DL:lead
+Special teams coordinator,defense,9,STC:lead
+Passing game coordinator,defense,8,PGC_D:lead
+Passing game coordinator/wide receivers,offense,8,PGC_O:lead; WR:lead
+Secondary (Safeties),defense,8,DB:lead; S:lead
+Defensive/special teams assistant,defense,8,ST_ASST:asst
+Defensive run game coordinator,defense,8,RGC_D:lead
+Secondary (Cornerbacks),defense,8,DB:lead; CB:lead
+Defensive assistant/outside linebackers,defense,8,DEF_ASST:asst; OLB:asst_generic
+Defensive nickel package,defense,8,NICKEL:lead
+Defensive line coach,defense,8,DL:lead
+Defensive backs/passing game coordinator,defense,8,DB:lead; PGC_D:lead
+Defensive assistant/defensive backs,defense,8,DEF_ASST:asst; DB:asst_generic
+Quality control,special_teams,8,ST_ASST:asst
+Assistant special teams coach,special_teams,8,ST_ASST:asst
+Interim offensive coordinator/quarterbacks,offense,8,OC:lead; QB:lead
+Tight Ends,offense,8,TE:lead
+Defensive Coordinator,defense,8,DC:lead
+Director of football/head coach administration,front_office,7,SUPPORT:asst
+Pass game coordinator/wide receivers,offense,7,PGC_O:lead; WR:lead
+Associate head coach,head,7,AHC:lead
+Receivers,offense,7,WR:lead
+Assistant head coach/defensive coordinator,defense,7,AHC:lead; DC:lead
+Offensive quality control/wide receivers,offense,7,OFF_ASST:asst; WR:asst_generic
+Defensive Backs (Secondary),defense,7,DB:lead
+Offensive quality control/assistant wide receivers,offense,7,OFF_ASST:asst; WR:asst
+Offensive coaching assistant,offense,7,OFF_ASST:asst
+Offensive Line,offense,7,OL:lead
+Offensive Coordinator,offense,7,OC:lead
+Defensive backs/pass game coordinator,defense,7,DB:lead; PGC_D:lead
+Defensive ends,defense,7,DE:lead
+Senior defensive assistant/outside linebackers,defense,7,DEF_ASST:asst; OLB:asst_generic
+Assistant defensive backs/safeties,defense,7,DB:asst; S:lead
+Special Teams Coordinator,special_teams,7,STC:lead
+Offensive assistant/wide receivers,offense,6,OFF_ASST:asst; WR:asst_generic
+Assistant strength and conditioning,special_teams,6,ST_ASST:asst
+Offensive quality control/assistant offensive line,offense,6,OFF_ASST:asst; OL:asst
+Assistant head coach/run game coordinator,head,6,AHC:lead; RGC_O:lead
+Offensive assistant/assistant offensive line,offense,6,OFF_ASST:asst; OL:asst
+Defensive quality control/linebackers,defense,6,DEF_ASST:asst; LB:asst_generic
+Assistant head coach/pass game coordinator,head,6,AHC:lead; PGC_O:lead
+Pass game coordinator/quarterbacks,offense,6,PGC_O:lead; QB:lead
+Quarterbacks/wide receivers,offense,6,QB:lead; WR:lead
+Associate head coach/running backs,head,6,AHC:lead; RB:lead
+Senior assistant/wide receivers,offense,6,OFF_ASST:asst; WR:asst_generic
+Senior offensive assistant/wide receivers,offense,6,OFF_ASST:asst; WR:asst_generic
+Wide Receivers,offense,6,WR:lead
+Coaching Assistant,special_teams,6,ST_ASST:asst
+Pass game coordinator,defense,6,PGC_D:lead
+Tight ends/assistant special teams,offense,6,TE:asst_generic; ST_ASST:asst
+Defensive Assistant,defense,6,DEF_ASST:asst
+Assistant offensive line/quality control,offense,6,OL:asst; OFF_ASST:asst
+Offensive analyst,offense,6,OFF_ASST:asst
+Assistant special teams,defense,6,ST_ASST:asst
+Offensive assistant/assistant quarterbacks,offense,6,OFF_ASST:asst; QB:asst
+Running Backs,offense,6,RB:lead
+Chief of staff,special_teams,6,ST_ASST:asst
+Defensive analyst,defense,6,DEF_ASST:asst
+Defensive tackles,defense,6,DT:lead
+Defensive assistant/assistant linebackers,defense,6,DEF_ASST:asst; LB:asst
+Defensive coordinator/linebackers,defense,6,DC:lead; LB:lead
+Assistant defensive line/pass rush specialist,defense,5,DL:asst; PASS_RUSH:asst
+Administrative assistant,special_teams,5,ST_ASST:asst
+Special assistant to the defense,defense,5,DEF_ASST:asst
+Senior offensive assistant/running backs,offense,5,OFF_ASST:asst; RB:asst_generic
+Senior assistant to the head coach,head,5,SUPPORT:asst
+Defensive ends/outside linebackers,defense,5,DE:lead; OLB:lead
+Defensive pass game coordinator/defensive backs,defense,5,PGC_D:lead; DB:lead
+Quality control/special teams,special_teams,5,ST_ASST:asst; STC:lead
+Running game coordinator/running backs,offense,5,RGC_O:lead; RB:lead
+Defensive quality control/defensive line,defense,5,DEF_ASST:asst; DL:asst_generic
+Assistant special teams/offensive assistant,special_teams,5,ST_ASST:asst; OFF_ASST:asst
+Assistant head coach/special teams coordinator,special_teams,5,AHC:lead; STC:lead
+Assistant special teams/defensive quality control,special_teams,5,ST_ASST:asst; DEF_ASST:asst
+Interim head coach/offensive coordinator,head,5,HC:lead; OC:lead
+Passing game specialist,offense,5,PGC_O:lead
+Pass game specialist/game management,offense,5,PGC_O:lead; OFF_ASST:asst
+Offensive quality control/tight ends,offense,5,OFF_ASST:asst; TE:asst_generic
+Assistant outside linebackers,defense,5,OLB:asst
+Pass game analyst/assistant quarterbacks,offense,5,PGC_O:lead; QB:asst
+Tight ends/passing game coordinator,offense,5,TE:lead; PGC_O:lead
+Defensive assistant/assistant defensive backs,defense,5,DEF_ASST:asst; DB:asst
+Assistant to head coach/pro personnel,front_office,5,SUPPORT:asst
+Passing game coordinator/cornerbacks,defense,5,PGC_D:lead; CB:lead
+Assistant special teams/assistant linebackers,special_teams,5,ST_ASST:asst; LB:asst
+Defensive quality control/assistant defensive line,defense,5,DEF_ASST:asst; DL:asst
+Game management coordinator,special_teams,5,ST_ASST:asst
+Football analyst,special_teams,5,ST_ASST:asst
+Quarterbacks/pass game coordinator,offense,5,QB:lead; PGC_O:lead
+Run game coordinator/tight ends,offense,5,RGC_O:lead; TE:lead
+Pass rush consultant,defense,5,PASS_RUSH:asst
+Assistant tight ends/assistant special teams,offense,5,TE:asst; ST_ASST:asst
+Senior coaching assistant,defense,4,DEF_ASST:asst
+Wide receivers/offensive passing game coordinator,offense,4,WR:lead; PGC_O:lead
+Special teams Coordinator,special_teams,4,STC:lead
+Senior defensive assistant/cornerbacks,defense,4,DEF_ASST:asst; CB:asst_generic
+Senior defensive analyst,defense,4,DEF_ASST:asst
+Offensive assistant/offensive line,offense,4,OFF_ASST:asst; OL:asst_generic
+Tight ends/run game coordinator,offense,4,TE:lead; RGC_O:lead
+Bill Willis diversity coaching fellow,offense,4,OFF_ASST:asst
+Squad development,defense,4,DEF_ASST:asst
+Defense quality control,defense,4,DEF_ASST:asst
+Senior analyst,defense,4,DEF_ASST:asst
+Senior assistant,offense,4,OFF_ASST:asst
+Defensive assistant/assistant defensive line,defense,4,DEF_ASST:asst; DL:asst
+Defensive Quality Control,defense,4,DEF_ASST:asst
+Pass game coordinator/defensive backs,defense,4,PGC_D:lead; DB:lead
+Strength and conditioning,defense,4,
+Assistant special teams coordinator/assistant strength and conditioning,special_teams,4,ST_ASST:asst
+Assistant special teams/kickers,special_teams,4,ST_ASST:asst; K:asst
+Offensive assistant/special teams,offense,4,OFF_ASST:asst; STC:lead
+Offensive quality control/offensive line,offense,4,OFF_ASST:asst; OL:asst_generic
+Assistant quarterbacks/game management,offense,4,QB:asst; OFF_ASST:asst
+Assistant linebackers/quality control,defense,4,LB:asst; DEF_ASST:asst
+Assistant head coach/run game coordinator/offensive line,head,4,AHC:lead; RGC_O:lead; OL:lead
+Assistant head coach/special teams,special_teams,4,AHC:lead; STC:lead
+Quality control/analytics,special_teams,4,ST_ASST:asst
+NFL coaching fellowship/defense,defense,4,DEF_ASST:asst
+Interim head coach/special teams coordinator,head,4,HC:lead; STC:lead
+Interim offensive coordinator,offense,4,OC:lead
+Interim head coach/defensive coordinator,defense,4,HC:lead; DC:lead
+Interim head coach/defensive coordinator,head,4,HC:lead; DC:lead
+Kicking,special_teams,4,K:asst
+Pass rush,defense,4,PASS_RUSH:asst
+Head coach/vice president of football operations,head,4,HC:lead
+Head coach's assistant,head,4,SUPPORT:asst
+Assistant to the head coach/football operations,head,4,SUPPORT:asst
+Head coach/defensive coordinator,head,4,HC:lead; DC:lead
+Assistant to the head coach/offensive assistant,offense,4,SUPPORT:asst; OFF_ASST:asst
+Assistant to the Head Coach,head,4,SUPPORT:asst
+Safeties and nickel backs,defense,4,S:lead; NICKEL:lead
+Defensive tackle,defense,4,DT:lead
+Defensive staff assistant,defense,4,DEF_ASST:asst
+Associate head coach/special teams coordinator,head,4,AHC:lead; STC:lead
+Quarterbacks/interim offensive coordinator,offense,4,QB:lead; OC:lead
+Run game specialist,offense,4,RGC_O:lead
+Quality control/offensive line,offense,4,OFF_ASST:asst; OL:asst_generic
+Quarterbacks/passing game,offense,4,QB:lead; PGC_O:lead
+Assistant wide receivers/game management,offense,4,WR:asst; OFF_ASST:asst
+Defensive assistant/special projects,defense,4,DEF_ASST:asst
+Defensive assistant/pass rush specialist,defense,4,DEF_ASST:asst; PASS_RUSH:asst
+Special teams/defensive assistant,special_teams,4,STC:lead; DEF_ASST:asst
+Specialists,special_teams,4,K:asst
+Area Scout,head,4,
+Assistant Defensive Backs,defense,4,DB:asst
+Assistant Defensive Backs (Safeties),defense,4,DB:asst; S:lead
+Special teams/quality control,special_teams,3,STC:lead; ST_ASST:asst
+Video/analytics,special_teams,3,ST_ASST:asst
+Special teams quality control/game management specialist,special_teams,3,ST_ASST:asst; K:asst
+Wide receivers/passing game coordinator,offense,3,WR:lead; PGC_O:lead
+Senior defensive assistant/defensive line,defense,3,DEF_ASST:asst; DL:asst_generic
+Assistant defensive line/outside linebackers,defense,3,DL:asst; OLB:lead
+Baltimore Ravens coaching fellowship,special_teams,3,ST_ASST:asst
+Special Teams,special_teams,3,STC:lead
+Wide receivers/kick returners,offense,3,WR:lead; K:asst
+Assistant defensive backs (secondary),defense,3,DB:asst; DB:lead
+Assistant defensive backs/director of squad development,defense,3,DB:asst; DEF_ASST:asst
+Senior defensive assistant/linebackers,defense,3,DEF_ASST:asst; LB:asst_generic
+Senior assistant,defense,3,DEF_ASST:asst
+Secondary/corners,defense,3,DB:lead; CB:lead
+Senior coaching assistant,special_teams,3,ST_ASST:asst
+Senior special teams assistant,special_teams,3,ST_ASST:asst
+Coaches’ Assistant,head,3,SUPPORT:asst
+Defensive assistant/safeties,defense,3,DEF_ASST:asst; S:asst_generic
+Defensive backs/pass game specialist,defense,3,DB:lead; PGC_D:lead
+Assistant head coach/strength and conditioning,special_teams,3,AHC:lead
+Defensive backs (secondary),defense,3,DB:lead
+Quality control/analytics,offense,3,OFF_ASST:asst
+Quality control/assistant linebackers,defense,3,DEF_ASST:asst; LB:asst
+Quality control/offensive assistant,offense,3,OFF_ASST:asst
+Quality control/analytics,defense,3,DEF_ASST:asst
+Quality control-offense,offense,3,OFF_ASST:asst
+Pass game specialist/game management coordinator,offense,3,PGC_O:lead; OFF_ASST:asst
+Assistant wide receivers/quality control,offense,3,WR:asst; OFF_ASST:asst
+Run game coordinator/outside linebackers,defense,3,RGC_D:lead; OLB:lead
+Assistant head coach / offensive line,head,3,AHC:lead; OL:lead
+Assistant inside linebackers,defense,3,ILB:asst
+Assistant head coach/strength and conditioning,strength,3,AHC:lead
+Quality Control / Offensive Assistant,offense,3,OFF_ASST:asst
+Senior assistant,special_teams,3,ST_ASST:asst
+Run game specialist/outside linebackers,defense,3,RGC_D:lead; OLB:lead
+Running game coordinator,offense,3,RGC_O:lead
+Offensive passing game specialist,offense,3,PGC_O:lead
+Assistant strength and conditioning,defense,3,DEF_ASST:asst
+Assistant special teams/assistant defensive backs,special_teams,3,ST_ASST:asst; DB:asst
+Assistant special teams/assistant running backs,special_teams,3,ST_ASST:asst; RB:asst
+Offensive assistant/assistant wide receivers,offense,3,OFF_ASST:asst; WR:asst
+Offensive Assistant,offense,3,OFF_ASST:asst
+Offensive assistant/fellowship,offense,3,OFF_ASST:asst
+Offensive assistant/special teams assistant,offense,3,OFF_ASST:asst; ST_ASST:asst
+Defensive front assistant,defense,3,DL:asst
+Assistant offensive line/tight ends/run game,offense,3,OL:asst; TE:lead; RGC_O:lead
+Offensive assistant/research & analysis,offense,3,OFF_ASST:asst
+Offensive quality control/assistant running backs,offense,3,OFF_ASST:asst; RB:asst
+Defensive assistant/nickels,defense,3,DEF_ASST:asst
+Associate head coach/offense,head,3,AHC:lead
+Defensive nickel package/cornerbacks,defense,3,NICKEL:lead; CB:lead
+Interim head coach/assistant head coach/offensive line,head,3,HC:lead; AHC:lead; OL:lead
+Assistant special teams/administrative assistant to the head coach,special_teams,3,ST_ASST:asst; SUPPORT:asst
+Game management,special_teams,3,ST_ASST:asst
+Head coach and General Manager,head,3,HC:lead
+Assistant to the head coach/special projects,head,3,SUPPORT:asst
+Interim special teams coordinator,special_teams,3,STC:lead
+Defensive/special teams assistant,special_teams,3,ST_ASST:asst
+Special projects,defense,3,DEF_ASST:asst
+Assistant defensive line/defensive assistant,defense,3,DL:asst; DEF_ASST:asst
+Executive vice president/general manager/head coach,head,3,HC:lead
+Football operations assistant,head,3,SUPPORT:asst
+Nickel,defense,3,NICKEL:lead
+Executive assistant to the Head Coach,front_office,3,SUPPORT:asst
+Director of research and analysis,special_teams,3,ST_ASST:asst
+Offensive line/running game,offense,3,OL:lead; RGC_O:lead
+Offensive line/offensive run game coordinator,offense,3,OL:lead; RGC_O:lead
+Offensive pass game coordinator,offense,3,PGC_O:lead
+Special teams assistant/assistant strength and conditioning,special_teams,3,ST_ASST:asst
+Tight ends/offensive line,offense,3,TE:lead; OL:lead
+Head strength and conditioning,special_teams,3,SUPPORT:asst
+Assistant to the head coach/defensive assistant,defense,3,SUPPORT:asst; DEF_ASST:asst
+Assistant to the head coach/administrator of coaching operations,front_office,3,SUPPORT:asst
+Special projects/spread game analysts,offense,3,OFF_ASST:asst
+Assistant Head Coach/Offensive Line,head,3,AHC:lead; OL:lead
+Senior assistant,head,2,SUPPORT:asst
+Special assistant to the head coach,front_office,2,SUPPORT:asst
+Consultant,offense,2,OFF_ASST:asst
+Assistant defensive coordinator/linebackers,defense,2,DC:asst; LB:lead
+Coaching operations manager/football analytics,special_teams,2,ST_ASST:asst
+Coaching operations assistant,special_teams,2,ST_ASST:asst
+Defensive Backs (Corners),defense,2,DB:lead; CB:lead
+Co-defensive coordinator/linebackers,defense,2,DC:lead; LB:lead
+Co-defensive coordinator/defensive line,defense,2,DC:lead; DL:lead
+Chief of staff/football,special_teams,2,ST_ASST:asst
+Cornerbacks/pass game specialist,defense,2,CB:lead; PGC_D:lead
+Coaches administrative assistant,head,2,SUPPORT:asst
+Senior manager of coaching operations,special_teams,2,ST_ASST:asst
+Assistant defensive backs/defensive quality control,defense,2,DB:asst; DEF_ASST:asst
+Assistant defensive backs/special teams assistant,defense,2,DB:asst; ST_ASST:asst
+Special assistant to the head coach/linebackers,head,2,SUPPORT:asst; LB:lead
+Special assistant to the head coach/defensive backs/secondary,head,2,SUPPORT:asst; DB:lead
+Assistant defensive backs/nickels,defense,2,DB:asst
+Associate head coach/wide receivers,head,2,AHC:lead; WR:lead
+Asst. offensive line,offense,2,OL:asst
+Assistant defensive line/quality control,defense,2,DL:asst; DEF_ASST:asst
+Assistant defensive backs/secondary,defense,2,DB:asst; DB:lead
+Wide receivers/pass game coordinator,offense,2,WR:lead; PGC_O:lead
+Bill Bidwell coaching fellow,offense,2,OFF_ASST:asst
+Special assistant to the Head coach,head,2,SUPPORT:asst
+WCF minority coaching assistant/defensive quality control,defense,2,DEF_ASST:asst
+Video Assistant,special_teams,2,ST_ASST:asst
+Administrative assistant to the head coach,head,2,SUPPORT:asst
+WCF minority fellowship,offense,2,OFF_ASST:asst
+Administrative coordinator/coaching assistant,special_teams,2,ST_ASST:asst
+Special Teams coordinator,special_teams,2,STC:lead
+Special Teams Assistant/Def. Quality Control,special_teams,2,ST_ASST:asst
+Special Teams Assistant,special_teams,2,ST_ASST:asst
+Assistant Wide receivers,offense,2,WR:asst
+Specialist,special_teams,2,K:asst
+Assistant Defensive Backs / Secondary,defense,2,DB:asst; DB:lead
+Specials teams assistant,special_teams,2,ST_ASST:asst
+Assistant Tight Ends Coach,offense,2,TE:asst
+Assistant wide receivers/special teams,offense,2,WR:asst; STC:lead
+Defensive Passing Game Coordinator,defense,2,PGC_D:lead
+Assistant wide receivers/offensive assistant,offense,2,WR:asst; OFF_ASST:asst
+Associate head coach / wide receivers,head,2,AHC:lead; WR:lead
+Defensive intern,defense,2,DEF_ASST:asst
+Assistant wide receivers/offensive quality control,offense,2,WR:asst; OFF_ASST:asst
+Outside linebackers/pass rush specialist,defense,2,OLB:lead; PASS_RUSH:asst
+Passing game specialist/game management,offense,2,PGC_O:lead; OFF_ASST:asst
+Quality Control,offense,2,OFF_ASST:asst
+Assistant linebackers coach,defense,2,LB:asst
+Chief of staff,head,2,SUPPORT:asst
+Bill Walsh Diversity Coaching Fellowship,head,2,SUPPORT:asst
+Assistant head coach-defense/linebackers,head,2,AHC:lead; LB:lead
+Assistant head coach-defense,head,2,AHC:lead
+Assistant head coach/passing game coordinator/wide receivers,head,2,AHC:lead; PGC_O:lead; WR:lead
+Assistant head coach / running backs,head,2,AHC:lead; RB:lead
+Defensive assistant/defensive ends,defense,2,DEF_ASST:asst; DE:asst_generic
+Defensive backs/squad development,defense,2,DB:asst_generic; DEF_ASST:asst
+Defensive backfield,defense,2,RB:lead
+Co-offensive coordinator,offense,2,OC:lead
+Defensive backs/nickels,defense,2,DB:lead
+Senior special teams,special_teams,2,STC:lead
+Secondary/pass game coordinator,defense,2,DB:lead; PGC_D:lead
+Senior offensive consultant,offense,2,OFF_ASST:asst
+Running backs/run game coordinator,offense,2,RB:lead; RGC_O:lead
+Assistant head coach/Run game coordinator,head,2,AHC:lead; RGC_O:lead
+Senior assistant/running backs,offense,2,OFF_ASST:asst; RB:asst_generic
+Assistant head coach/offense/wide receivers,head,2,AHC:lead; WR:lead
+Senior assistant/offensive line,offense,2,OFF_ASST:asst; OL:asst_generic
+Running backs/assistant special teams,offense,2,RB:asst_generic; ST_ASST:asst
+Secondary (safeties),defense,2,DB:lead; S:lead
+Defensive assistant/cornerbacks,defense,2,DEF_ASST:asst; CB:asst_generic
+Co-offensive line,offense,2,OL:lead
+Coaching intern,defense,2,DEF_ASST:asst
+Senior offensive assistant/pass game specialist,offense,2,OFF_ASST:asst; PGC_O:lead
+Secondary assistant,defense,2,DB:asst
+Senior assistant/defensive line,defense,2,DEF_ASST:asst; DL:asst_generic
+Senior assistant special teams,special_teams,2,ST_ASST:asst
+Senior Defensive Assistant / Special Projects Coach,defense,2,DEF_ASST:asst
+Defensive quality control/coaches' assistant,defense,2,DEF_ASST:asst
+Assistant secondary/Defensive quality control,defense,2,DB:asst; DEF_ASST:asst
+Offensive quality control/quarterbacks,offense,2,OFF_ASST:asst; QB:asst_generic
+Offensive assistant/tight ends,offense,2,OFF_ASST:asst; TE:asst_generic
+Offensive coaching associate,offense,2,OFF_ASST:asst
+Associate head coach/passing game coordinator,head,2,AHC:lead; PGC_O:lead
+Defensive quality control/assistant secondary,defense,2,DEF_ASST:asst; DB:asst
+Defensive passing game coordinator/secondary,defense,2,PGC_D:lead; DB:lead
+Offensive assistant/special assistant,offense,2,OFF_ASST:asst
+Defensive passing game coordinator/defensive backs,defense,2,PGC_D:lead; DB:lead
+Defensive pass game specialist/secondary,defense,2,PGC_D:lead; DB:lead
+Defensive pass game coordinator/secondary,defense,2,PGC_D:lead; DB:lead
+Assistant offensive coordinator/assistant quarterbacks,offense,2,OC:asst; QB:asst
+Offensive quality control/defense special projects,offense,2,OFF_ASST:asst; DEF_ASST:asst
+Offensive quality control/assistant to the head coach,offense,2,OFF_ASST:asst; SUPPORT:asst
+Defensive Backs (Safeties),defense,2,DB:lead; S:lead
+Defensive assistant/nickelbacks,defense,2,DEF_ASST:asst; NICKEL:asst_generic
+Pass rush coach,defense,2,PASS_RUSH:asst
+Pass rush coordinator,defense,2,PASS_RUSH:asst
+Assistant quarterbacks/offensive quality control,offense,2,QB:asst; OFF_ASST:asst
+Passing game coordinator/tight ends,offense,2,PGC_O:lead; TE:lead
+Pass game coordinator/inside linebackers,defense,2,PGC_D:lead; ILB:lead
+Assistant head coach/offensive line coach,head,2,AHC:lead; OL:lead
+Assistant head coach/offensive pass game coordinator,head,2,AHC:lead; PGC_O:lead
+Passing defense coordinator,defense,2,PGC_D:lead
+Edges,defense,2,OLB:lead
+Director of player performance,special_teams,2,
+Offense research,offense,2,OFF_ASST:asst
+Offense-research,offense,2,OFF_ASST:asst
+Offensive assistant/game manager,offense,2,OFF_ASST:asst
+Offensive assistant/quality control-offensive line,offense,2,OFF_ASST:asst; OL:asst
+Offensive assistant/assistant quarterbacks coach,offense,2,OFF_ASST:asst; QB:asst
+Offensive assistant/game management,offense,2,OFF_ASST:asst
+Assistant special teams/quality control,special_teams,2,ST_ASST:asst
+Offensive assistant (quarterbacks/wide receivers),offense,2,OFF_ASST:asst; QB:asst_generic; WR:asst_generic
+Offensive line/running game coordinator,offense,2,OL:lead; RGC_O:lead
+Defensive front seven,defense,2,DL:lead
+Assistant special teams/defensive assistant,special_teams,2,ST_ASST:asst; DEF_ASST:asst
+Assistant linebackers/pass rush specialist,defense,2,LB:asst; PASS_RUSH:asst
+Offensive coordinator/wide receivers,offense,2,OC:lead; WR:lead
+Offensive assistant/assistant special teams,offense,2,OFF_ASST:asst; ST_ASST:asst
+Defensive line/running game coordinator,defense,2,DL:lead; RGC_D:lead
+Offensive coordinator/tight ends,offense,2,OC:lead; TE:lead
+Offensive coordinator/Quarterbacks,offense,2,OC:lead; QB:lead
+Assistant offensive coordinator,offense,2,OC:asst
+Nickelbacks,defense,2,NICKEL:lead
+Interim defensive coordinator/defensive line,defense,2,DC:lead; DL:lead
+Assistant secondary/safeties,defense,2,DB:asst; S:lead
+Offensive Consultant,offense,2,OFF_ASST:asst
+Interim defensive coordinator/linebackers,defense,2,DC:lead; LB:lead
+Offensive Quality Control,offense,2,OFF_ASST:asst
+Assistant special teams coach,defense,2,ST_ASST:asst
+Associate head coach/defensive line,head,2,AHC:lead; DL:lead
+Defensive pass game coordinator/cornerbacks,defense,2,PGC_D:lead; CB:lead
+Associate head coach/defense,head,2,AHC:lead
+Associate head coach/linebackers,head,2,AHC:lead; LB:lead
+Director of team administration,special_teams,2,
+Inside Linebackers,defense,2,ILB:lead
+Director of football strategy/assistant quarterbacks,offense,2,QB:asst
+Head coach / Quarterbacks,head,2,HC:lead; QB:lead
+Harriet P. Irsay fellow,special_teams,2,ST_ASST:asst
+Assistant strength and conditioning coach,special_teams,2,ST_ASST:asst
+Assistant to head coach/defensive quality control,defense,2,SUPPORT:asst; DEF_ASST:asst
+Assistant to the offense,offense,2,OFF_ASST:asst
+Assistant to the Head Coach and Administrator of Coaching Operations,front_office,2,SUPPORT:asst
+Linebackers/pass game coordinator,defense,2,LB:lead; PGC_D:lead
+Assistant to the head coach,front_office,2,SUPPORT:asst
+Interim offensive line,offense,2,OL:lead
+Interim defensive coordinator,defense,2,DC:lead
+Head coach/executive vice president,head,2,HC:lead
+Interim Special teams coordinator,special_teams,2,STC:lead
+Assistant to the head coach/quarterbacks,head,2,SUPPORT:asst; QB:lead
+Assistant to the head coach/offense,offense,2,SUPPORT:asst
+Tight ends/fullbacks,offense,2,TE:lead
+Tight ends/pass game coordinator,offense,2,TE:lead; PGC_O:lead
+Special teams quality control/defensive quality control,special_teams,2,ST_ASST:asst; DEF_ASST:asst
+Tight ends/Assistant offensive line,offense,2,TE:lead; OL:asst
+Executive vice president of football operations/general manager/head coach,head,2,HC:lead
+Interim Head coach,head,2,HC:lead
+Special defensive assistant/asst. defensive line,defense,2,DEF_ASST:asst; DL:asst
+Training camp intern,defense,2,DEF_ASST:asst
+Assistant defensive line/defensive tackles,defense,2,DL:asst; DT:lead
+Assistant defensive line/defensive quality control,defense,2,DL:asst; DEF_ASST:asst
+Special projects,special_teams,2,ST_ASST:asst
+Special teams assistant/assistant linebackers,special_teams,2,ST_ASST:asst; LB:asst
+Assistant Offensive line,offense,2,OL:asst
+Assistant Head coach/Offensive line,head,2,AHC:lead; OL:lead
+Assistant Off. Line/Off. Quality Control,offense,2,OFF_ASST:asst
+Assistant Offensive Line,offense,2,OL:asst
+Assistant coach,special_teams,1,ST_ASST:asst
+Assistant Head Coach/Defensive Backs Coach,head,1,AHC:lead; DB:lead
+Bill Bidwill Fellowship/assistant running backs,offense,1,OFF_ASST:asst; RB:asst
+Bill Bidwill Fellowship/quarterbacks,offense,1,OFF_ASST:asst; QB:asst_generic
+Coaching research engineer,special_teams,1,ST_ASST:asst
+Consultant,special_teams,1,ST_ASST:asst
+Consultant to the head coach,front_office,1,SUPPORT:asst
+Coordinator of coaching operations,special_teams,1,ST_ASST:asst
+Coordinator of football research/defensive assistant,defense,1,DEF_ASST:asst
+Coaching assistant/quality control,special_teams,1,ST_ASST:asst
+Assistant director of strength and conditioning,special_teams,1,ST_ASST:asst
+Assistant defensive backs/secondary/assistant special teams/defensive quality control,defense,1,DB:asst; DB:asst_generic; ST_ASST:asst; DEF_ASST:asst
+Assistant defensive backs/third down specialist,defense,1,DB:asst; K:asst
+Assistant defensive coordinator,defense,1,DC:asst
+Assistant defensive line/assistant linebackers,defense,1,DL:asst; LB:asst
+Assistant defensive line/assistant to head coach,defense,1,DL:asst; SUPPORT:asst
+"Coordinator, Coaching operations",special_teams,1,ST_ASST:asst
+Associate head coach/special teams coordinator/running backs,head,1,AHC:lead; STC:lead; RB:lead
+Special assistant to the head coach/offensive coordinator,offense,1,SUPPORT:asst; OC:lead
+Assistant defense,defense,1,DEF_ASST:asst
+Assistant defensive backs (Safeties),defense,1,DB:asst; S:lead
+Special assistant,defense,1,DEF_ASST:asst
+Special assistant,head,1,SUPPORT:asst
+Special assistant,offense,1,OFF_ASST:asst
+Special assistant to head coach,head,1,SUPPORT:asst
+Assistant defensive line/linebackers,defense,1,DL:asst; LB:lead
+Senior defensive assistant/run game specialist,defense,1,DEF_ASST:asst; RGC_D:lead
+Assistant defensive backs coach,defense,1,DB:asst
+Assistant defensive backs/Nickels,defense,1,DB:asst
+Assistant defensive backs/cornerbacks,defense,1,DB:asst; CB:lead
+Assistant defensive backs/nickelbacks,defense,1,DB:asst; NICKEL:lead
+Assistant defensive backs/quality control,defense,1,DB:asst; DEF_ASST:asst
+Special assistant to the head coach,special_teams,1,SUPPORT:asst
+Special assistant to the head coach/offense,offense,1,SUPPORT:asst
+Head coach/General manager,head,1,HC:lead
+Head coach/director of football operations,head,1,HC:lead
+Head strength coach,special_teams,1,SUPPORT:asst
+Inside linebackers assistant,defense,1,ILB:asst
+Interim Defensive coordinator/defensive backs,defense,1,DC:lead; DB:lead
+Director of football research and development,special_teams,1,ST_ASST:asst
+Director of football solutions,special_teams,1,
+Director of game management/assistant quarterbacks,offense,1,OFF_ASST:asst; QB:asst
+Football analyst,defense,1,DEF_ASST:asst
+Football analyst/quality control,offense,1,OFF_ASST:asst
+Front seven,defense,1,
+Interim Head Coach,head,1,HC:lead
+Interim Head coach/offensive coordinator,head,1,HC:lead; OC:lead
+Interim Offensive coordinator and Tight Ends,offense,1,OC:lead; TE:lead
+Interim Offensive line,offense,1,OL:lead
+Interim defensive coordinator/defensive backs/pass game coordinator,defense,1,DC:lead; DB:lead; PGC_D:lead
+Assistant coordinator/defense,defense,1,DEF_ASST:asst
+Assistant Head Coach-Defense/Linebackers (Interim Head Coach),head,1,AHC:lead; LB:lead; HC:lead
+Game management coordinator/defensive assistant,defense,1,DEF_ASST:asst
+Game management coordinator/passing game specialist,offense,1,OFF_ASST:asst; PGC_O:lead
+Game management/quarterbacks,offense,1,OFF_ASST:asst; QB:asst_generic
+Game manager,special_teams,1,
+Executive director of player performance,special_teams,1,
+Fellowship coach-offense/special teams,offense,1,OFF_ASST:asst; STC:lead
+Staff Assistant (Defense),defense,1,DEF_ASST:asst
+Staff Assistant (Special Teams),special_teams,1,ST_ASST:asst; STC:lead
+Staff assistant,special_teams,1,ST_ASST:asst
+Statistical analysis coordinator,special_teams,1,ST_ASST:asst
+Strength and conditioning,special_teams,1,
+Third Down Specialist (Safeties),defense,1,K:asst; S:lead
+Tight Ends/Offensive Assistant,offense,1,TE:asst_generic; OFF_ASST:asst
+Assistant coach on defense,defense,1,DEF_ASST:asst
+Assistant to the Head coach,head,1,SUPPORT:asst
+Assistant to the coaches,special_teams,1,ST_ASST:asst
+Assistant to the defensive staff,defense,1,DEF_ASST:asst
+Assistant to the head coach,offense,1,SUPPORT:asst
+Assistant to the head coach & administrator of coaching operations,front_office,1,SUPPORT:asst
+Kick & punt returners / Skill development,special_teams,1,K:asst
+Kickers,defense,1,K:asst
+Kickers/Quality Control,special_teams,1,K:asst; ST_ASST:asst
+Head coach assistant and coaching operations manager,special_teams,1,SUPPORT:asst; ST_ASST:asst
+Head coach research specialist,front_office,1,SUPPORT:asst
+Front seven specialist,defense,1,K:asst
+Game management coordinator,offense,1,OFF_ASST:asst
+Game management coordinator/assistant tight ends,special_teams,1,ST_ASST:asst; TE:asst
+Head coach's associate,head,1,SUPPORT:asst
+Head coach/General Manager,head,1,HC:lead
+Assistant to the Head Coach/Administrator of Coaching Operations,front_office,1,SUPPORT:asst
+Assistant tight ends/game management coordinator,offense,1,TE:asst; OFF_ASST:asst
+Assistant tight ends/offensive line,offense,1,TE:asst; OL:lead
+Assistant tight ends/offensive quality control,offense,1,TE:asst; OFF_ASST:asst
+Assistant to head coach/football operations,head,1,SUPPORT:asst
+Assistant to the Head Coach,front_office,1,SUPPORT:asst
+Assistant to the Head Coach,special_teams,1,SUPPORT:asst
+Head athletic trainer,special_teams,1,SUPPORT:asst
+Head coach,front_office,1,HC:lead
+Defensive run game coordinator/defensive line,defense,1,RGC_D:lead; DL:lead
+Defensive running game coordinator,defense,1,RGC_D:lead
+Defensive secondary coaches assistant,defense,1,DB:asst
+Defensive secondary/strength development coordinator,defense,1,DB:lead
+Defensive special assistant,defense,1,DEF_ASST:asst
+Defensive/special projects,defense,1,DEF_ASST:asst
+Director of applied sports science,special_teams,1,
+Assistant strength coach,special_teams,1,ST_ASST:asst
+Assistant secondary/cornerbacks,defense,1,DB:asst; CB:lead
+Assistant secondary/linebackers,defense,1,DB:asst; LB:lead
+Assistant special teams Coordinator,special_teams,1,ST_ASST:asst
+Assistant special teams coordinator/director of team relationships,special_teams,1,ST_ASST:asst
+Offensive Assistant/Coaches’ Assistant,offense,1,OFF_ASST:asst
+Offensive Assistant/Quality Control,offense,1,OFF_ASST:asst
+Offensive Coordinator (through week 8),offense,1,OC:lead
+Offensive Coordinator (weeks 9-17)/tight ends,offense,1,OC:lead; TE:lead
+Interim head coach/secondary,defense,1,HC:lead; DB:lead
+Interim head coach/secondary,head,1,HC:lead; DB:lead
+Interim defensive coordinator/defensive backs/safeties,defense,1,DC:lead; DB:lead; S:lead
+Interim defensive coordinator/outside linebackers,defense,1,DC:lead; OLB:lead
+Interim head coach (games 1-6)/offensive line/running game,head,1,HC:lead; OL:lead; RGC_O:lead
+Interim head coach (games 7-16)/assistant head coach/linebackers,head,1,HC:lead; AHC:lead; LB:lead
+Interim head coach/Offensive line,offense,1,HC:lead; OL:lead
+Offensive analyst/special projects,offense,1,OFF_ASST:asst
+Interim wide receivers,offense,1,WR:lead
+Intern-defensive,defense,1,DEF_ASST:asst
+Interim head coach/associate head coach,head,1,HC:lead; AHC:lead
+Interim head coach/defensive backs,head,1,HC:lead; DB:lead
+Interim head coach/defensive line,head,1,HC:lead; DL:lead
+Interim head coach/linebackers,head,1,HC:lead; LB:lead
+Interim head coach/outside linebackers,head,1,HC:lead; OLB:lead
+Interim head coach/running backs,head,1,HC:lead; RB:lead
+Kicking coach,special_teams,1,K:asst
+Linebackers/outside linebackers,defense,1,LB:lead; OLB:lead
+Linebackers/pass rush coordinator,defense,1,LB:lead; PASS_RUSH:asst
+Linebackers/running game coordinator,defense,1,LB:lead; RGC_D:lead
+Interim offensive coordinator and Offensive Line,offense,1,OC:lead; OL:lead
+Interim offensive coordinator/passing game coordinator/quarterbacks,offense,1,OC:lead; PGC_O:lead; QB:lead
+Interim offensive coordinator/running backs,offense,1,OC:lead; RB:lead
+Interim tight ends,offense,1,TE:lead
+Director of football / head coach administration,front_office,1,SUPPORT:asst
+Director of football R&D,special_teams,1,
+Offense Quality Control,offense,1,OFF_ASST:asst
+Linebackers/third down package,defense,1,LB:lead
+Manager of coaching administration,special_teams,1,
+Manager of coaching operations,special_teams,1,ST_ASST:asst
+Marlin Briscoe coaching fellowship,offense,1,OFF_ASST:asst
+Minority intern,defense,1,DEF_ASST:asst
+Director of game management/offensive line assistant,offense,1,OFF_ASST:asst; OL:asst
+Director of high performance,special_teams,1,
+Director of performance nutrition,special_teams,1,
+Director of player development/special assistant to the head coach,front_office,1,SUPPORT:asst
+Director of process innovation,special_teams,1,
+Director of special projects and game management,special_teams,1,ST_ASST:asst
+Director of coaching development,special_teams,1,
+Director of coaching operations,special_teams,1,ST_ASST:asst
+Associate head coach/interim offensive coordinator/running backs,head,1,AHC:lead; OC:lead; RB:lead
+Associate head coach/offensive coordinator,head,1,AHC:lead; OC:lead
+Associate head coach/offensive line,head,1,AHC:lead; OL:lead
+Director of strength and conditioning,special_teams,1,
+"Director, football performance",special_teams,1,
+"Director, football strategy",special_teams,1,
+"Director, strength and conditioning",special_teams,1,
+Executive Vice president of football operations/head coach,head,1,HC:lead
+Offensive aide,offense,1,
+Offensive analyst,special_teams,1,OFF_ASST:asst
+Nickel/defensive backs,defense,1,NICKEL:lead; DB:lead
+Nickel/senior defensive assistant,defense,1,NICKEL:asst_generic; DEF_ASST:asst
+Nickels,defense,1,
+Associate head coach/senior defensive assistant/defensive line,head,1,AHC:lead; DEF_ASST:asst; DL:asst_generic
+Defensive pass game coordinator/assistant head coach,defense,1,PGC_D:lead; AHC:lead
+Associate head coach/defensive coordinator,head,1,AHC:lead; DC:lead
+Offensive passing game coordinator/wide receivers,offense,1,PGC_O:lead; WR:lead
+Assistant off. line/off. quality control,offense,1,OFF_ASST:asst
+Assistant offense,offense,1,OFF_ASST:asst
+Offensive line consultant,offense,1,OL:lead
+Offensive line-guards/centers,offense,1,OL:lead
+Offensive line-tackles,offense,1,OL:lead
+Offensive line/consultant,offense,1,OL:asst_generic; OFF_ASST:asst
+Offensive coordinator / quarterbacks,offense,1,OC:lead; QB:lead
+Assistant special teams/assistant director of player development,special_teams,1,ST_ASST:asst
+Assistant special teams/assistant strength and conditioning,special_teams,1,ST_ASST:asst
+Assistant special teams/head coach liaison,special_teams,1,ST_ASST:asst; SUPPORT:asst
+Assistant special teams/kickers,defense,1,ST_ASST:asst; K:asst
+Assistant special teams/linebackers assistant,special_teams,1,ST_ASST:asst; LB:asst
+Offensive pass game coordinator/quarterbacks,offense,1,PGC_O:lead; QB:lead
+Offensive passing game coordinator,offense,1,PGC_O:lead
+Offensive passing game coordinator/quarterbacks,offense,1,PGC_O:lead; QB:lead
+Offensive assistant/assistant tight ends,offense,1,OFF_ASST:asst; TE:asst
+Offensive assistant/defensive assistant,offense,1,OFF_ASST:asst; DEF_ASST:asst
+Assistant special teams/nickelbacks,special_teams,1,ST_ASST:asst; NICKEL:asst_generic
+Assistant special teams/offense,special_teams,1,ST_ASST:asst
+Assistant special teams/secondary,special_teams,1,ST_ASST:asst; DB:asst_generic
+Assistant special teams/strength and conditioning,special_teams,1,ST_ASST:asst
+Assistant strength,special_teams,1,ST_ASST:asst
+Offensive assistant (quarterbacks/receivers),offense,1,OFF_ASST:asst; QB:asst_generic; WR:asst_generic
+Nickel backs,defense,1,NICKEL:lead
+Nickel package/secondary,defense,1,NICKEL:lead; DB:lead
+Offensive assistant/minority coaching fellow,offense,1,OFF_ASST:asst
+Offensive assistant/minority fellowship,offense,1,OFF_ASST:asst
+Offensive assistant/pass game specialist,offense,1,OFF_ASST:asst; PGC_O:lead
+Offensive assistant/passing game,offense,1,OFF_ASST:asst; PGC_O:lead
+Offensive assistant (running backs),offense,1,OFF_ASST:asst; RB:asst_generic
+Offensive assistant/assistant player programs,offense,1,OFF_ASST:asst
+Offensive intern,offense,1,OFF_ASST:asst
+Offensive line -,offense,1,OL:lead
+Offensive assistant/run game specialist,offense,1,OFF_ASST:asst; RGC_O:lead
+Offensive assists,offense,1,
+Offensive coaches assistant,offense,1,OFF_ASST:asst
+Offensive quality control/receivers,offense,1,OFF_ASST:asst; WR:asst_generic
+Offensive quality control/running backs,offense,1,OFF_ASST:asst; RB:asst_generic
+Offensive run game coordinator,offense,1,RGC_O:lead
+Defensive passing game coordinator/safeties,defense,1,PGC_D:lead; S:lead
+Defensive passing game coordinator/senior assistant,defense,1,PGC_D:lead; DEF_ASST:asst
+Defensive passing game specialist/defensive backs,defense,1,PGC_D:lead; DB:lead
+Associate head coach/offensive specialist,head,1,AHC:lead; K:asst
+Associate head coach/quarterbacks,head,1,AHC:lead; QB:lead
+Associate head coach/running game coordinator,head,1,AHC:lead; RGC_O:lead
+Offensive fellowship,offense,1,OFF_ASST:asst
+Offensive football analyst,offense,1,OFF_ASST:asst
+Defensive front specialist,defense,1,DL:lead
+Defensive passing game specialist/nickelbacks,defense,1,PGC_D:lead; NICKEL:lead
+Defensive quality coach,defense,1,
+Defensive quality control coach,defense,1,DEF_ASST:asst
+Defensive quality control/Coaches’ Assistant,defense,1,DEF_ASST:asst
+Defensive quality control/assistant defensive backs,defense,1,DEF_ASST:asst; DB:asst
+Defensive quality control/secondary,defense,1,DEF_ASST:asst; DB:asst_generic
+Defensive pass game specialist,defense,1,PGC_D:lead
+Defensive line/outside linebackers,defense,1,DL:lead; OLB:lead
+Defensive line/special teams,special_teams,1,DL:lead; STC:lead
+Defensive line/tackles,defense,1,DL:lead
+Defensive coordinator/defensive backs,defense,1,DC:lead; DB:lead
+Defensive coordinator/defensive backs/secondary,defense,1,DC:lead; DB:lead
+Defensive coordinator/secondary,defense,1,DC:lead; DB:lead
+Defensive corners,defense,1,CB:lead
+Defensive football analyst,defense,1,DEF_ASST:asst
+Assistant head coach/offensive passing game coordinator/wide receivers,head,1,AHC:lead; PGC_O:lead; WR:lead
+Pass rush analyst/Assistant linebackers,defense,1,PASS_RUSH:asst; LB:asst
+Pass rush analyst/assistant linebackers,defense,1,PASS_RUSH:asst; LB:asst
+Passing Game Coordinator,offense,1,PGC_O:lead
+Passing Game Coordinator/safeties,defense,1,PGC_D:lead; S:lead
+Passing Game/Play Calling,offense,1,PGC_O:lead
+Pass game coordinator/Secondary,defense,1,PGC_D:lead; DB:lead
+Pass game coordinator/inside linebackers coach,defense,1,PGC_D:lead; ILB:lead
+Assistant offensive line coach,offense,1,OL:asst
+Assistant offensive line/Assistant Strength and Conditioning,offense,1,OL:asst; OFF_ASST:asst
+Assistant offensive line/offensive assistant,offense,1,OL:asst; OFF_ASST:asst
+Assistant offensive line/offensive quality control,offense,1,OL:asst; OFF_ASST:asst
+Passing defense coordinator/secondary,defense,1,PGC_D:lead; DB:lead
+Passing game analyst,offense,1,PGC_O:lead
+Passing game coordinator/secondary,defense,1,PGC_D:lead; DB:lead
+Assistant head coach/offensive coordinator,offense,1,AHC:lead; OC:lead
+Assistant quarterbacks / Director of game management,offense,1,QB:asst; OFF_ASST:asst
+Assistant quarterbacks coach/pass game specialist,offense,1,QB:asst; PGC_O:lead
+Assistant quarterbacks/chief of special projects,offense,1,QB:asst; OFF_ASST:asst
+Assistant quarterbacks/offensive assistant,offense,1,QB:asst; OFF_ASST:asst
+Assistant quarterbacks/passing game specialist,offense,1,QB:asst; PGC_O:lead
+Assistant quarterbacks/wide receivers,offense,1,QB:asst; WR:lead
+Assistant offensive coordinator/offensive line,offense,1,OC:asst; OL:lead
+Assistant offensive line / run game specialist,offense,1,OL:asst; RGC_O:lead
+Offensive run game coordinator/assistant head coach,offense,1,RGC_O:lead; AHC:lead
+Offensive running game coordinator/running backs,offense,1,RGC_O:lead; RB:lead
+Offensive special projects,offense,1,OFF_ASST:asst
+Offensive staff assistant,offense,1,OFF_ASST:asst
+Assistant run game coordinator/assistant running backs,offense,1,RGC_O:asst; RB:asst
+Assistant secondary coach,defense,1,DB:asst
+Assistant secondary coach/defensive analyst,defense,1,DB:asst; DEF_ASST:asst
+Offensive quality control/asst. ol,offense,1,OFF_ASST:asst
+Pass game specialist/wide receivers,offense,1,PGC_O:lead; WR:lead
+Pass game strategist,offense,1,PGC_O:lead
+Offensive supervisor/offensive line,offense,1,OL:lead
+Outside linebacker/Senior Defensive assistant,defense,1,OLB:asst_generic; DEF_ASST:asst
+Outside linebackers/run game coordinator,defense,1,OLB:lead; RGC_D:lead
+Outside linebackers/run game coordinator/assistant head coach,head,1,OLB:lead; RGC_O:lead; AHC:lead
+Pass Rush Consultant/Player Development,defense,1,PASS_RUSH:asst
+Pass game analyst,offense,1,PGC_O:lead
+Defensive nickel Package/Assistant,defense,1,NICKEL:asst_generic; DEF_ASST:asst
+Assistant to the offensive coordinator,offense,1,OC:asst
+Assistant wide receivers/offensive assistant/assistant special teams,offense,1,WR:asst; OFF_ASST:asst; ST_ASST:asst
+Assistant wide receivers/returners,offense,1,WR:asst
+Defensive line/defensive run game coordinator,defense,1,DL:lead; RGC_D:lead
+Defensive line/ends,defense,1,DL:lead
+Defensive line/game management,defense,1,DL:asst_generic; DEF_ASST:asst
+Pass game specialist/tight ends,offense,1,PGC_O:lead; TE:lead
+Defensive analyst (advance/special projects),defense,1,DEF_ASST:asst
+Assistant wide receivers/tight ends,offense,1,WR:asst; TE:lead
+Assistant/acting head coach and Special teams coordinator,head,1,SUPPORT:asst; HC:lead; STC:lead
+Associate coordinator/quarterbacks,offense,1,OFF_ASST:asst; QB:asst_generic
+Associate head coach / offensive coordinator / running backs,head,1,AHC:lead; OC:lead; RB:lead
+Associate head coach-offense,offense,1,AHC:lead
+Associate head coach/Special teams coordinator,head,1,AHC:lead; STC:lead
+Defensive nickel,defense,1,NICKEL:lead
+Pass game coordinator/tight ends,offense,1,PGC_O:lead; TE:lead
+Defensive assistant/nickel,defense,1,DEF_ASST:asst; NICKEL:asst_generic
+Defensive assistant/pass rush,defense,1,DEF_ASST:asst; PASS_RUSH:asst
+Defensive Coordinator/Linebackers,defense,1,DC:lead; LB:lead
+Defensive Line/ends,defense,1,DL:lead
+Defensive Line/tackles,defense,1,DL:lead
+Defensive Run game coordinator/linebackers,defense,1,RGC_D:lead; LB:lead
+Defensive analyst,special_teams,1,DEF_ASST:asst
+Run game specialist/assistant tight ends,offense,1,RGC_O:lead; TE:asst
+Assistant head coach,special_teams,1,AHC:lead
+Assistant head coach offense/wide receivers,head,1,AHC:lead; WR:lead
+Assistant head coach-offense,head,1,AHC:lead
+Run game coordinator,defense,1,RGC_D:lead
+Run game coordinator/Senior defensive assistant,defense,1,RGC_D:lead; DEF_ASST:asst
+Run game coordinator/defensive line coach,defense,1,RGC_D:lead; DL:lead
+Run game coordinator/senior offensive advisor,offense,1,RGC_O:lead; OFF_ASST:asst
+Assistant linebackers/game management,defense,1,LB:asst; DEF_ASST:asst
+Passing game specialist,defense,1,PGC_D:lead
+Assistant head coach/offensive run game coordinator,head,1,AHC:lead; RGC_O:lead
+Assistant head coach/outside linebackers,head,1,AHC:lead; OLB:lead
+Assistant head coach/passing coordinator/wide receivers,head,1,AHC:lead; PGC_O:lead; WR:lead
+Assistant head coach/passing game coordinator,head,1,AHC:lead; PGC_O:lead
+Assistant head coach/running game,head,1,AHC:lead; RGC_O:lead
+Assistant head coach/safeties,head,1,AHC:lead; S:lead
+Passing game specialist/defensive backs,defense,1,PGC_D:lead; DB:lead
+Passing game specialist/wide receivers,offense,1,PGC_O:lead; WR:lead
+Performance manager/assistant strength and conditioning,special_teams,1,ST_ASST:asst
+Quality Control,defense,1,DEF_ASST:asst
+Quality Control / Assistant Defensive Backs (Secondary) Coach,defense,1,DEF_ASST:asst; DB:asst; DB:asst_generic
+Assistant head coach/tight ends/ interim offensive line,head,1,AHC:lead; TE:lead; OL:lead
+Assistant linebackers/assistant secondary,defense,1,LB:asst; DB:asst
+Assistant linebackers/defensive quality control,defense,1,LB:asst; DEF_ASST:asst
+Pass game assistant,offense,1,PGC_O:asst
+Quality Control Assistant/special teams-Offense,special_teams,1,ST_ASST:asst; STC:lead
+Quality control (offense),offense,1,OFF_ASST:asst
+Quality control assistant/special teams-offense,special_teams,1,ST_ASST:asst; STC:lead
+Quality control special teams/defensive assistant,special_teams,1,ST_ASST:asst; DEF_ASST:asst
+Quality control to the head coach,defense,1,SUPPORT:asst
+Quality control-defense,defense,1,DEF_ASST:asst
+Quality control/Special teams,special_teams,1,ST_ASST:asst; STC:lead
+Defensive backs/Cornerbacks,defense,1,DB:lead; CB:lead
+Defensive backs/Passing game coordinator,defense,1,DB:lead; PGC_D:lead
+Defensive assistant (nickels),defense,1,DEF_ASST:asst
+Defensive assistant/Assistant Defensive Line,defense,1,DEF_ASST:asst; DL:asst
+Quarterbacks/Interim Offensive Coordinator,offense,1,QB:lead; OC:lead
+Quarterbacks/assistant head coach,head,1,QB:lead; AHC:lead
+Quarterbacks/pass game,offense,1,QB:lead; PGC_O:lead
+Run Game Coordinator,offense,1,RGC_O:lead
+Defensive backs/nickelbacks,defense,1,DB:lead; NICKEL:lead
+Defensive backs/senior assistant,defense,1,DB:asst_generic; DEF_ASST:asst
+Defensive coordinator / linebackers,defense,1,DC:lead; LB:lead
+Defensive coordinator/Defensive line,defense,1,DC:lead; DL:lead
+Defensive coordinator/Outside linebackers,defense,1,DC:lead; OLB:lead
+Defensive assistant/special assistant,defense,1,DEF_ASST:asst
+Defensive assistant/special teams,defense,1,DEF_ASST:asst; STC:lead
+Defensive backs assistant/Squad development,defense,1,DB:asst; DEF_ASST:asst
+Co-defensive line,defense,1,DL:lead
+Co-offensive coordinator/running backs,offense,1,OC:lead; RB:lead
+Bill Bidwill fellowship,offense,1,OFF_ASST:asst
+Bill Walsh coaching fellowship,special_teams,1,ST_ASST:asst
+Bill bidwill coaching fellowship/assistant quarterbacks,offense,1,OFF_ASST:asst; QB:asst
+Bill bidwill coaching fellowship/running backs,offense,1,OFF_ASST:asst; RB:asst_generic
+Billy Thompson coaching fellowship,defense,1,DEF_ASST:asst
+Chief of staff to the head coach,front_office,1,SUPPORT:asst
+Run game specialist,defense,1,RGC_D:lead
+Run game specialist/assistant offensive line,offense,1,RGC_O:lead; OL:asst
+Run game specialist/assistant offensive line coach,offense,1,RGC_O:lead; OL:asst
+Quality control/quarterbacks,offense,1,OFF_ASST:asst; QB:asst_generic
+Quarterback fellowship,offense,1,QB:lead
+Quarterbacks & passing game coordinator,offense,1,QB:lead; PGC_O:lead
+Quarterbacks coach,offense,1,QB:lead
+Co-defensive coordinator/secondary,defense,1,DC:lead; DB:lead
+Assistant head coach/Special teams coordinator,head,1,AHC:lead; STC:lead
+Assistant head coach/co-defensive coordinator/defensive line,head,1,AHC:lead; DC:lead; DL:lead
+Assistant head coach/defense (Interim Defensive Coordinator),head,1,AHC:lead; DC:lead
+Assistant head coach/defense line,head,1,AHC:lead
+Assistant head coach/defense/inside linebackers,head,1,AHC:lead; ILB:lead
+Senior assistant/pass game coordinator,offense,1,OFF_ASST:asst; PGC_O:lead
+Senior assistant/quarterbacks,offense,1,OFF_ASST:asst; QB:asst_generic
+Senior assistant/special projects,special_teams,1,ST_ASST:asst
+Assistant head coach/defensive,head,1,AHC:lead
+Assistant head coach/interim defensive coordinator/inside linebackers,head,1,AHC:lead; DC:lead; ILB:lead
+Assistant head coach/interim defensive coordinator/linebackers,head,1,AHC:lead; DC:lead; LB:lead
+Assistant head coach/interim offensive coordinator,head,1,AHC:lead; OC:lead
+Assistant head coach/offensive advisor,head,1,AHC:lead; OFF_ASST:asst
+Assistant head coach/offensive analyst,head,1,AHC:lead; OFF_ASST:asst
+Assistant head coach-offense/running backs,head,1,AHC:lead; RB:lead
+Assistant head coach/Pass game coordinator,head,1,AHC:lead; PGC_O:lead
+Seasonal intern,offense,1,OFF_ASST:asst
+Seasonal intern,special_teams,1,ST_ASST:asst
+Secondaries/defensive pass game coordinator,defense,1,PGC_D:lead
+Running Game Coordinator,offense,1,RGC_O:lead
+Running backs/Bill Walsh diversity coaching fellowship coordinator,offense,1,RB:asst_generic; OFF_ASST:asst
+Running backs/kick returners,offense,1,RB:lead; K:asst
+Running backs/running game coordinator,offense,1,RB:lead; RGC_O:lead
+Runningbacks,offense,1,RB:lead
+Quality control/assistant defensive line,defense,1,DEF_ASST:asst; DL:asst
+Quality control/assistant offensive line,offense,1,OFF_ASST:asst; OL:asst
+Quality control/defensive assistant,defense,1,DEF_ASST:asst
+Quality control/head coach assistant,special_teams,1,ST_ASST:asst; SUPPORT:asst
+SVP,special_teams,1,
+Safeties/third downs,defense,1,S:lead
+Seasonal coaching assistant,special_teams,1,ST_ASST:asst
+Seasonal intern,defense,1,DEF_ASST:asst
+Senior offensive analyst,offense,1,OFF_ASST:asst
+Senior offensive assistant/offensive line,offense,1,OFF_ASST:asst; OL:asst_generic
+Senior offensive assistant/running backs/interim offensive coordinator,offense,1,OFF_ASST:asst; RB:asst_generic; OC:lead
+Senior offensive assistant/special assignments,offense,1,OFF_ASST:asst
+Senior offensive assistant/special projects,offense,1,OFF_ASST:asst
+Senior defensive assistant/safeties,defense,1,DEF_ASST:asst; S:asst_generic
+Senior director of coaching operations,special_teams,1,ST_ASST:asst
+Senior director of football operations,special_teams,1,
+Secondary/special teams Assistant,defense,1,DB:asst_generic; ST_ASST:asst
+Senior offensive assistant/tight ends,offense,1,OFF_ASST:asst; TE:asst_generic
+Senior offensive assistant/wide receivers coach,offense,1,OFF_ASST:asst; WR:asst_generic
+Senior offensive coordinator,offense,1,OC:lead
+Senior offensive line,offense,1,OL:lead
+Senior passing game coordinator,offense,1,PGC_O:lead
+Senior offensive advisor,offense,1,OFF_ASST:asst
+Senior offensive advisor/game management,offense,1,OFF_ASST:asst
+Senior advisor,offense,1,OFF_ASST:asst
+Senior advisor to the head coach,special_teams,1,SUPPORT:asst
+Senior advisor to the head coach and general manager,front_office,1,SUPPORT:asst
+Senior analyst,special_teams,1,ST_ASST:asst
+Secondary/defensive pass game coordinator,defense,1,DB:lead; PGC_D:lead
+Secondary/defensive passing game coordinator,defense,1,DB:lead; PGC_D:lead
+Secondary/nickel specialist,defense,1,DB:lead; NICKEL:lead
+Secondary/nickels,defense,1,DB:lead
+Senior coaching consultant,offense,1,OFF_ASST:asst
+Senior coaching consultant/Offensive Consultant,offense,1,OFF_ASST:asst
+Senior assistant defensive line,defense,1,DL:asst
+Senior assistant special teams coach,special_teams,1,ST_ASST:asst
+Senior assistant-offense,offense,1,OFF_ASST:asst
+Secondary/third down package,defense,1,DB:lead
+Senior Offensive Assistant/Interim Offensive coordinator,offense,1,OFF_ASST:asst; OC:lead
+Senior advisor,defense,1,DEF_ASST:asst
+Senior director of team support and advancement,special_teams,1,
+Senior football advisor/offensive line,offense,1,OFF_ASST:asst; OL:asst_generic
+Senior football analyst,special_teams,1,ST_ASST:asst
+Senior coaching consultant/offensive consultant,offense,1,OFF_ASST:asst
+Senior consultant,offense,1,OFF_ASST:asst
+Senior defensive assistant/Outside linebackers,defense,1,DEF_ASST:asst; OLB:asst_generic
+Senior defensive assistant/inside linebackers,defense,1,DEF_ASST:asst; ILB:asst_generic
+Senior defensive assistant/pass rush specialist,defense,1,DEF_ASST:asst; PASS_RUSH:asst
+Defensive Assistant/Quality Control,defense,1,DEF_ASST:asst
+Defensive Backs (Cornerbacks),defense,1,DB:lead; CB:lead
+Co-offensive coordinator/tight ends,offense,1,OC:lead; TE:lead
+Co-pass game coordinator,offense,1,PGC_O:lead
+Co-pass game coordinator/quarterbacks,offense,1,PGC_O:lead; QB:lead
+Coaches Assistant/Football Analyst,head,1,SUPPORT:asst
+Cornerbacks/defensive passing game coordinator,defense,1,CB:lead; PGC_D:lead
+Chief of staff/offensive assistant,head,1,SUPPORT:asst; OFF_ASST:asst
+Coaching administration manager,special_teams,1,
+Coaching advisor,offense,1,OFF_ASST:asst
+Coaching analyst,special_teams,1,ST_ASST:asst
+Cornerbacks/passing game coordinator,defense,1,CB:lead; PGC_D:lead
+Cornerbacks/secondary,defense,1,CB:lead; DB:lead
+Coverage coordinator,defense,1,
+Defense,defense,1,
+Defensive Assistant/Coaching Operations,defense,1,DEF_ASST:asst
+Senior director of player health and performance,special_teams,1,
+Coaching fellow/offensive assistant,offense,1,OFF_ASST:asst
+Coaching intern/offense,offense,1,OFF_ASST:asst
+Coaching intern/outside linebackers,defense,1,DEF_ASST:asst; OLB:asst_generic
+Coaches' assistant,head,1,SUPPORT:asst
+Coaches’ Assistant,offense,1,OFF_ASST:asst
+Coaches’ assistant,special_teams,1,ST_ASST:asst
+Coaching Assistant,offense,1,OFF_ASST:asst
+Assistant Secondary (Cornerbacks),defense,1,DB:asst; CB:lead
+Assistant Secondary (Safeties),defense,1,DB:asst; S:lead
+Assistant Special Teams,special_teams,1,ST_ASST:asst
+Assistant Special teams coach,special_teams,1,ST_ASST:asst
+Alex G. Spanos coaching fellowship,defense,1,DEF_ASST:asst
+Wide receivers/quarterbacks,offense,1,WR:lead; QB:lead
+Assistant Wide receivers/quarterbacks,offense,1,WR:asst; QB:lead
+Assistant Head Coach/Defensive Coordinator,head,1,AHC:lead; DC:lead
+Special teams coordinator/assistant head coach,special_teams,1,STC:lead; AHC:lead
+Special teams coordinator/defensive backs,special_teams,1,STC:lead; DB:lead
+Special teams coordinator/wide receivers,special_teams,1,STC:lead; WR:lead
+Special teams intern,special_teams,1,STC:lead
+Assistant,defense,1,DEF_ASST:asst
+Special teams/specialist,special_teams,1,STC:lead; K:asst
+Applied sports science coordinator,special_teams,1,
+Applied sports science apprentice,special_teams,1,
+Special Teams Consultant,special_teams,1,STC:lead
+Wide receivers/NFL coaching fellowship,offense,1,WR:asst_generic; OFF_ASST:asst
+Administrative assistant to the coaching staff,special_teams,1,ST_ASST:asst
+Wide receivers/pass game specialist,offense,1,WR:lead; PGC_O:lead
+Wide receivers/passing game specialist,offense,1,WR:lead; PGC_O:lead
+Assistant Secondary,defense,1,DB:asst
+Vice president of team administration/assistant to head coach,front_office,1,SUPPORT:asst
+WCF minority fellowship,defense,1,DEF_ASST:asst
+Coaching assistant/returners,special_teams,1,ST_ASST:asst
+Coaching chief of staff,special_teams,1,ST_ASST:asst
+Coaching fellow,offense,1,OFF_ASST:asst
+Special assistant to the Defense,defense,1,DEF_ASST:asst
+Special assistant to the Head coach/Defensive assistant,head,1,SUPPORT:asst; DEF_ASST:asst
+Senior special teams coach,special_teams,1,STC:lead
+Special Assistant to the head coach,front_office,1,SUPPORT:asst
+Special Assistant to the head coach,head,1,SUPPORT:asst
+Special teams coach,special_teams,1,STC:lead
+Special teams consultant,special_teams,1,STC:lead
+Special teams coordinator/Assistant head coach,special_teams,1,STC:lead; AHC:lead
+Tight ends/game management coordinator,offense,1,TE:asst_generic; OFF_ASST:asst
+Tight ends/offensive assistant,offense,1,TE:asst_generic; OFF_ASST:asst
+Tight ends/offensive line assistant,offense,1,TE:lead; OL:asst
+Coaches assistant,head,1,SUPPORT:asst
+Coaches assistant,special_teams,1,ST_ASST:asst
+Tony Dungy diversity coaching fellow,defense,1,DEF_ASST:asst
+Tony Dungy diversity coaching fellow,offense,1,OFF_ASST:asst
+Training camp volunteer,defense,1,
+Special teams assistant/def. quality control,special_teams,1,ST_ASST:asst
+Special teams assistant/game management coordinator,special_teams,1,ST_ASST:asst
+Special teams assistant/game management specialist,special_teams,1,ST_ASST:asst; K:asst
+Special teams assistant/quality control,special_teams,1,ST_ASST:asst
+Special teams assistant/special projects,special_teams,1,ST_ASST:asst
+Special tams assistant/special projects,special_teams,1,ST_ASST:asst
+Special teams,defense,1,STC:lead
+"Assistant director, strength and conditioning",special_teams,1,ST_ASST:asst
+Special assistant/offense,offense,1,OFF_ASST:asst
+Special assistant/secondary,defense,1,DEF_ASST:asst; DB:asst_generic
+Special defensive assistant/assistant defensive line,defense,1,DEF_ASST:asst; DL:asst
+Special projects,offense,1,OFF_ASST:asst
+Assistant defensive line/defensive ends,defense,1,DL:asst; DE:lead
+Assistant Head Coach/Linebackers,head,1,AHC:lead; LB:lead
+Assistant Head Coach/Special Teams,head,1,AHC:lead; STC:lead
+Assistant Outside Linebackers,defense,1,OLB:asst
+Assistant Quality Control / Defensive Line,defense,1,DEF_ASST:asst; DL:asst_generic
+Assistant Quarterbacks,offense,1,QB:asst
+Special projects & situations,special_teams,1,ST_ASST:asst
+Special projects and situations,special_teams,1,ST_ASST:asst
+Special projects/defense,defense,1,DEF_ASST:asst

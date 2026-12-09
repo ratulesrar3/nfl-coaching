@@ -1,0 +1,9 @@
+# Large, re-downloadable inputs (run_pipeline.sh / fetch scripts rebuild them)
+data/raw/wiki/*.wiki
+data/raw/wiki/*.meta.json
+data/raw/bios/
+data/raw/nflverse/
+data/raw/*.log
+data/processed/pipeline.log
+__pycache__/
+*.pyc

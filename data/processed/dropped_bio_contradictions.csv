@@ -1,0 +1,18 @@
+team,season,name,wiki_target,section,title,role,level,unit,family,interim,struck,note,source,coach_id,id_source,bio_contradiction
+LV,1999,Dave Adolph,Dave Adolph,defense,Linebackers,LB,lead,defense,LB,False,False,,NFL final staff,Dave Adolph,link,True
+LV,1999,Frank Gansz Jr,,special_teams,Special teams,STC,lead,special_teams,STC,False,False,,NFL final staff,Frank Gansz,name_matched_to_link,True
+DAL,2001,Pete Carmichael Jr,"Pete Carmichael, Jr.",defense,Secondary,DB,lead,defense,DB,False,False,,staff table,Pete Carmichael Jr.,link,True
+KC,2001,Frank Gansz Jr,Frank Gansz Jr,special_teams,Special teams,STC,lead,special_teams,STC,False,False,,NFL final staff,Frank Gansz,link,True
+NYJ,2001,Al Roberts,Al Roberts,special_teams,Special teams,STC,lead,special_teams,STC,False,False,,NFL final staff,Al Roberts,link,True
+NYJ,2002,Al Roberts,Al Roberts,special_teams,Special teams,STC,lead,special_teams,STC,False,False,,NFL final staff,Al Roberts,link,True
+ARI,2003,George Warhop,George Warhop,offense,Offensive line,OL,lead,offense,OL,False,False,,NFL final staff,George Warhop,link,True
+LV,2005,Jim Colletto,Jim Colletto,offense,Offensive line,OL,lead,offense,OL,False,False,,staff table,Jim Colletto,link,True
+DET,2006,Tom Rathman,Tom Rathman,offense,Running backs,RB,lead,offense,RB,False,False,,NFL final staff,Tom Rathman,link,True
+DET,2006,Johnny Holland,Johnny Holland,defense,Linebackers,LB,lead,defense,LB,False,False,,NFL final staff,Johnny Holland,link,True
+WAS,2008,Richard Hightower,Richard Hightower,special_teams,Assistant special teams,ST_ASST,asst,special_teams,support,False,False,,staff table,Richard Hightower,link,True
+NE,2011,Josh McDaniels,Josh McDaniels,offense,Offensive assistant,OFF_ASST,asst,offense,support,False,False,hired during 2011 playoff run,staff table,Josh McDaniels,link,True
+LAC,2013,Craig Aukerman,Craig Aukerman,special_teams,Assistant special teams,ST_ASST,asst,special_teams,support,False,False,,NFL final staff,Craig Aukerman,link,True
+LAC,2014,Craig Aukerman,Craig Aukerman,special_teams,Assistant special teams,ST_ASST,asst,special_teams,support,False,False,,NFL final staff,Craig Aukerman,link,True
+LAC,2015,Craig Aukerman,Craig Aukerman,special_teams,Special teams coordinator,STC,lead,special_teams,STC,False,False,,NFL final staff,Craig Aukerman,link,True
+DEN,2017,Eric Studesville,Eric Studesville,head,Assistant head coach/running backs,AHC,lead,team,AHC,False,False,,NFL final staff,Eric Studesville,link,True
+DEN,2017,Eric Studesville,Eric Studesville,head,Assistant head coach/running backs,RB,lead,offense,RB,False,False,,NFL final staff,Eric Studesville,link,True
