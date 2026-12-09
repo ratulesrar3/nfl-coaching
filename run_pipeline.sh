@@ -23,3 +23,7 @@ python3 src/power_check.py
 # ---- phase 3: selection descriptives + figures ----
 python3 src/descriptives.py
 python3 src/figures_phase3.py
+
+# ---- phase 4: pre-registered event study (notes/phase4_preregistration.md) ----
+python3 src/event_study.py --blind   # permuted-label dry run
+python3 src/event_study.py           # real labels (deterministic: fixed seeds)

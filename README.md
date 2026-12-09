@@ -10,6 +10,8 @@ players whose coach stayed.
   coach, and a blind power check
 * **Phase 3:** who gets replaced, after what kind of season, and where coaches come from and go
   (selection only; no post-hire outcomes are used)
+* **Phase 4:** pre-registered event study of isolated position-coach and coordinator changes.
+  **Result: no detectable effect on any primary metric** (details below)
 
 Rebuild everything with `./run_pipeline.sh`. Downloads (~750 MB) are cached in `data/raw/`
 and not committed; the pipeline refetches them.
@@ -286,7 +288,7 @@ negative baseline gaps.
 1. **Primary design stays the same:** isolated changes vs. clean controls, adjusting for prior
    level, prior team record (win %) and coach tenure, with t−2/t−1 pre-trend checks.
 2. **Add the "pulled" subsample as the cleaner test.** When the old coach is promoted away, the
-   change is driven by *his* success, not the unit's failure, and baseline balance holds. These
+   change is driven by the old coach's own success, not the unit's failure, and baseline balance holds. These
    are the isolated events available: QB 39, DB 30, LB 23, WR 19, TE 13, DL 10, OL 10, RB 6;
    OC 39, DC 35. Too few per position for a standalone test, so pool position groups
    (about 150 events) and run it as the key robustness check.
@@ -295,6 +297,147 @@ negative baseline gaps.
    player in the cohort even if the coach leaves).
 4. **Expect the "pushed" events to show some bounce-back on their own.** A gap that appears only
    for pushed events and not for pulled ones is mean reversion, not coaching.
+
+## Phase 4: pre-registered event study
+
+**Bottom line:** when a team replaces a position coach or coordinator and keeps its head coach
+(and, for position coaches, its coordinator), returning players and units do not change
+measurably over the next two seasons compared with players and units who kept their coach.
+None of the six primary tests is significant, before or after correcting for multiple tests.
+All six pass the pre-trend check. The confidence intervals rule out effects larger than about
+0.15–0.25 SD for position coaches. They also rule out a coordinator change improving unit
+efficiency by more than about 0.02–0.08 SD.
+
+![Event study](figures/p4_event_study.png)
+
+### Process
+
+1. **Pre-registration** (`notes/phase4_preregistration.md`) was written before any
+   treatment-effect estimate.
+   * v1: commit `8dd2c2d`.
+   * v2: commit `21247cf`. Changed after the blind dry run only (see its revision history).
+2. **Blind dry run** (`results/phase4_blind/`): the full code was run with treatment labels
+   permuted across team-seasons within season. It confirmed the code runs, that sample sizes
+   match phase 2, and that the figures render. It also showed the standard clustered (CR1)
+   test rejects too often here: 6.6% of permutations at a nominal 5% for the primaries, up to
+   10% for the small placebo arms. So v2 moved primary inference to a **randomization-t test**:
+   the CR1 t-statistic compared against 2,000 within-season permutations of team-season labels.
+3. **One real run** produced `results/phase4/estimates.csv` (every coefficient),
+   `retention.csv` and `samples.csv`. Changes after it are logged in
+   `notes/phase4_deviations.md`: presentation only, no estimate changed.
+
+### Design
+
+* **Treated:** returning players whose position coach is entirely new while the head coach and
+  the coordinator on that side of the ball stayed. For coordinators: a new OC or DC with the
+  same head coach.
+* **Control:** players (units) with the same position coach, coordinator and head coach as the
+  season before.
+* **Outcome:** change from the season before the hire (t−1) to the 1st or 2nd season with the
+  new coach. It is intent-to-treat on coaching status: the player stays in the sample even if
+  the new coach leaves.
+* **Adjustments:** prior level, age, age², prior win %, the incumbent's tenure, and season
+  fixed effects.
+* **Primary test:** the pooled years 1–2 coefficient, Holm-corrected across six tests. The
+  e = −2 coefficient is the pre-trend check.
+
+### Primary results
+
+| Test | Outcome | Years 1–2 effect (metric units) [95% CI] | In SD of metric [95% CI] | p (perm.) | Holm p | Pre-trend p (e = −2) | Events |
+|---|---|---|---|---|---|---|---|
+| P1 QB coach | QB EPA/dropback | −0.004 [−0.027, +0.020] | −0.03 [−0.25, +0.18] | 0.76 | 1.00 | 0.46 | 61 |
+| P2 WR coach | WR EPA/target | +0.006 [−0.038, +0.051] | +0.03 [−0.19, +0.26] | 0.77 | 1.00 | 0.31 | 75 |
+| P3 DL coach | DL (sacks + QB hits)/100 snaps | −0.01 [−0.24, +0.22] | 0.00 [−0.16, +0.15] | 0.95 | 1.00 | 0.68 | 43 |
+| P4 DB coach | DB (PD + INT)/100 snaps | 0.00 [−0.08, +0.08] | +0.01 [−0.13, +0.14] | 0.94 | 1.00 | 0.94 | 66 |
+| P5 Offensive coordinator | Offense EPA/play | −0.010 [−0.022, +0.002] | −0.13 [−0.29, +0.02] | 0.09 | 0.52 | 0.86 | 129 |
+| P6 Defensive coordinator | −(Defense EPA/play allowed) | −0.005 [−0.015, +0.005] | −0.09 [−0.25, +0.08] | 0.29 | 1.00 | 0.12 | 132 |
+
+* With the standard CR1 p-values instead, the conclusion is the same: the smallest
+  Holm-adjusted p is 0.42.
+* The coordinator point estimates are negative. A new OC goes with offense EPA/play 0.010 lower
+  over years 1–2, and 0.014 lower in year 1 alone (p = 0.03 uncorrected). Year 1 alone was not a
+  pre-registered test, so read it as a hint of a transition cost, not a finding.
+* **The placebo** (position coach kept, head coach replaced; gray in the figure) is also null
+  for every primary family.
+
+### Pulled vs. pushed (pooled position coaches)
+
+Pooled across QB, WR, TE, RB, DL, LB and DB, using each position's key metric z-scored within
+position and season.
+
+![Pulled vs pushed](figures/p4_pulled_pushed.png)
+
+| Analysis | e = −2 (pre) [95% CI] | p | Years 1–2 [95% CI] | p | Events |
+|---|---|---|---|---|---|
+| R1 all isolated changes | +0.13 [+0.01, +0.24] | 0.03 | +0.03 [−0.06, +0.11] | 0.51 | 238 |
+| R2 old coach promoted away (pulled) | +0.08 [−0.14, +0.29] | 0.48 | +0.04 [−0.11, +0.19] | 0.56 | 80 |
+| R3 old coach pushed out | +0.15 [0.00, +0.30] | 0.05 | 0.00 [−0.10, +0.09] | 0.93 | 168 |
+| PL placebo: coach kept, new head coach | −0.02 [−0.19, +0.14] | 0.77 | −0.06 [−0.18, +0.06] | 0.32 | 89 |
+
+* **No effect in either group.** The pre-registered mean-reversion rule (R3 positive with R2
+  near zero) does not apply, because R3 is not positive.
+* **There is a pre-hire dip.** The positive e = −2 coefficient means treated players had
+  declined relative to controls in the season before the change. The dip is concentrated
+  where the old coach was pushed out. This matches phase 3: coaches are pushed out after bad
+  seasons.
+* **The dip comes with no extra rebound once prior level is controlled.** The model conditions
+  on the t−1 level, which absorbs the ordinary bounce-back from a bad year. A version without
+  that control was not pre-registered and was not run.
+* R1 is not a primary test, but it would fail the pre-trend rule.
+
+### Secondary outcomes (exploratory, uncorrected)
+
+| Outcome | Years 1–2 [95% CI] | p (perm.) | Pre-trend p | Events |
+|---|---|---|---|---|
+| QB CPOE (pts) | −0.66 [−1.58, +0.26] | 0.15 | 0.55 | 41 |
+| QB sack rate, negated | −0.002 [−0.006, +0.003] | 0.44 | 0.07 | 61 |
+| WR catch rate over exp. | +0.003 [−0.011, +0.016] | 0.68 | 0.78 | 66 |
+| TE EPA/target | −0.008 [−0.082, +0.065] | 0.81 | 0.05 | 29 |
+| TE catch rate over exp. | −0.006 [−0.026, +0.014] | 0.53 | 0.15 | 28 |
+| RB EPA/carry | −0.019 [−0.036, −0.001] | 0.03 | 0.32 | 38 |
+| RB rush success rate | −0.009 [−0.023, +0.005] | 0.20 | 0.36 | 38 |
+| OLB/DE (sacks + hits)/100 snaps | +0.16 [−0.21, +0.53] | 0.38 | 0.21 | 46 |
+| ILB TFL/100 snaps | +0.06 [−0.09, +0.21] | 0.43 | 0.15 | 28 |
+| DB yds/target allowed, negated (2019+) | +0.10 [−0.31, +0.51] | 0.61 | 0.52 | 42 |
+| DL PFR pressures/100 snaps (2019+) | −0.05 [−0.28, +0.17] | 0.61 | 0.73 | 27 |
+| K FG% over exp. | +0.005 [−0.013, +0.022] | 0.58 | 0.98 | 64 |
+| OL coach: team sack rate, negated | −0.001 [−0.006, +0.003] | 0.59 | 0.34 | 52 |
+| OL coach: team EPA/designed run | +0.011 [−0.000, +0.022] | 0.06 | 0.63 | 52 |
+| OC: pass rate over exp. (pts, style) | −0.81 [−1.74, +0.12] | 0.09 | 0.50 | 120 |
+| ST coord.: team FG% over exp. | +0.004 [−0.010, +0.018] | 0.54 | 0.16 | 89 |
+
+* Of 16 tests, one has p < 0.05 (RB EPA/carry, slightly *worse*). Chance alone would produce
+  about one at this level.
+* The outcomes I expected to respond most did not move: kicker accuracy, QB CPOE and OL
+  pass protection.
+
+### Who is still there a year later (`retention.csv`)
+
+Share of players observed at e = 0 who are still on the team and above the volume threshold
+at e = +1:
+
+| | QB | WR | DL | DB | TE | RB | K |
+|---|---|---|---|---|---|---|---|
+| New position coach | 63% | 58% | 56% | 52% | 62% | 53% | 70% |
+| Kept coach | 82% | 59% | 63% | 59% | 64% | 60% | 78% |
+
+* **QBs whose position coach was replaced are 19 points less likely to still be the team's
+  starter the next year.** The head coach and OC were unchanged in both groups. This is
+  descriptive: teams that change QB coaches may already be planning to change quarterbacks.
+* **The second-season estimates are therefore for survivors.** If teams keep the treated players
+  who are doing well, the year-2 estimate is biased upward. Year 1 is also null, so this
+  doesn't rescue a positive effect. It does mean phase 5 should bound the survivor gap.
+
+### Caveats
+
+* **Narrow comparison.** The isolated-change design gives up sample for a clean comparison:
+  43–132 events per test. The results say nothing about coaches hired as part of a wholesale
+  staff change.
+* **Box-score and EPA metrics.** Charting metrics (PFR pressures, coverage) only start in
+  2018–19. DVOA is proprietary and was not used; nflverse EPA is the efficiency measure
+  throughout.
+* **Average effects only.** A null average can hide a few coaches with large effects. That is
+  the question for coach value-added (phase 6).
 
 ## Code
 
@@ -309,10 +452,20 @@ negative baseline gaps.
 | `src/power_check.py` | Blind power check |
 | `src/descriptives.py` | Phase 3 selection descriptives (`p3_*.csv`) |
 | `src/figures_phase3.py` | Phase 3 figures (`figures/`) |
+| `src/event_study.py` | Phase 4 estimation (`--blind` for the permuted-label dry run) |
+| `src/figures_phase4.py` | Phase 4 figures |
 
-## Next (phase 4)
+## Next (phase 5: robustness)
 
-Stacked event study (t−2 … t+2) on the primary tests from phase 2, in two samples: all isolated
-changes and the pooled "pulled" subsample. Adjust for prior level, win % and tenure; use
-head-coach changes with retained position coaches as a placebo. Pre-register the specification
-in `notes/` before running, run it once, and report everything.
+From the original plan, adjusted for what phase 4 found:
+
+* **Triple difference within team:** compare the position group that got a new coach with the
+  team's other position groups that didn't.
+* **Survivor bounds:** Lee bounds for the attrition gap above, especially for QBs. Also an
+  intent-to-treat version keeping every player on the roster at the hire.
+* **Alternative metrics:**
+  * NGS separation and rush yards over expected (2016+)
+  * PFR pass-rush and coverage metrics (2018+)
+  * a run without the prior-level control, to show how much plain mean reversion there is
+* **Year-1 coordinator transition cost:** check the hint above on the larger sample of
+  coordinator changes, including those with a new head coach.
